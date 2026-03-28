@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/girona-fc-leganes/VgbsoKj#id:12437535",
+  "sofascore_event_id": "12437535",
+  "home_team": "Leganés",
+  "away_team": "Girona FC",
+  "match_date_text": "24/04/2025",
+  "referee": "José Luis Munuera Montero",
+  "corners_home": 4,
+  "corners_away": 5,
+  "shots_on_target_home": 1,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "24/25"
+}

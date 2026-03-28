@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/hellas-verona-lecce/Odbsbeb#id:12501524",
+  "sofascore_event_id": "12501524",
+  "home_team": "Hellas Verona",
+  "away_team": "Lecce",
+  "match_date_text": "11/05/2025",
+  "referee": "Fabio Maresca",
+  "corners_home": 3,
+  "corners_away": 6,
+  "shots_on_target_home": 2,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "24/25"
+}

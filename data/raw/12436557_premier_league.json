@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/tottenham-hotspur-brighton-and-hove-albion/FsI#id:12436557",
+  "sofascore_event_id": "12436557",
+  "home_team": "Tottenham Hotspur",
+  "away_team": "Brighton & Hove Albion",
+  "match_date_text": "25/05/2025",
+  "referee": "Robert Jones",
+  "corners_home": 2,
+  "corners_away": 11,
+  "shots_on_target_home": 2,
+  "shots_on_target_away": 8,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "24/25"
+}

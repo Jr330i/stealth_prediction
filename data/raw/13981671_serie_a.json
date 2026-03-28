@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/inter-juventus/MdbsXdb#id:13981671",
+  "sofascore_event_id": "13981671",
+  "home_team": "Inter",
+  "away_team": "Juventus",
+  "match_date_text": "14/02/2026",
+  "referee": "Federico La Penna",
+  "corners_home": 4,
+  "corners_away": 1,
+  "shots_on_target_home": 9,
+  "shots_on_target_away": 8,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "25/26"
+}

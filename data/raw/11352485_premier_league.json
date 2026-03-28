@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/brentford-fulham/Tsab#id:11352485",
+  "sofascore_event_id": "11352485",
+  "home_team": "Brentford",
+  "away_team": "Fulham",
+  "match_date_text": "04/05/2024",
+  "referee": "Graham Scott",
+  "corners_home": 7,
+  "corners_away": 6,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "23/24"
+}

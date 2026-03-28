@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/celta-vigo-real-betis/qgbswgb#id:14083622",
+  "sofascore_event_id": "14083622",
+  "home_team": "Real Betis",
+  "away_team": "Celta Vigo",
+  "match_date_text": "15/03/2026",
+  "referee": "José María Sánchez Martínez",
+  "corners_home": 3,
+  "corners_away": 4,
+  "shots_on_target_home": 6,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "25/26"
+}

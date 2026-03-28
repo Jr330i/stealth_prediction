@@ -1,0 +1,134 @@
+==> backfill la_liga (max 40 matches per season, merges into *_valid.csv)
+[backfill] la_liga season '23/24' — starting browser scrape (this can be silent for many minutes until each match finishes; max 40 matches).
+[scrape] league=la_liga season='23/24': 40 matches queued
+[scrape] 1/40 event_id=11368626 corners 2-4
+[scrape] 2/40 event_id=11368616 corners 4-1
+[scrape] 3/40 event_id=11368647 corners 5-1
+[scrape] 4/40 event_id=11368631 corners 6-6
+[scrape] 5/40 event_id=11368655 corners 1-9
+[scrape] 6/40 event_id=11368650 corners 2-3
+[scrape] 7/40 event_id=11368646 corners 6-3
+[scrape] 8/40 event_id=11368649 corners 4-8
+[scrape] 9/40 event_id=11368645 corners 4-7
+[scrape] 10/40 event_id=11368648 corners 3-3
+[scrape] 11/40 event_id=11368628 corners 2-1
+[scrape] 12/40 event_id=11368621 corners 5-3
+[scrape] 13/40 event_id=11368635 corners 12-2
+[scrape] 14/40 event_id=11368627 corners 10-2
+[scrape] 15/40 event_id=11368637 corners 6-2
+[scrape] 16/40 event_id=11368638 corners 5-4
+[scrape] 17/40 event_id=11368624 corners 8-3
+[scrape] 18/40 event_id=11368640 corners 7-5
+[scrape] 19/40 event_id=11368642 corners 7-5
+[scrape] 20/40 event_id=11368619 corners 3-3
+[scrape] 21/40 event_id=11368614 corners 4-2
+[scrape] 22/40 event_id=11368625 corners 6-4
+[scrape] 23/40 event_id=11368623 corners 8-4
+[scrape] 24/40 event_id=11368639 corners 1-4
+[scrape] 25/40 event_id=11368622 corners 8-2
+[scrape] 26/40 event_id=11368620 corners 4-5
+[scrape] 27/40 event_id=11368618 corners 3-4
+[scrape] 28/40 event_id=11368632 corners 2-6
+[scrape] 29/40 event_id=11368615 corners 2-2
+[scrape] 30/40 event_id=11368617 corners 6-5
+[scrape] 31/40 event_id=11368653 corners 11-3
+[scrape] 32/40 event_id=11368651 corners 4-2
+[scrape] 33/40 event_id=11368673 corners 9-2
+[scrape] 34/40 event_id=11368678 corners 8-3
+[scrape] 35/40 event_id=11368679 corners 3-5
+[scrape] 36/40 event_id=11368675 corners 3-1
+[scrape] 37/40 event_id=11368674 corners 0-6
+[scrape] 38/40 event_id=11368652 corners 3-6
+[scrape] 39/40 event_id=11368677 corners 4-6
+[scrape] 40/40 event_id=12264377 corners 15-1
+[backfill] la_liga season '24/25' — starting browser scrape (this can be silent for many minutes until each match finishes; max 40 matches).
+[scrape] league=la_liga season='24/25': 40 matches queued
+[scrape] 1/40 event_id=12437485 corners 6-4
+[scrape] 2/40 event_id=12437498 corners 14-1
+[scrape] 3/40 event_id=12437495 corners 4-2
+[scrape] 4/40 event_id=12437484 corners 9-4
+[scrape] 5/40 event_id=12437500 corners 3-6
+[scrape] 6/40 event_id=12437491 corners 26-0
+[scrape] 7/40 event_id=12437504 corners 10-7
+[scrape] 8/40 event_id=12437502 corners 3-5
+[scrape] 9/40 event_id=12437492 corners 2-5
+[scrape] 10/40 event_id=12437654 corners 3-3
+[scrape] 11/40 event_id=12437497 corners 9-2
+[scrape] 12/40 event_id=12437486 corners 5-9
+[scrape] 13/40 event_id=12437505 corners 8-6
+[scrape] 14/40 event_id=12437490 corners 3-4
+[scrape] 15/40 event_id=12437483 corners 9-2
+[scrape] 16/40 event_id=12437496 corners 5-3
+[scrape] 17/40 event_id=12437578 corners 9-2
+[scrape] 18/40 event_id=12437493 corners 7-4
+[scrape] 19/40 event_id=12437489 corners 11-3
+[scrape] 20/40 event_id=12437499 corners 1-7
+[scrape] 21/40 event_id=12437510 corners 3-2
+[scrape] 22/40 event_id=12437506 corners 11-4
+[scrape] 23/40 event_id=12437511 corners 3-4
+[scrape] 24/40 event_id=12437663 corners 3-6
+[scrape] 25/40 event_id=12437507 corners 5-9
+[scrape] 26/40 event_id=12437508 corners 11-2
+[scrape] 27/40 event_id=12437516 corners 2-6
+[scrape] 28/40 event_id=12437509 corners 1-8
+[scrape] 29/40 event_id=12437512 corners 3-5
+[scrape] 30/40 event_id=12437503 corners 2-6
+[scrape] 31/40 event_id=12437529 corners 13-2
+[scrape] 32/40 event_id=12437543 corners 6-3
+[scrape] 33/40 event_id=12437527 corners 3-3
+[scrape] 34/40 event_id=12437561 corners 6-6
+[scrape] 35/40 event_id=12437530 corners 4-4
+[scrape] 36/40 event_id=12437535 corners 4-5
+[scrape] 37/40 event_id=12437539 corners 4-4
+[scrape] 38/40 event_id=12437526 corners 4-4
+[scrape] 39/40 event_id=12437533 corners 6-3
+[scrape] 40/40 event_id=13607777 corners 8-6
+[backfill] la_liga season '25/26' — starting browser scrape (this can be silent for many minutes until each match finishes; max 40 matches).
+[scrape] league=la_liga season='25/26': 40 matches queued
+[scrape] 1/40 event_id=14083607 corners 1-6
+[scrape] 2/40 event_id=14081805 corners 8-0
+[scrape] 3/40 event_id=14081802 corners 2-3
+[scrape] 4/40 event_id=14083602 corners 8-1
+[scrape] 5/40 event_id=14083597 corners 2-4
+[scrape] 6/40 event_id=14081803 corners 4-6
+[scrape] 7/40 event_id=14081801 corners 3-8
+[scrape] 8/40 event_id=14081804 corners 6-2
+[scrape] 9/40 event_id=14081799 corners 10-2
+[scrape] 10/40 event_id=14081800 corners 8-0
+[scrape] 11/40 event_id=14081806 corners 5-2
+[scrape] 12/40 event_id=14083632 corners 2-9
+[scrape] 13/40 event_id=14083612 corners 10-3
+[scrape] 14/40 event_id=14083627 corners 4-7
+[scrape] 15/40 event_id=14083637 corners 5-4
+[scrape] 16/40 event_id=14083642 corners 5-6
+[scrape] 17/40 event_id=14083617 corners 3-4
+[scrape] 18/40 event_id=14083622 corners 3-4
+[scrape] 19/40 event_id=14083652 corners 3-5
+[scrape] 20/40 event_id=14083647 corners 5-6
+[scrape] 21/40 event_id=14081808 corners 4-5
+[scrape] 22/40 event_id=14083668 corners 2-2
+[scrape] 23/40 event_id=14083673 corners 12-9
+[scrape] 24/40 event_id=14083678 corners 3-1
+[scrape] 25/40 event_id=14081815 corners 6-2
+[scrape] 26/40 event_id=14083684 corners 1-3
+[scrape] 27/40 event_id=14083662 corners 6-9
+[scrape] 28/40 event_id=14083689 corners 4-1
+[scrape] 29/40 event_id=14083657 corners 6-5
+[scrape] 30/40 event_id=14081807 corners 4-1
+[scrape] 31/40 event_id=14083378 corners 3-4
+[scrape] 32/40 event_id=14083436 corners 0-3
+[scrape] 33/40 event_id=14083418 corners 4-6
+[scrape] 34/40 event_id=14083454 corners 2-3
+[scrape] 35/40 event_id=14083472 corners 4-8
+[scrape] 36/40 event_id=14083396 corners 3-2
+[scrape] 37/40 event_id=14083509 corners 7-3
+[scrape] 38/40 event_id=14083491 corners 3-7
+[scrape] 39/40 event_id=15398993 corners 3-2
+[scrape] 40/40 event_id=14083549 corners 4-1
+{'league_id': 'la_liga', 'sessions': [{'scraped_count': 40, 'valid_count': 40, 'invalid_count': 0, 'csv_paths': {'valid': '/home/finesjr/projects/stealth_prediction/data/processed/la_liga_23_24_valid.csv', 'invalid': '/home/finesjr/projects/stealth_prediction/data/processed/la_liga_23_24_invalid.csv'}, 'db_upserted': True, 'season_label': '23/24', 'season': '23/24'}, {'scraped_count': 40, 'valid_count': 40, 'invalid_count': 0, 'csv_paths': {'valid': '/home/finesjr/projects/stealth_prediction/data/processed/la_liga_24_25_valid.csv', 'invalid': '/home/finesjr/projects/stealth_prediction/data/processed/la_liga_24_25_invalid.csv'}, 'db_upserted': True, 'season_label': '24/25', 'season': '24/25'}, {'scraped_count': 40, 'valid_count': 40, 'invalid_count': 0, 'csv_paths': {'valid': '/home/finesjr/projects/stealth_prediction/data/processed/la_liga_25_26_valid.csv', 'invalid': '/home/finesjr/projects/stealth_prediction/data/processed/la_liga_25_26_invalid.csv'}, 'db_upserted': True, 'season_label': '25/26', 'season': '25/26'}]}
+==> continue_pipeline: features, train, predict, export
+Wrote 240 rows, 26 features -> /home/finesjr/projects/stealth_prediction/data/processed/features.csv
+Saved bundle -> /home/finesjr/projects/stealth_prediction/models/corner_bundle.pkl
+Wrote 240 rows -> /home/finesjr/projects/stealth_prediction/reports/predictions.json
+{'excel': '/home/finesjr/projects/stealth_prediction/reports/corner_report.xlsx', 'json': '/home/finesjr/projects/stealth_prediction/reports/report_bundle.json'}
+Done. League: la_liga | Model: models/corner_bundle.pkl | Reports: reports/

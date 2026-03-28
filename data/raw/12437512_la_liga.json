@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/sevilla-villarreal/ugbsIgb#id:12437512",
+  "sofascore_event_id": "12437512",
+  "home_team": "Villarreal",
+  "away_team": "Sevilla",
+  "match_date_text": "25/05/2025",
+  "referee": "Javier Alberola Rojas",
+  "corners_home": 3,
+  "corners_away": 5,
+  "shots_on_target_home": 7,
+  "shots_on_target_away": 6,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "24/25"
+}

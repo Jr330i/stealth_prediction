@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/everton-arsenal/RY#id:11352546",
+  "sofascore_event_id": "11352546",
+  "home_team": "Arsenal",
+  "away_team": "Everton",
+  "match_date_text": "19/05/2024",
+  "referee": "Michael Oliver",
+  "corners_home": 8,
+  "corners_away": 1,
+  "shots_on_target_home": 5,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "23/24"
+}

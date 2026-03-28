@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/las-palmas-athletic-club/AgbsCGc#id:12437527",
+  "sofascore_event_id": "12437527",
+  "home_team": "Athletic Club",
+  "away_team": "Las Palmas",
+  "match_date_text": "23/04/2025",
+  "referee": "Isidro Diaz de Mera Escuderos",
+  "corners_home": 3,
+  "corners_away": 3,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "24/25"
+}

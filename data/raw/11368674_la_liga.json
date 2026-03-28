@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/granada-osasuna/vgbsEAn#id:11368674",
+  "sofascore_event_id": "11368674",
+  "home_team": "Granada",
+  "away_team": "Osasuna",
+  "match_date_text": "28/04/2024",
+  "referee": "Alejandro Muñiz Ruiz",
+  "corners_home": 0,
+  "corners_away": 6,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "23/24"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/fiorentina-parma/PdbsTdb#id:13981696",
+  "sofascore_event_id": "13981696",
+  "home_team": "Fiorentina",
+  "away_team": "Parma",
+  "match_date_text": "08/03/2026",
+  "referee": "Luca Zufferli",
+  "corners_home": 7,
+  "corners_away": 1,
+  "shots_on_target_home": 1,
+  "shots_on_target_away": 0,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "25/26"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/deportivo-alaves-sevilla/IgbsKhb#id:14083436",
+  "sofascore_event_id": "14083436",
+  "home_team": "Sevilla",
+  "away_team": "Deportivo Alavés",
+  "match_date_text": "14/02/2026",
+  "referee": "Iosu Galech Apezteguia",
+  "corners_home": 0,
+  "corners_away": 3,
+  "shots_on_target_home": 2,
+  "shots_on_target_away": 1,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "25/26"
+}

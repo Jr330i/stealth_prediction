@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/liverpool-crystal-palace/hsU#id:12436548",
+  "sofascore_event_id": "12436548",
+  "home_team": "Liverpool",
+  "away_team": "Crystal Palace",
+  "match_date_text": "25/05/2025",
+  "referee": "Darren England",
+  "corners_home": 11,
+  "corners_away": 0,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "24/25"
+}

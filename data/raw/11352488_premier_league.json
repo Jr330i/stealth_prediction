@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/aston-villa-brighton-and-hove-albion/FP#id:11352488",
+  "sofascore_event_id": "11352488",
+  "home_team": "Brighton & Hove Albion",
+  "away_team": "Aston Villa",
+  "match_date_text": "05/05/2024",
+  "referee": "Robert Jones",
+  "corners_home": 7,
+  "corners_away": 3,
+  "shots_on_target_home": 8,
+  "shots_on_target_away": 1,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "23/24"
+}

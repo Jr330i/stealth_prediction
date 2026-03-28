@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/las-palmas-cadiz/NObsCGc#id:11368621",
+  "sofascore_event_id": "11368621",
+  "home_team": "Cádiz",
+  "away_team": "Las Palmas",
+  "match_date_text": "19/05/2024",
+  "referee": "César Soto Grado",
+  "corners_home": 5,
+  "corners_away": 3,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 1,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "23/24"
+}

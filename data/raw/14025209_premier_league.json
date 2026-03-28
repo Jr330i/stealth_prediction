@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/crystal-palace-burnley/gsh#id:14025209",
+  "sofascore_event_id": "14025209",
+  "home_team": "Crystal Palace",
+  "away_team": "Burnley",
+  "match_date_text": "11/02/2026",
+  "referee": "Farai Hallam",
+  "corners_home": 8,
+  "corners_away": 2,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "25/26"
+}

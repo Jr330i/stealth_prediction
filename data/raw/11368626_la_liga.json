@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/mallorca-osasuna/vgbsBgb#id:11368626",
+  "sofascore_event_id": "11368626",
+  "home_team": "Osasuna",
+  "away_team": "Mallorca",
+  "match_date_text": "14/05/2024",
+  "referee": "Francisco Hernandez Maeso",
+  "corners_home": 2,
+  "corners_away": 4,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "23/24"
+}

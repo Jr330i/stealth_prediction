@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/sassuolo-lazio/ZdbsTfb#id:11406733",
+  "sofascore_event_id": "11406733",
+  "home_team": "Lazio",
+  "away_team": "Sassuolo",
+  "match_date_text": "26/05/2024",
+  "referee": "Paride Tremolada",
+  "corners_home": 5,
+  "corners_away": 3,
+  "shots_on_target_home": 6,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "23/24"
+}

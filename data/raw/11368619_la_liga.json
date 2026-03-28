@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/real-madrid-villarreal/ugbsEgb#id:11368619",
+  "sofascore_event_id": "11368619",
+  "home_team": "Villarreal",
+  "away_team": "Real Madrid",
+  "match_date_text": "19/05/2024",
+  "referee": "Alejandro Hernandez",
+  "corners_home": 3,
+  "corners_away": 3,
+  "shots_on_target_home": 7,
+  "shots_on_target_away": 6,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "23/24"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/chelsea-manchester-united/mcYb#id:12436582",
+  "sofascore_event_id": "12436582",
+  "home_team": "Chelsea",
+  "away_team": "Manchester United",
+  "match_date_text": "16/05/2025",
+  "referee": "Chris Kavanagh",
+  "corners_home": 7,
+  "corners_away": 2,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 1,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "24/25"
+}

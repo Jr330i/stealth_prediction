@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/empoli-venezia/Ndbsfeb#id:12501572",
+  "sofascore_event_id": "12501572",
+  "home_team": "Empoli",
+  "away_team": "Venezia",
+  "match_date_text": "20/04/2025",
+  "referee": "Davide Massa",
+  "corners_home": 2,
+  "corners_away": 5,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 7,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "24/25"
+}

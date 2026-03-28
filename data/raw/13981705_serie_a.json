@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/inter-atalanta/LdbsXdb#id:13981705",
+  "sofascore_event_id": "13981705",
+  "home_team": "Inter",
+  "away_team": "Atalanta",
+  "match_date_text": "14/03/2026",
+  "referee": "Gianluca Manganiello",
+  "corners_home": 2,
+  "corners_away": 3,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "25/26"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/sunderland-newcastle-united/OQ#id:14024021",
+  "sofascore_event_id": "14024021",
+  "home_team": "Newcastle United",
+  "away_team": "Sunderland",
+  "match_date_text": "22/03/2026",
+  "referee": "Anthony Taylor",
+  "corners_home": 9,
+  "corners_away": 5,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 7,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "25/26"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/brentford-brighton-and-hove-albion/Fsab#id:12436619",
+  "sofascore_event_id": "12436619",
+  "home_team": "Brentford",
+  "away_team": "Brighton & Hove Albion",
+  "match_date_text": "19/04/2025",
+  "referee": "Tim Robinson",
+  "corners_home": 4,
+  "corners_away": 7,
+  "shots_on_target_home": 8,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "24/25"
+}

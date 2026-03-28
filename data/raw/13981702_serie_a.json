@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/napoli-torino/Wdbsoeb#id:13981702",
+  "sofascore_event_id": "13981702",
+  "home_team": "Napoli",
+  "away_team": "Torino",
+  "match_date_text": "06/03/2026",
+  "referee": "Michael Fabbri",
+  "corners_home": 11,
+  "corners_away": 2,
+  "shots_on_target_home": 9,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "25/26"
+}

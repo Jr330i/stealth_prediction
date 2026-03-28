@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/fiorentina-atalanta/LdbsTdb#id:12327421",
+  "sofascore_event_id": "12327421",
+  "home_team": "Atalanta",
+  "away_team": "Fiorentina",
+  "match_date_text": "02/06/2024",
+  "referee": "Daniele Orsato",
+  "corners_home": 4,
+  "corners_away": 4,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "23/24"
+}

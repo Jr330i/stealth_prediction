@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/udinese-atalanta/LdbsVdb#id:13981695",
+  "sofascore_event_id": "13981695",
+  "home_team": "Atalanta",
+  "away_team": "Udinese",
+  "match_date_text": "07/03/2026",
+  "referee": "Antonio Rapuano",
+  "corners_home": 11,
+  "corners_away": 3,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "25/26"
+}

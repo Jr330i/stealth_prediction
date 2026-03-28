@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/hellas-verona-parma/Pdbsbeb#id:13981668",
+  "sofascore_event_id": "13981668",
+  "home_team": "Parma",
+  "away_team": "Hellas Verona",
+  "match_date_text": "15/02/2026",
+  "referee": "Luca Pairetto",
+  "corners_home": 12,
+  "corners_away": 1,
+  "shots_on_target_home": 8,
+  "shots_on_target_away": 1,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "25/26"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/empoli-roma/cebsfeb#id:11406725",
+  "sofascore_event_id": "11406725",
+  "home_team": "Empoli",
+  "away_team": "Roma",
+  "match_date_text": "26/05/2024",
+  "referee": "Davide Massa",
+  "corners_home": 4,
+  "corners_away": 5,
+  "shots_on_target_home": 7,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "23/24"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/liverpool-brighton-and-hove-albion/FsU#id:12436590",
+  "sofascore_event_id": "12436590",
+  "home_team": "Brighton & Hove Albion",
+  "away_team": "Liverpool",
+  "match_date_text": "19/05/2025",
+  "referee": "Andy Madley",
+  "corners_home": 3,
+  "corners_away": 3,
+  "shots_on_target_home": 12,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "24/25"
+}

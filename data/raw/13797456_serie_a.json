@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/torino-udinese/VdbsWdb#id:13797456",
+  "sofascore_event_id": "13797456",
+  "home_team": "Torino",
+  "away_team": "Udinese",
+  "match_date_text": "23/04/2025",
+  "referee": "Giuseppe Collu",
+  "corners_home": 8,
+  "corners_away": 7,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 6,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "24/25"
+}

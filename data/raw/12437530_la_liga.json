@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/getafe-real-madrid/Egbsjhb#id:12437530",
+  "sofascore_event_id": "12437530",
+  "home_team": "Getafe",
+  "away_team": "Real Madrid",
+  "match_date_text": "23/04/2025",
+  "referee": "José María Sánchez Martínez",
+  "corners_home": 4,
+  "corners_away": 4,
+  "shots_on_target_home": 6,
+  "shots_on_target_away": 7,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "24/25"
+}

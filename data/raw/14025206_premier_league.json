@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/aston-villa-brighton-and-hove-albion/FP#id:14025206",
+  "sofascore_event_id": "14025206",
+  "home_team": "Aston Villa",
+  "away_team": "Brighton & Hove Albion",
+  "match_date_text": "11/02/2026",
+  "referee": "Peter Bankes",
+  "corners_home": 7,
+  "corners_away": 5,
+  "shots_on_target_home": 1,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "25/26"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/athletic-club-rayo-vallecano/tgbsAgb#id:11368622",
+  "sofascore_event_id": "11368622",
+  "home_team": "Rayo Vallecano",
+  "away_team": "Athletic Club",
+  "match_date_text": "25/05/2024",
+  "referee": "José Luis Munuera Montero",
+  "corners_home": 8,
+  "corners_away": 2,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 1,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "23/24"
+}

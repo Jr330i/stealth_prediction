@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/roma-udinese/Vdbsceb#id:11406783",
+  "sofascore_event_id": "11406783",
+  "home_team": "Udinese",
+  "away_team": "Roma",
+  "match_date_text": "25/04/2024",
+  "referee": "Luca Pairetto",
+  "corners_home": 4,
+  "corners_away": 8,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "23/24"
+}

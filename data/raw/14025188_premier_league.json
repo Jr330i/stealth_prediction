@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/chelsea-leeds-united/JsN#id:14025188",
+  "sofascore_event_id": "14025188",
+  "home_team": "Chelsea",
+  "away_team": "Leeds United",
+  "match_date_text": "10/02/2026",
+  "referee": "Robert Jones",
+  "corners_home": 4,
+  "corners_away": 1,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "25/26"
+}

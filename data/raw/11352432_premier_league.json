@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/liverpool-fulham/TsU#id:11352432",
+  "sofascore_event_id": "11352432",
+  "home_team": "Fulham",
+  "away_team": "Liverpool",
+  "match_date_text": "21/04/2024",
+  "referee": "Craig Pawson",
+  "corners_home": 1,
+  "corners_away": 4,
+  "shots_on_target_home": 5,
+  "shots_on_target_away": 7,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "23/24"
+}

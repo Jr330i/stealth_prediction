@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/venezia-juventus/MdbsNdb#id:12501507",
+  "sofascore_event_id": "12501507",
+  "home_team": "Venezia",
+  "away_team": "Juventus",
+  "match_date_text": "25/05/2025",
+  "referee": "Andrea Colombo",
+  "corners_home": 6,
+  "corners_away": 6,
+  "shots_on_target_home": 5,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "24/25"
+}

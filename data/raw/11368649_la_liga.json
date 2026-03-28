@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/las-palmas-real-betis/qgbsCGc#id:11368649",
+  "sofascore_event_id": "11368649",
+  "home_team": "Las Palmas",
+  "away_team": "Real Betis",
+  "match_date_text": "16/05/2024",
+  "referee": "Javier Iglesias Villanueva",
+  "corners_home": 4,
+  "corners_away": 8,
+  "shots_on_target_home": 9,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "23/24"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/lazio-bologna/KdbsZdb#id:13981713",
+  "sofascore_event_id": "13981713",
+  "home_team": "Bologna",
+  "away_team": "Lazio",
+  "match_date_text": "22/03/2026",
+  "referee": "Ermanno Feliciani",
+  "corners_home": 2,
+  "corners_away": 1,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "25/26"
+}

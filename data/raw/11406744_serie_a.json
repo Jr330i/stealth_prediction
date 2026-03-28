@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/torino-milan/RdbsWdb#id:11406744",
+  "sofascore_event_id": "11406744",
+  "home_team": "Torino",
+  "away_team": "Milan",
+  "match_date_text": "18/05/2024",
+  "referee": "Ermanno Feliciani",
+  "corners_home": 3,
+  "corners_away": 8,
+  "shots_on_target_home": 5,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "23/24"
+}

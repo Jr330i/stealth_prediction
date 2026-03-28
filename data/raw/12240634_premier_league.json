@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/tottenham-hotspur-manchester-city/rI#id:12240634",
+  "sofascore_event_id": "12240634",
+  "home_team": "Tottenham Hotspur",
+  "away_team": "Manchester City",
+  "match_date_text": "14/05/2024",
+  "referee": "Chris Kavanagh",
+  "corners_home": 7,
+  "corners_away": 4,
+  "shots_on_target_home": 5,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "23/24"
+}

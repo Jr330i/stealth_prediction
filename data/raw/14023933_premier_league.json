@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/arsenal-brighton-and-hove-albion/FsR#id:14023933",
+  "sofascore_event_id": "14023933",
+  "home_team": "Brighton & Hove Albion",
+  "away_team": "Arsenal",
+  "match_date_text": "04/03/2026",
+  "referee": "Chris Kavanagh",
+  "corners_home": 4,
+  "corners_away": 3,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "25/26"
+}

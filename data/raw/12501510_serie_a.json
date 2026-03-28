@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/cagliari-como/eebsueb#id:12501510",
+  "sofascore_event_id": "12501510",
+  "home_team": "Como",
+  "away_team": "Cagliari",
+  "match_date_text": "10/05/2025",
+  "referee": "Francesco Fourneau",
+  "corners_home": 5,
+  "corners_away": 1,
+  "shots_on_target_home": 5,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "24/25"
+}

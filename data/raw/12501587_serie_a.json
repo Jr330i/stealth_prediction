@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/monza-napoli/oebsEeb#id:12501587",
+  "sofascore_event_id": "12501587",
+  "home_team": "Monza",
+  "away_team": "Napoli",
+  "match_date_text": "19/04/2025",
+  "referee": "Federico La Penna",
+  "corners_home": 6,
+  "corners_away": 7,
+  "shots_on_target_home": 0,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "24/25"
+}

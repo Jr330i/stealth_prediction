@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/girona-fc-real-valladolid/GgbsoKj#id:12437485",
+  "sofascore_event_id": "12437485",
+  "home_team": "Real Valladolid",
+  "away_team": "Girona FC",
+  "match_date_text": "13/05/2025",
+  "referee": "Alejandro Quintero Gonzalez",
+  "corners_home": 6,
+  "corners_away": 4,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "24/25"
+}

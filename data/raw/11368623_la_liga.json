@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/atletico-madrid-real-sociedad/zgbsLgb#id:11368623",
+  "sofascore_event_id": "11368623",
+  "home_team": "Real Sociedad",
+  "away_team": "Atlético Madrid",
+  "match_date_text": "25/05/2024",
+  "referee": "José María Sánchez Martínez",
+  "corners_home": 8,
+  "corners_away": 4,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "23/24"
+}

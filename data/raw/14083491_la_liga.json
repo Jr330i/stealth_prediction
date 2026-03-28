@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/girona-fc-barcelona/rgbsoKj#id:14083491",
+  "sofascore_event_id": "14083491",
+  "home_team": "Girona FC",
+  "away_team": "Barcelona",
+  "match_date_text": "16/02/2026",
+  "referee": "César Soto Grado",
+  "corners_home": 3,
+  "corners_away": 7,
+  "shots_on_target_home": 9,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "25/26"
+}

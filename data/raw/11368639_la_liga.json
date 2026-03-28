@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/cadiz-almeria/ihbsNOb#id:11368639",
+  "sofascore_event_id": "11368639",
+  "home_team": "Almería",
+  "away_team": "Cádiz",
+  "match_date_text": "25/05/2024",
+  "referee": "Mateo Busquets Ferrer",
+  "corners_home": 1,
+  "corners_away": 4,
+  "shots_on_target_home": 12,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "23/24"
+}

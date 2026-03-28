@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/parma-juventus/MdbsPdb#id:12501579",
+  "sofascore_event_id": "12501579",
+  "home_team": "Parma",
+  "away_team": "Juventus",
+  "match_date_text": "23/04/2025",
+  "referee": "Daniele Chiffi",
+  "corners_home": 4,
+  "corners_away": 9,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "24/25"
+}

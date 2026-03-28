@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/bournemouth-crystal-palace/hkb#id:12436616",
+  "sofascore_event_id": "12436616",
+  "home_team": "Crystal Palace",
+  "away_team": "Bournemouth",
+  "match_date_text": "19/04/2025",
+  "referee": "Samuel Barrott",
+  "corners_home": 5,
+  "corners_away": 4,
+  "shots_on_target_home": 0,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "24/25"
+}

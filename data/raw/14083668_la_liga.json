@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/elche-mallorca/BgbsWgb#id:14083668",
+  "sofascore_event_id": "14083668",
+  "home_team": "Elche",
+  "away_team": "Mallorca",
+  "match_date_text": "21/03/2026",
+  "referee": "Javier Alberola Rojas",
+  "corners_home": 2,
+  "corners_away": 2,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "25/26"
+}

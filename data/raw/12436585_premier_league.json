@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/arsenal-newcastle-united/Ardc#id:12436585",
+  "sofascore_event_id": "12436585",
+  "home_team": "Arsenal",
+  "away_team": "Newcastle United",
+  "match_date_text": "18/05/2025",
+  "referee": "Simon Hooper",
+  "corners_home": 10,
+  "corners_away": 7,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "24/25"
+}

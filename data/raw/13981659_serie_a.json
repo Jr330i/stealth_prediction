@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/lazio-atalanta/LdbsZdb#id:13981659",
+  "sofascore_event_id": "13981659",
+  "home_team": "Lazio",
+  "away_team": "Atalanta",
+  "match_date_text": "14/02/2026",
+  "referee": "Juan Luca Sacchi",
+  "corners_home": 5,
+  "corners_away": 4,
+  "shots_on_target_home": 5,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "25/26"
+}

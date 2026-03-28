@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/real-sociedad-celta-vigo/wgbszgb#id:12437498",
+  "sofascore_event_id": "12437498",
+  "home_team": "Real Sociedad",
+  "away_team": "Celta Vigo",
+  "match_date_text": "13/05/2025",
+  "referee": "Victor Garcia Verdura",
+  "corners_home": 14,
+  "corners_away": 1,
+  "shots_on_target_home": 5,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "24/25"
+}

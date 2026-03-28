@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/real-sociedad-real-betis/qgbszgb#id:11368637",
+  "sofascore_event_id": "11368637",
+  "home_team": "Real Betis",
+  "away_team": "Real Sociedad",
+  "match_date_text": "19/05/2024",
+  "referee": "Miguel Martinez Munuera",
+  "corners_home": 6,
+  "corners_away": 2,
+  "shots_on_target_home": 9,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "23/24"
+}

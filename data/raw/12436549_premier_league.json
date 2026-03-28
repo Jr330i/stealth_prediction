@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/southampton-arsenal/RV#id:12436549",
+  "sofascore_event_id": "12436549",
+  "home_team": "Southampton",
+  "away_team": "Arsenal",
+  "match_date_text": "25/05/2025",
+  "referee": "Darren Bond",
+  "corners_home": 5,
+  "corners_away": 8,
+  "shots_on_target_home": 2,
+  "shots_on_target_away": 8,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "24/25"
+}

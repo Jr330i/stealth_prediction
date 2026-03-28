@@ -1,0 +1,134 @@
+==> backfill serie_a (max 40 matches per season, merges into *_valid.csv)
+[backfill] serie_a season '23/24' — starting browser scrape (this can be silent for many minutes until each match finishes; max 40 matches).
+[scrape] league=serie_a season='23/24': 40 matches queued
+[scrape] 1/40 event_id=11406738 corners 9-3
+[scrape] 2/40 event_id=11406739 corners 6-3
+[scrape] 3/40 event_id=11406740 corners 7-7
+[scrape] 4/40 event_id=11406741 corners 7-4
+[scrape] 5/40 event_id=11406756 corners 3-7
+[scrape] 6/40 event_id=11406734 corners 9-4
+[scrape] 7/40 event_id=11406760 corners 6-1
+[scrape] 8/40 event_id=11406728 corners 8-2
+[scrape] 9/40 event_id=11406765 corners 6-1
+[scrape] 10/40 event_id=11406749 corners 5-3
+[scrape] 11/40 event_id=11406742 corners 2-5
+[scrape] 12/40 event_id=11406744 corners 3-8
+[scrape] 13/40 event_id=11406736 corners 5-6
+[scrape] 14/40 event_id=11406732 corners 3-4
+[scrape] 15/40 event_id=11406721 corners 5-5
+[scrape] 16/40 event_id=11406727 corners 8-0
+[scrape] 17/40 event_id=11406731 corners 6-3
+[scrape] 18/40 event_id=11406737 corners 4-6
+[scrape] 19/40 event_id=11406747 corners 3-2
+[scrape] 20/40 event_id=11406729 corners 4-5
+[scrape] 21/40 event_id=11406723 corners 3-6
+[scrape] 22/40 event_id=11406722 corners 3-4
+[scrape] 23/40 event_id=11406735 corners 13-3
+[scrape] 24/40 event_id=11406730 corners 2-5
+[scrape] 25/40 event_id=11406748 corners 4-1
+[scrape] 26/40 event_id=11406726 corners 11-1
+[scrape] 27/40 event_id=11406733 corners 5-3
+[scrape] 28/40 event_id=11406725 corners 4-5
+[scrape] 29/40 event_id=11406724 corners 9-3
+[scrape] 30/40 event_id=12327421 corners 4-4
+[scrape] 31/40 event_id=11406781 corners 2-8
+[scrape] 32/40 event_id=11406785 corners 10-6
+[scrape] 33/40 event_id=11406761 corners 9-4
+[scrape] 34/40 event_id=11406762 corners 6-4
+[scrape] 35/40 event_id=11406764 corners 2-5
+[scrape] 36/40 event_id=11406786 corners 2-8
+[scrape] 37/40 event_id=11406789 corners 8-2
+[scrape] 38/40 event_id=11406782 corners 5-3
+[scrape] 39/40 event_id=11406783 corners 4-8
+[scrape] 40/40 event_id=11406770 corners 7-3
+[backfill] serie_a season '24/25' — starting browser scrape (this can be silent for many minutes until each match finishes; max 40 matches).
+[scrape] league=serie_a season='24/25': 40 matches queued
+[scrape] 1/40 event_id=12501518 corners 3-4
+[scrape] 2/40 event_id=12501510 corners 5-1
+[scrape] 3/40 event_id=12501530 corners 3-3
+[scrape] 4/40 event_id=12501515 corners 4-0
+[scrape] 5/40 event_id=12501533 corners 7-0
+[scrape] 6/40 event_id=12501524 corners 3-6
+[scrape] 7/40 event_id=12501529 corners 9-3
+[scrape] 8/40 event_id=12501531 corners 8-0
+[scrape] 9/40 event_id=12501532 corners 1-5
+[scrape] 10/40 event_id=12501528 corners 8-7
+[scrape] 11/40 event_id=12501535 corners 7-0
+[scrape] 12/40 event_id=12501534 corners 8-8
+[scrape] 13/40 event_id=12501539 corners 2-6
+[scrape] 14/40 event_id=12501536 corners 5-5
+[scrape] 15/40 event_id=12501542 corners 3-4
+[scrape] 16/40 event_id=12501538 corners 2-4
+[scrape] 17/40 event_id=12501537 corners 3-2
+[scrape] 18/40 event_id=12501540 corners 12-3
+[scrape] 19/40 event_id=12501541 corners 5-1
+[scrape] 20/40 event_id=12501545 corners 4-2
+[scrape] 21/40 event_id=12501502 corners 8-3
+[scrape] 22/40 event_id=12501501 corners 1-4
+[scrape] 23/40 event_id=12501543 corners 13-1
+[scrape] 24/40 event_id=12501503 corners 4-6
+[scrape] 25/40 event_id=12501519 corners 13-1
+[scrape] 26/40 event_id=12501527 corners 2-8
+[scrape] 27/40 event_id=12501517 corners 14-4
+[scrape] 28/40 event_id=12501544 corners 5-6
+[scrape] 29/40 event_id=12501508 corners 2-1
+[scrape] 30/40 event_id=12501507 corners 6-6
+[scrape] 31/40 event_id=12501568 corners 9-4
+[scrape] 32/40 event_id=12501587 corners 6-7
+[scrape] 33/40 event_id=12501575 corners 4-6
+[scrape] 34/40 event_id=12501572 corners 2-5
+[scrape] 35/40 event_id=12501578 corners 5-6
+[scrape] 36/40 event_id=12501576 corners 7-5
+[scrape] 37/40 event_id=13797456 corners 8-7
+[scrape] 38/40 event_id=13797484 corners 4-4
+[scrape] 39/40 event_id=13797464 corners 6-8
+[scrape] 40/40 event_id=12501579 corners 4-9
+[backfill] serie_a season '25/26' — starting browser scrape (this can be silent for many minutes until each match finishes; max 40 matches).
+[scrape] league=serie_a season='25/26': 40 matches queued
+[scrape] 1/40 event_id=13981702 corners 11-2
+[scrape] 2/40 event_id=13981693 corners 2-3
+[scrape] 3/40 event_id=13981695 corners 11-3
+[scrape] 4/40 event_id=13981697 corners 4-4
+[scrape] 5/40 event_id=13981701 corners 4-4
+[scrape] 6/40 event_id=13981692 corners 5-3
+[scrape] 7/40 event_id=13981696 corners 7-1
+[scrape] 8/40 event_id=13981698 corners 3-6
+[scrape] 9/40 event_id=13981700 corners 1-6
+[scrape] 10/40 event_id=13981699 corners 1-6
+[scrape] 11/40 event_id=13981714 corners 2-7
+[scrape] 12/40 event_id=13981705 corners 2-3
+[scrape] 13/40 event_id=13981708 corners 7-7
+[scrape] 14/40 event_id=13981712 corners 2-6
+[scrape] 15/40 event_id=13981710 corners 4-2
+[scrape] 16/40 event_id=13981706 corners 1-5
+[scrape] 17/40 event_id=13981711 corners 7-4
+[scrape] 18/40 event_id=13981703 corners 7-1
+[scrape] 19/40 event_id=13981707 corners 1-9
+[scrape] 20/40 event_id=13981704 corners 4-6
+[scrape] 21/40 event_id=13981717 corners 2-7
+[scrape] 22/40 event_id=13981716 corners 7-1
+[scrape] 23/40 event_id=13981721 corners 3-1
+[scrape] 24/40 event_id=13981724 corners 4-6
+[scrape] 25/40 event_id=13981719 corners 9-4
+[scrape] 26/40 event_id=13981718 corners 7-1
+[scrape] 27/40 event_id=13981713 corners 2-1
+[scrape] 28/40 event_id=13981709 corners 2-4
+[scrape] 29/40 event_id=13981722 corners 10-2
+[scrape] 30/40 event_id=13981715 corners 3-5
+[scrape] 31/40 event_id=13981667 corners 4-2
+[scrape] 32/40 event_id=13981659 corners 5-4
+[scrape] 33/40 event_id=13981671 corners 4-1
+[scrape] 34/40 event_id=13981672 corners 7-6
+[scrape] 35/40 event_id=13981657 corners 6-11
+[scrape] 36/40 event_id=13981668 corners 12-1
+[scrape] 37/40 event_id=13981669 corners 4-2
+[scrape] 38/40 event_id=13981665 corners 2-1
+[scrape] 39/40 event_id=13981663 corners 8-2
+[scrape] 40/40 event_id=15462526 corners 4-4
+{'league_id': 'serie_a', 'sessions': [{'scraped_count': 40, 'valid_count': 40, 'invalid_count': 0, 'csv_paths': {'valid': '/home/finesjr/projects/stealth_prediction/data/processed/serie_a_23_24_valid.csv', 'invalid': '/home/finesjr/projects/stealth_prediction/data/processed/serie_a_23_24_invalid.csv'}, 'db_upserted': True, 'season_label': '23/24', 'season': '23/24'}, {'scraped_count': 40, 'valid_count': 40, 'invalid_count': 0, 'csv_paths': {'valid': '/home/finesjr/projects/stealth_prediction/data/processed/serie_a_24_25_valid.csv', 'invalid': '/home/finesjr/projects/stealth_prediction/data/processed/serie_a_24_25_invalid.csv'}, 'db_upserted': True, 'season_label': '24/25', 'season': '24/25'}, {'scraped_count': 40, 'valid_count': 40, 'invalid_count': 0, 'csv_paths': {'valid': '/home/finesjr/projects/stealth_prediction/data/processed/serie_a_25_26_valid.csv', 'invalid': '/home/finesjr/projects/stealth_prediction/data/processed/serie_a_25_26_invalid.csv'}, 'db_upserted': True, 'season_label': '25/26', 'season': '25/26'}]}
+==> continue_pipeline: features, train, predict, export
+Wrote 360 rows, 26 features -> /home/finesjr/projects/stealth_prediction/data/processed/features.csv
+Saved bundle -> /home/finesjr/projects/stealth_prediction/models/corner_bundle.pkl
+Wrote 360 rows -> /home/finesjr/projects/stealth_prediction/reports/predictions.json
+{'excel': '/home/finesjr/projects/stealth_prediction/reports/corner_report.xlsx', 'json': '/home/finesjr/projects/stealth_prediction/reports/report_bundle.json'}
+Done. League: serie_a | Model: models/corner_bundle.pkl | Reports: reports/

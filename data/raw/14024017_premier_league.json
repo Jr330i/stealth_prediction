@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/everton-chelsea/BQy#id:14024017",
+  "sofascore_event_id": "14024017",
+  "home_team": "Everton",
+  "away_team": "Chelsea",
+  "match_date_text": "21/03/2026",
+  "referee": "Samuel Barrott",
+  "corners_home": 3,
+  "corners_away": 9,
+  "shots_on_target_home": 9,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "25/26"
+}

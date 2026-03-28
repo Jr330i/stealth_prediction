@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/torino-parma/PdbsWdb#id:13981714",
+  "sofascore_event_id": "13981714",
+  "home_team": "Torino",
+  "away_team": "Parma",
+  "match_date_text": "13/03/2026",
+  "referee": "Fabio Maresca",
+  "corners_home": 2,
+  "corners_away": 7,
+  "shots_on_target_home": 6,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "25/26"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/fulham-manchester-city/rsT#id:11352529",
+  "sofascore_event_id": "11352529",
+  "home_team": "Fulham",
+  "away_team": "Manchester City",
+  "match_date_text": "11/05/2024",
+  "referee": "Anthony Taylor",
+  "corners_home": 1,
+  "corners_away": 7,
+  "shots_on_target_home": 1,
+  "shots_on_target_away": 9,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "23/24"
+}

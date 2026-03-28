@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/liverpool-tottenham-hotspur/IsU#id:11352500",
+  "sofascore_event_id": "11352500",
+  "home_team": "Liverpool",
+  "away_team": "Tottenham Hotspur",
+  "match_date_text": "05/05/2024",
+  "referee": "Paul Tierney",
+  "corners_home": 8,
+  "corners_away": 3,
+  "shots_on_target_home": 13,
+  "shots_on_target_away": 6,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "23/24"
+}

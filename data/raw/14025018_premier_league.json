@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/arsenal-wolverhampton/dsR#id:14025018",
+  "sofascore_event_id": "14025018",
+  "home_team": "Wolverhampton",
+  "away_team": "Arsenal",
+  "match_date_text": "18/02/2026",
+  "referee": "Paul Tierney",
+  "corners_home": 1,
+  "corners_away": 3,
+  "shots_on_target_home": 2,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "25/26"
+}

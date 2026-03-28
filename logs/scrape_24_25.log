@@ -1,0 +1,2 @@
+<frozen runpy>:128: RuntimeWarning: 'scraper.pipeline' found in sys.modules after import of package 'scraper', but prior to execution of 'scraper.pipeline'; this may result in unpredictable behaviour
+{'scraped_count': 25, 'valid_count': 0, 'invalid_count': 25, 'csv_paths': {'valid': '/home/finesjr/projects/stealth_prediction/data/processed/premier_league_24_25_valid.csv', 'invalid': '/home/finesjr/projects/stealth_prediction/data/processed/premier_league_24_25_invalid.csv'}, 'db_upserted': False, 'season_label': '24/25'}

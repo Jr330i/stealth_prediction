@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/torino-bologna/KdbsWdb#id:13981669",
+  "sofascore_event_id": "13981669",
+  "home_team": "Torino",
+  "away_team": "Bologna",
+  "match_date_text": "15/02/2026",
+  "referee": "Francesco Fourneau",
+  "corners_home": 4,
+  "corners_away": 2,
+  "shots_on_target_home": 2,
+  "shots_on_target_away": 7,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "25/26"
+}

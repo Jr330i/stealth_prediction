@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/lecce-atalanta/LdbsOdb#id:11406742",
+  "sofascore_event_id": "11406742",
+  "home_team": "Lecce",
+  "away_team": "Atalanta",
+  "match_date_text": "18/05/2024",
+  "referee": "Antonio Rapuano",
+  "corners_home": 2,
+  "corners_away": 5,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 9,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "23/24"
+}

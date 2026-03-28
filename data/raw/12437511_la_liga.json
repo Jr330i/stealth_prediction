@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/leganes-real-valladolid/GgbsVgb#id:12437511",
+  "sofascore_event_id": "12437511",
+  "home_team": "Leganés",
+  "away_team": "Real Valladolid",
+  "match_date_text": "24/05/2025",
+  "referee": "César Soto Grado",
+  "corners_home": 3,
+  "corners_away": 4,
+  "shots_on_target_home": 6,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "24/25"
+}

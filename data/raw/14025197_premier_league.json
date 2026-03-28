@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/liverpool-sunderland/QU#id:14025197",
+  "sofascore_event_id": "14025197",
+  "home_team": "Sunderland",
+  "away_team": "Liverpool",
+  "match_date_text": "11/02/2026",
+  "referee": "Chris Kavanagh",
+  "corners_home": 3,
+  "corners_away": 11,
+  "shots_on_target_home": 2,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "25/26"
+}

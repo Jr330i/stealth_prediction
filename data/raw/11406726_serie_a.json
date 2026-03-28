@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/frosinone-udinese/Vdbsbgb#id:11406726",
+  "sofascore_event_id": "11406726",
+  "home_team": "Frosinone",
+  "away_team": "Udinese",
+  "match_date_text": "26/05/2024",
+  "referee": "Daniele Doveri",
+  "corners_home": 11,
+  "corners_away": 1,
+  "shots_on_target_home": 5,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "23/24"
+}

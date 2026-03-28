@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NBA — totals & player projections</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+  <style>
+    .brand-mark.nba {
+      background: linear-gradient(135deg, #f97316, #ea580c);
+      box-shadow: 0 8px 32px rgba(249, 115, 22, 0.28);
+    }
+    .nba-subcard {
+      margin-top: 1rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+    }
+    .nba-subcard h4 {
+      margin: 0 0 0.5rem;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .nba-subcard ul {
+      margin: 0;
+      padding-left: 1.1rem;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .nba-subcard li strong {
+      color: var(--text);
+      font-family: var(--mono);
+    }
+    .line-total-input {
+      grid-column: 1 / -1;
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-gradient"></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-mark nba" aria-hidden="true"></span>
+        <div>
+          <h1>NBA game totals</h1>
+          <p class="tagline">Team score model + full-game total O/U vs your book · <a href="/">Football corners</a></p>
+        </div>
+      </div>
+      <div class="meta" id="meta">
+        <span class="meta-loading">Loading…</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <div class="toolbar toolbar-main">
+      <label class="search-wrap">
+        <span class="sr-only">Filter teams</span>
+        <input type="search" id="filter" placeholder="Filter by team…" autocomplete="off" />
+      </label>
+      <div class="toolbar-hint" id="count"></div>
+    </div>
+    <div class="toolbar toolbar-betting">
+      <label class="bankroll-wrap">
+        <span class="bankroll-label">Bankroll (₦)</span>
+        <input type="number" id="bankroll" min="0" step="100" placeholder="e.g. 50000" autocomplete="off" />
+      </label>
+      <p class="betting-legend" id="betting-legend"></p>
+    </div>
+    <p class="odds-hint">
+      For each game: enter the <strong>same full-game total line</strong> as your book (e.g. 224.5), then <strong>decimal</strong> Over / Under odds.
+      Model μ is predicted total points; P(over) uses a <strong>normal</strong> tail with σ from <code>nba/config.yaml</code> (same Kelly / min-edge as football <code>settings.yaml</code>).
+    </p>
+    <div id="games" class="leagues"></div>
+    <p class="empty" id="empty" hidden>No games in the schedule window. Run <code>python -m nba.predict</code>.</p>
+  </main>
+
+  <footer class="site-footer">
+    <p>Not betting advice. NBA total model is rough; adjust σ and compare only when your line matches the book.</p>
+  </footer>
+
+  <script src="/nba/static/app.js"></script>
+</body>
+</html>

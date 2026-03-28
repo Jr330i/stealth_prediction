@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/sassuolo-lecce/OdbsTfb#id:11406761",
+  "sofascore_event_id": "11406761",
+  "home_team": "Sassuolo",
+  "away_team": "Lecce",
+  "match_date_text": "21/04/2024",
+  "referee": "Daniele Doveri",
+  "corners_home": 9,
+  "corners_away": 4,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 8,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "23/24"
+}

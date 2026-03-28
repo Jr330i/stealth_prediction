@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/tottenham-hotspur-crystal-palace/hI#id:14023981",
+  "sofascore_event_id": "14023981",
+  "home_team": "Tottenham Hotspur",
+  "away_team": "Crystal Palace",
+  "match_date_text": "05/03/2026",
+  "referee": "Andy Madley",
+  "corners_home": 6,
+  "corners_away": 3,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "25/26"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/leicester-city-nottingham-forest/osG#id:12436574",
+  "sofascore_event_id": "12436574",
+  "home_team": "Nottingham Forest",
+  "away_team": "Leicester City",
+  "match_date_text": "11/05/2025",
+  "referee": "Tony Harrington",
+  "corners_home": 4,
+  "corners_away": 4,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 6,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "24/25"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/cagliari-napoli/oebsueb#id:13981717",
+  "sofascore_event_id": "13981717",
+  "home_team": "Cagliari",
+  "away_team": "Napoli",
+  "match_date_text": "20/03/2026",
+  "referee": "Maurizio Mariani",
+  "corners_home": 2,
+  "corners_away": 7,
+  "shots_on_target_home": 0,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "25/26"
+}

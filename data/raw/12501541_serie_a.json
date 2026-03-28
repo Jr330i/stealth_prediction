@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/lazio-inter/XdbsZdb#id:12501541",
+  "sofascore_event_id": "12501541",
+  "home_team": "Inter",
+  "away_team": "Lazio",
+  "match_date_text": "18/05/2025",
+  "referee": "Daniele Chiffi",
+  "corners_home": 5,
+  "corners_away": 1,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "24/25"
+}

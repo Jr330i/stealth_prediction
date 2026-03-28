@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/granada-girona-fc/oKjsEAn#id:11368614",
+  "sofascore_event_id": "11368614",
+  "home_team": "Girona FC",
+  "away_team": "Granada",
+  "match_date_text": "24/05/2024",
+  "referee": "Alejandro Muñiz Ruiz",
+  "corners_home": 4,
+  "corners_away": 2,
+  "shots_on_target_home": 9,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "23/24"
+}

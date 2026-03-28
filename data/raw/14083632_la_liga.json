@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/girona-fc-athletic-club/AgbsoKj#id:14083632",
+  "sofascore_event_id": "14083632",
+  "home_team": "Girona FC",
+  "away_team": "Athletic Club",
+  "match_date_text": "14/03/2026",
+  "referee": "Iosu Galech Apezteguia",
+  "corners_home": 2,
+  "corners_away": 9,
+  "shots_on_target_home": 6,
+  "shots_on_target_away": 9,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "25/26"
+}

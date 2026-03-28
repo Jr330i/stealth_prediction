@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/atletico-madrid-real-betis/qgbsLgb#id:12437493",
+  "sofascore_event_id": "12437493",
+  "home_team": "Atlético Madrid",
+  "away_team": "Real Betis",
+  "match_date_text": "18/05/2025",
+  "referee": "Adrian Cordero Vega",
+  "corners_home": 7,
+  "corners_away": 4,
+  "shots_on_target_home": 11,
+  "shots_on_target_away": 7,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "24/25"
+}

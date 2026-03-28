@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/crystal-palace-wolverhampton/dsh#id:12436592",
+  "sofascore_event_id": "12436592",
+  "home_team": "Crystal Palace",
+  "away_team": "Wolverhampton",
+  "match_date_text": "20/05/2025",
+  "referee": "David Webb",
+  "corners_home": 0,
+  "corners_away": 9,
+  "shots_on_target_home": 10,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "24/25"
+}

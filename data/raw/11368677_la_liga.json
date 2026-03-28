@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/sevilla-real-betis/qgbsIgb#id:11368677",
+  "sofascore_event_id": "11368677",
+  "home_team": "Real Betis",
+  "away_team": "Sevilla",
+  "match_date_text": "28/04/2024",
+  "referee": "José María Sánchez Martínez",
+  "corners_home": 4,
+  "corners_away": 6,
+  "shots_on_target_home": 5,
+  "shots_on_target_away": 1,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "23/24"
+}

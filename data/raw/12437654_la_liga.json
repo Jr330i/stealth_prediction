@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/barcelona-espanyol/ogbsrgb#id:12437654",
+  "sofascore_event_id": "12437654",
+  "home_team": "Espanyol",
+  "away_team": "Barcelona",
+  "match_date_text": "15/05/2025",
+  "referee": "César Soto Grado",
+  "corners_home": 3,
+  "corners_away": 3,
+  "shots_on_target_home": 1,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "24/25"
+}

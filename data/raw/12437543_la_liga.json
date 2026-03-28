@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/celta-vigo-villarreal/ugbswgb#id:12437543",
+  "sofascore_event_id": "12437543",
+  "home_team": "Celta Vigo",
+  "away_team": "Villarreal",
+  "match_date_text": "23/04/2025",
+  "referee": "Javier Alberola Rojas",
+  "corners_home": 6,
+  "corners_away": 3,
+  "shots_on_target_home": 9,
+  "shots_on_target_away": 1,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "24/25"
+}

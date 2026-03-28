@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/liverpool-tottenham-hotspur/IsU#id:14023992",
+  "sofascore_event_id": "14023992",
+  "home_team": "Liverpool",
+  "away_team": "Tottenham Hotspur",
+  "match_date_text": "15/03/2026",
+  "referee": "Chris Kavanagh",
+  "corners_home": 3,
+  "corners_away": 4,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 7,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "25/26"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/liverpool-brighton-and-hove-albion/FsU#id:14024015",
+  "sofascore_event_id": "14024015",
+  "home_team": "Brighton & Hove Albion",
+  "away_team": "Liverpool",
+  "match_date_text": "21/03/2026",
+  "referee": "Darren England",
+  "corners_home": 4,
+  "corners_away": 8,
+  "shots_on_target_home": 7,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "25/26"
+}

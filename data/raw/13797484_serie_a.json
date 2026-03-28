@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/cagliari-fiorentina/Tdbsueb#id:13797484",
+  "sofascore_event_id": "13797484",
+  "home_team": "Cagliari",
+  "away_team": "Fiorentina",
+  "match_date_text": "23/04/2025",
+  "referee": "Livio Marinelli",
+  "corners_home": 4,
+  "corners_away": 4,
+  "shots_on_target_home": 2,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "24/25"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/como-roma/cebseeb#id:13981703",
+  "sofascore_event_id": "13981703",
+  "home_team": "Como",
+  "away_team": "Roma",
+  "match_date_text": "15/03/2026",
+  "referee": "Davide Massa",
+  "corners_home": 7,
+  "corners_away": 1,
+  "shots_on_target_home": 7,
+  "shots_on_target_away": 1,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "25/26"
+}

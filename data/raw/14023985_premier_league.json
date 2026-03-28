@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/liverpool-wolverhampton/dsU#id:14023985",
+  "sofascore_event_id": "14023985",
+  "home_team": "Wolverhampton",
+  "away_team": "Liverpool",
+  "match_date_text": "03/03/2026",
+  "referee": "Thomas Bramall",
+  "corners_home": 2,
+  "corners_away": 11,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 7,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "25/26"
+}

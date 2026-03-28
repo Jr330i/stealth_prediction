@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/inter-milan/RdbsXdb#id:13981700",
+  "sofascore_event_id": "13981700",
+  "home_team": "Milan",
+  "away_team": "Inter",
+  "match_date_text": "08/03/2026",
+  "referee": "Daniele Doveri",
+  "corners_home": 1,
+  "corners_away": 6,
+  "shots_on_target_home": 2,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "25/26"
+}

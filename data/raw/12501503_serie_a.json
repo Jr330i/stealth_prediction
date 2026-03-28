@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/monza-milan/RdbsEeb#id:12501503",
+  "sofascore_event_id": "12501503",
+  "home_team": "Milan",
+  "away_team": "Monza",
+  "match_date_text": "24/05/2025",
+  "referee": "Daniele Rutella",
+  "corners_home": 4,
+  "corners_away": 6,
+  "shots_on_target_home": 6,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "24/25"
+}

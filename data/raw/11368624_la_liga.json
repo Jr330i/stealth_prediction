@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/sevilla-athletic-club/AgbsIgb#id:11368624",
+  "sofascore_event_id": "11368624",
+  "home_team": "Athletic Club",
+  "away_team": "Sevilla",
+  "match_date_text": "19/05/2024",
+  "referee": "Juan Luis Pulido Santana",
+  "corners_home": 8,
+  "corners_away": 3,
+  "shots_on_target_home": 6,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "23/24"
+}

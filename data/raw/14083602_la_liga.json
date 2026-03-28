@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/atletico-madrid-real-sociedad/zgbsLgb#id:14083602",
+  "sofascore_event_id": "14083602",
+  "home_team": "Atlético Madrid",
+  "away_team": "Real Sociedad",
+  "match_date_text": "07/03/2026",
+  "referee": "Adrian Cordero Vega",
+  "corners_home": 8,
+  "corners_away": 1,
+  "shots_on_target_home": 9,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "25/26"
+}

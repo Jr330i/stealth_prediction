@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/getafe-atletico-madrid/Lgbsjhb#id:11368646",
+  "sofascore_event_id": "11368646",
+  "home_team": "Getafe",
+  "away_team": "Atlético Madrid",
+  "match_date_text": "15/05/2024",
+  "referee": "Mario Melero Lopez",
+  "corners_home": 6,
+  "corners_away": 3,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "23/24"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/hellas-verona-udinese/Vdbsbeb#id:11406785",
+  "sofascore_event_id": "11406785",
+  "home_team": "Hellas Verona",
+  "away_team": "Udinese",
+  "match_date_text": "20/04/2024",
+  "referee": "Marco Guida",
+  "corners_home": 10,
+  "corners_away": 6,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 1,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "23/24"
+}

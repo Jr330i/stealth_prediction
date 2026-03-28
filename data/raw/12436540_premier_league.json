@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/aston-villa-manchester-united/KP#id:12436540",
+  "sofascore_event_id": "12436540",
+  "home_team": "Manchester United",
+  "away_team": "Aston Villa",
+  "match_date_text": "25/05/2025",
+  "referee": "Thomas Bramall",
+  "corners_home": 4,
+  "corners_away": 3,
+  "shots_on_target_home": 10,
+  "shots_on_target_away": 1,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "24/25"
+}

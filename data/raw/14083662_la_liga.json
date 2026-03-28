@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/rayo-vallecano-barcelona/rgbstgb#id:14083662",
+  "sofascore_event_id": "14083662",
+  "home_team": "Barcelona",
+  "away_team": "Rayo Vallecano",
+  "match_date_text": "22/03/2026",
+  "referee": "Adrian Cordero Vega",
+  "corners_home": 6,
+  "corners_away": 9,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "25/26"
+}

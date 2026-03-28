@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/fiorentina-venezia/NdbsTdb#id:12501532",
+  "sofascore_event_id": "12501532",
+  "home_team": "Venezia",
+  "away_team": "Fiorentina",
+  "match_date_text": "12/05/2025",
+  "referee": "Matteo Marchetti",
+  "corners_home": 1,
+  "corners_away": 5,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "24/25"
+}

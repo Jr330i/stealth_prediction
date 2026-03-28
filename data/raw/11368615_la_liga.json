@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/valencia-celta-vigo/wgbsDgb#id:11368615",
+  "sofascore_event_id": "11368615",
+  "home_team": "Celta Vigo",
+  "away_team": "Valencia",
+  "match_date_text": "26/05/2024",
+  "referee": "Miguel Angel Ortiz Arias",
+  "corners_home": 2,
+  "corners_away": 2,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 1,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "23/24"
+}

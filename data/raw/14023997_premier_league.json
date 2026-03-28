@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/bournemouth-manchester-united/Kkb#id:14023997",
+  "sofascore_event_id": "14023997",
+  "home_team": "Bournemouth",
+  "away_team": "Manchester United",
+  "match_date_text": "20/03/2026",
+  "referee": "Stuart Attwell",
+  "corners_home": 6,
+  "corners_away": 8,
+  "shots_on_target_home": 5,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "25/26"
+}

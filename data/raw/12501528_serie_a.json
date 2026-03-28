@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/roma-atalanta/Ldbsceb#id:12501528",
+  "sofascore_event_id": "12501528",
+  "home_team": "Atalanta",
+  "away_team": "Roma",
+  "match_date_text": "12/05/2025",
+  "referee": "Simone Sozza",
+  "corners_home": 8,
+  "corners_away": 7,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "24/25"
+}

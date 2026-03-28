@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/empoli-lazio/Zdbsfeb#id:11406740",
+  "sofascore_event_id": "11406740",
+  "home_team": "Lazio",
+  "away_team": "Empoli",
+  "match_date_text": "12/05/2024",
+  "referee": "Gianluca Aureliano",
+  "corners_home": 7,
+  "corners_away": 7,
+  "shots_on_target_home": 5,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "23/24"
+}

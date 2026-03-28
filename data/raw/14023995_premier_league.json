@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/fulham-nottingham-forest/osT#id:14023995",
+  "sofascore_event_id": "14023995",
+  "home_team": "Nottingham Forest",
+  "away_team": "Fulham",
+  "match_date_text": "15/03/2026",
+  "referee": "Samuel Barrott",
+  "corners_home": 5,
+  "corners_away": 4,
+  "shots_on_target_home": 2,
+  "shots_on_target_away": 1,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "25/26"
+}

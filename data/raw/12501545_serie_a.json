@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/roma-milan/Rdbsceb#id:12501545",
+  "sofascore_event_id": "12501545",
+  "home_team": "Roma",
+  "away_team": "Milan",
+  "match_date_text": "18/05/2025",
+  "referee": "Marco Piccinini",
+  "corners_home": 4,
+  "corners_away": 2,
+  "shots_on_target_home": 6,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "24/25"
+}

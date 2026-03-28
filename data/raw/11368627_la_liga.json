@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/granada-celta-vigo/wgbsEAn#id:11368627",
+  "sofascore_event_id": "11368627",
+  "home_team": "Granada",
+  "away_team": "Celta Vigo",
+  "match_date_text": "19/05/2024",
+  "referee": "Javier Alberola Rojas",
+  "corners_home": 10,
+  "corners_away": 2,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "23/24"
+}

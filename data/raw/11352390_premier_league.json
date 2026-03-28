@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/arsenal-aston-villa/PR#id:11352390",
+  "sofascore_event_id": "11352390",
+  "home_team": "Arsenal",
+  "away_team": "Aston Villa",
+  "match_date_text": "14/04/2024",
+  "referee": "David Coote",
+  "corners_home": 4,
+  "corners_away": 6,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "23/24"
+}

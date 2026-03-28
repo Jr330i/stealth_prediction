@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/pisa-cagliari/uebsMeb#id:13981706",
+  "sofascore_event_id": "13981706",
+  "home_team": "Pisa",
+  "away_team": "Cagliari",
+  "match_date_text": "15/03/2026",
+  "referee": "Federico La Penna",
+  "corners_home": 1,
+  "corners_away": 5,
+  "shots_on_target_home": 6,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "25/26"
+}

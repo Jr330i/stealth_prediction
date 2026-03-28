@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/west-ham-united-manchester-city/rM#id:14023993",
+  "sofascore_event_id": "14023993",
+  "home_team": "West Ham United",
+  "away_team": "Manchester City",
+  "match_date_text": "14/03/2026",
+  "referee": "Michael Oliver",
+  "corners_home": 1,
+  "corners_away": 15,
+  "shots_on_target_home": 1,
+  "shots_on_target_away": 6,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "25/26"
+}

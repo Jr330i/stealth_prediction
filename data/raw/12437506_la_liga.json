@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/real-madrid-real-sociedad/zgbsEgb#id:12437506",
+  "sofascore_event_id": "12437506",
+  "home_team": "Real Madrid",
+  "away_team": "Real Sociedad",
+  "match_date_text": "24/05/2025",
+  "referee": "Mario Melero Lopez",
+  "corners_home": 11,
+  "corners_away": 4,
+  "shots_on_target_home": 8,
+  "shots_on_target_away": 1,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "24/25"
+}

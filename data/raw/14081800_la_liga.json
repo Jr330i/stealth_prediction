@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/real-oviedo-espanyol/ogbsbhb#id:14081800",
+  "sofascore_event_id": "14081800",
+  "home_team": "Espanyol",
+  "away_team": "Real Oviedo",
+  "match_date_text": "09/03/2026",
+  "referee": "Javier Alberola Rojas",
+  "corners_home": 8,
+  "corners_away": 0,
+  "shots_on_target_home": 9,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "25/26"
+}

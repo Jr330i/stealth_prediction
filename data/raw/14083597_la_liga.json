@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/athletic-club-barcelona/rgbsAgb#id:14083597",
+  "sofascore_event_id": "14083597",
+  "home_team": "Athletic Club",
+  "away_team": "Barcelona",
+  "match_date_text": "07/03/2026",
+  "referee": "José Luis Munuera Montero",
+  "corners_home": 2,
+  "corners_away": 4,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "25/26"
+}

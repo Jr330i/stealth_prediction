@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/getafe-mallorca/Bgbsjhb#id:11368618",
+  "sofascore_event_id": "11368618",
+  "home_team": "Getafe",
+  "away_team": "Mallorca",
+  "match_date_text": "26/05/2024",
+  "referee": "Victor Garcia Verdura",
+  "corners_home": 3,
+  "corners_away": 4,
+  "shots_on_target_home": 6,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "23/24"
+}

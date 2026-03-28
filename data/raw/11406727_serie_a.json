@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/lazio-inter/XdbsZdb#id:11406727",
+  "sofascore_event_id": "11406727",
+  "home_team": "Inter",
+  "away_team": "Lazio",
+  "match_date_text": "19/05/2024",
+  "referee": "Juan Luca Sacchi",
+  "corners_home": 8,
+  "corners_away": 0,
+  "shots_on_target_home": 7,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "23/24"
+}

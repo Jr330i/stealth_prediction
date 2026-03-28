@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/getafe-celta-vigo/wgbsjhb#id:12437516",
+  "sofascore_event_id": "12437516",
+  "home_team": "Getafe",
+  "away_team": "Celta Vigo",
+  "match_date_text": "24/05/2025",
+  "referee": "Juan Martinez Munuera",
+  "corners_home": 2,
+  "corners_away": 6,
+  "shots_on_target_home": 1,
+  "shots_on_target_away": 8,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "24/25"
+}

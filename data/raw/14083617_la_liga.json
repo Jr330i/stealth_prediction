@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/sevilla-barcelona/rgbsIgb#id:14083617",
+  "sofascore_event_id": "14083617",
+  "home_team": "Barcelona",
+  "away_team": "Sevilla",
+  "match_date_text": "15/03/2026",
+  "referee": "Juan Martinez Munuera",
+  "corners_home": 3,
+  "corners_away": 4,
+  "shots_on_target_home": 8,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "25/26"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/bournemouth-brentford/abskb#id:11352519",
+  "sofascore_event_id": "11352519",
+  "home_team": "Bournemouth",
+  "away_team": "Brentford",
+  "match_date_text": "11/05/2024",
+  "referee": "Matt Donohue",
+  "corners_home": 3,
+  "corners_away": 8,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "23/24"
+}

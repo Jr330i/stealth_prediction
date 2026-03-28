@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/bournemouth-everton/Yskb#id:14025191",
+  "sofascore_event_id": "14025191",
+  "home_team": "Everton",
+  "away_team": "Bournemouth",
+  "match_date_text": "10/02/2026",
+  "referee": "Andy Madley",
+  "corners_home": 7,
+  "corners_away": 2,
+  "shots_on_target_home": 6,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "25/26"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/sevilla-rayo-vallecano/tgbsIgb#id:14081804",
+  "sofascore_event_id": "14081804",
+  "home_team": "Sevilla",
+  "away_team": "Rayo Vallecano",
+  "match_date_text": "08/03/2026",
+  "referee": "Alejandro Muñiz Ruiz",
+  "corners_home": 6,
+  "corners_away": 2,
+  "shots_on_target_home": 2,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "25/26"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/chelsea-nottingham-forest/osN#id:11352539",
+  "sofascore_event_id": "11352539",
+  "home_team": "Nottingham Forest",
+  "away_team": "Chelsea",
+  "match_date_text": "11/05/2024",
+  "referee": "Tony Harrington",
+  "corners_home": 5,
+  "corners_away": 6,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "23/24"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/cremonese-parma/Pdbslfb#id:13981721",
+  "sofascore_event_id": "13981721",
+  "home_team": "Parma",
+  "away_team": "Cremonese",
+  "match_date_text": "21/03/2026",
+  "referee": "Michael Fabbri",
+  "corners_home": 3,
+  "corners_away": 1,
+  "shots_on_target_home": 1,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "25/26"
+}

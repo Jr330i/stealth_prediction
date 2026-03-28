@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/deportivo-alaves-osasuna/vgbsKhb#id:12437507",
+  "sofascore_event_id": "12437507",
+  "home_team": "Deportivo Alavés",
+  "away_team": "Osasuna",
+  "match_date_text": "24/05/2025",
+  "referee": "Guillermo Cuadra Fernandez",
+  "corners_home": 5,
+  "corners_away": 9,
+  "shots_on_target_home": 5,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "24/25"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/nottingham-forest-wolverhampton/dso#id:14025194",
+  "sofascore_event_id": "14025194",
+  "home_team": "Nottingham Forest",
+  "away_team": "Wolverhampton",
+  "match_date_text": "11/02/2026",
+  "referee": "Tim Robinson",
+  "corners_home": 8,
+  "corners_away": 2,
+  "shots_on_target_home": 10,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "25/26"
+}

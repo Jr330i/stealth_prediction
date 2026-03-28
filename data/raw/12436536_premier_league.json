@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/bournemouth-leicester-city/Gskb#id:12436536",
+  "sofascore_event_id": "12436536",
+  "home_team": "Bournemouth",
+  "away_team": "Leicester City",
+  "match_date_text": "25/05/2025",
+  "referee": "Lewis Smith",
+  "corners_home": 6,
+  "corners_away": 1,
+  "shots_on_target_home": 7,
+  "shots_on_target_away": 0,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "24/25"
+}

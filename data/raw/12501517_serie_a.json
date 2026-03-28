@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/lazio-lecce/OdbsZdb#id:12501517",
+  "sofascore_event_id": "12501517",
+  "home_team": "Lazio",
+  "away_team": "Lecce",
+  "match_date_text": "25/05/2025",
+  "referee": "Michael Fabbri",
+  "corners_home": 14,
+  "corners_away": 4,
+  "shots_on_target_home": 7,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "24/25"
+}

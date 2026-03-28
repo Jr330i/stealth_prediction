@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/getafe-villarreal/ugbsjhb#id:14083378",
+  "sofascore_event_id": "14083378",
+  "home_team": "Getafe",
+  "away_team": "Villarreal",
+  "match_date_text": "14/02/2026",
+  "referee": "Miguel Sesma Espinosa",
+  "corners_home": 3,
+  "corners_away": 4,
+  "shots_on_target_home": 2,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "25/26"
+}

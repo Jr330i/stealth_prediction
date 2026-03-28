@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/napoli-roma/cebsoeb#id:13981665",
+  "sofascore_event_id": "13981665",
+  "home_team": "Napoli",
+  "away_team": "Roma",
+  "match_date_text": "15/02/2026",
+  "referee": "Andrea Colombo",
+  "corners_home": 2,
+  "corners_away": 1,
+  "shots_on_target_home": 7,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "25/26"
+}

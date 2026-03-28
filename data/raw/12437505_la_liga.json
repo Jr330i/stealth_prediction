@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/osasuna-espanyol/ogbsvgb#id:12437505",
+  "sofascore_event_id": "12437505",
+  "home_team": "Osasuna",
+  "away_team": "Espanyol",
+  "match_date_text": "18/05/2025",
+  "referee": "Francisco Hernandez Maeso",
+  "corners_home": 8,
+  "corners_away": 6,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 6,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "24/25"
+}

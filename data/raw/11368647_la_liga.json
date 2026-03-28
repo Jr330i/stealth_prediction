@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/girona-fc-villarreal/ugbsoKj#id:11368647",
+  "sofascore_event_id": "11368647",
+  "home_team": "Girona FC",
+  "away_team": "Villarreal",
+  "match_date_text": "14/05/2024",
+  "referee": "José María Sánchez Martínez",
+  "corners_home": 5,
+  "corners_away": 1,
+  "shots_on_target_home": 5,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "23/24"
+}

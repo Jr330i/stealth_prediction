@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/athletic-club-real-betis/qgbsAgb#id:14083657",
+  "sofascore_event_id": "14083657",
+  "home_team": "Athletic Club",
+  "away_team": "Real Betis",
+  "match_date_text": "22/03/2026",
+  "referee": "Alejandro Muñiz Ruiz",
+  "corners_home": 6,
+  "corners_away": 5,
+  "shots_on_target_home": 6,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "25/26"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/sevilla-osasuna/vgbsIgb#id:12437539",
+  "sofascore_event_id": "12437539",
+  "home_team": "Osasuna",
+  "away_team": "Sevilla",
+  "match_date_text": "24/04/2025",
+  "referee": "Adrian Cordero Vega",
+  "corners_home": 4,
+  "corners_away": 4,
+  "shots_on_target_home": 2,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "24/25"
+}

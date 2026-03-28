@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/cadiz-sevilla/IgbsNOb#id:11368655",
+  "sofascore_event_id": "11368655",
+  "home_team": "Sevilla",
+  "away_team": "Cádiz",
+  "match_date_text": "15/05/2024",
+  "referee": "Miguel Angel Ortiz Arias",
+  "corners_home": 1,
+  "corners_away": 9,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 7,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "23/24"
+}

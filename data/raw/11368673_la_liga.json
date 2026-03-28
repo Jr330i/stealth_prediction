@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/getafe-almeria/ihbsjhb#id:11368673",
+  "sofascore_event_id": "11368673",
+  "home_team": "Almería",
+  "away_team": "Getafe",
+  "match_date_text": "27/04/2024",
+  "referee": "Guillermo Cuadra Fernandez",
+  "corners_home": 9,
+  "corners_away": 2,
+  "shots_on_target_home": 11,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "23/24"
+}

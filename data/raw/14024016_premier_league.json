@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/fulham-burnley/gsT#id:14024016",
+  "sofascore_event_id": "14024016",
+  "home_team": "Fulham",
+  "away_team": "Burnley",
+  "match_date_text": "21/03/2026",
+  "referee": "Chris Kavanagh",
+  "corners_home": 6,
+  "corners_away": 6,
+  "shots_on_target_home": 6,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "25/26"
+}

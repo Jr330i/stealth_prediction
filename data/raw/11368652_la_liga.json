@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/villarreal-rayo-vallecano/tgbsugb#id:11368652",
+  "sofascore_event_id": "11368652",
+  "home_team": "Villarreal",
+  "away_team": "Rayo Vallecano",
+  "match_date_text": "28/04/2024",
+  "referee": "Pablo Gonzalez Fuertes",
+  "corners_home": 3,
+  "corners_away": 6,
+  "shots_on_target_home": 7,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "23/24"
+}

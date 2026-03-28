@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/deportivo-alaves-celta-vigo/wgbsKhb#id:11368678",
+  "sofascore_event_id": "11368678",
+  "home_team": "Deportivo Alavés",
+  "away_team": "Celta Vigo",
+  "match_date_text": "27/04/2024",
+  "referee": "Juan Luis Pulido Santana",
+  "corners_home": 8,
+  "corners_away": 3,
+  "shots_on_target_home": 8,
+  "shots_on_target_away": 0,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "23/24"
+}

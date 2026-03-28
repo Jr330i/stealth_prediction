@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/hellas-verona-bologna/Kdbsbeb#id:13981692",
+  "sofascore_event_id": "13981692",
+  "home_team": "Bologna",
+  "away_team": "Hellas Verona",
+  "match_date_text": "08/03/2026",
+  "referee": "Giuseppe Mucera",
+  "corners_home": 5,
+  "corners_away": 3,
+  "shots_on_target_home": 2,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "25/26"
+}

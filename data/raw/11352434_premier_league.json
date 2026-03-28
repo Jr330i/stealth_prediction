@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/luton-town-brentford/absxb#id:11352434",
+  "sofascore_event_id": "11352434",
+  "home_team": "Luton Town",
+  "away_team": "Brentford",
+  "match_date_text": "20/04/2024",
+  "referee": "Jarred Gillett",
+  "corners_home": 4,
+  "corners_away": 9,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 9,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "23/24"
+}

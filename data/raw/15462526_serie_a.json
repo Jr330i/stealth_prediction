@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/como-milan/Rdbseeb#id:15462526",
+  "sofascore_event_id": "15462526",
+  "home_team": "Milan",
+  "away_team": "Como",
+  "match_date_text": "18/02/2026",
+  "referee": "Maurizio Mariani",
+  "corners_home": 4,
+  "corners_away": 4,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "25/26"
+}

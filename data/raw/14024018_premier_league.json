@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/brentford-leeds-united/Jsab#id:14024018",
+  "sofascore_event_id": "14024018",
+  "home_team": "Leeds United",
+  "away_team": "Brentford",
+  "match_date_text": "21/03/2026",
+  "referee": "Jarred Gillett",
+  "corners_home": 6,
+  "corners_away": 2,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "25/26"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/southampton-west-ham-united/MV#id:12436554",
+  "sofascore_event_id": "12436554",
+  "home_team": "West Ham United",
+  "away_team": "Southampton",
+  "match_date_text": "19/04/2025",
+  "referee": "Andrew Kitchen",
+  "corners_home": 2,
+  "corners_away": 5,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "24/25"
+}

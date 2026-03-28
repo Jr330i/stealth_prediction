@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/real-madrid-real-sociedad/zgbsEgb#id:14083418",
+  "sofascore_event_id": "14083418",
+  "home_team": "Real Madrid",
+  "away_team": "Real Sociedad",
+  "match_date_text": "14/02/2026",
+  "referee": "Francisco Hernandez Maeso",
+  "corners_home": 4,
+  "corners_away": 6,
+  "shots_on_target_home": 5,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "25/26"
+}

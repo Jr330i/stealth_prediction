@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/west-ham-united-manchester-united/KM#id:14025203",
+  "sofascore_event_id": "14025203",
+  "home_team": "West Ham United",
+  "away_team": "Manchester United",
+  "match_date_text": "10/02/2026",
+  "referee": "Simon Hooper",
+  "corners_home": 5,
+  "corners_away": 3,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "25/26"
+}

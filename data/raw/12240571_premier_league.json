@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/newcastle-united-manchester-united/DYBe#id:12240571",
+  "sofascore_event_id": "12240571",
+  "home_team": "Manchester United",
+  "away_team": "Newcastle United",
+  "match_date_text": "15/05/2024",
+  "referee": "Robert Jones",
+  "corners_home": 9,
+  "corners_away": 9,
+  "shots_on_target_home": 8,
+  "shots_on_target_away": 8,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "23/24"
+}

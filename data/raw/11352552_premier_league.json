@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/manchester-united-brighton-and-hove-albion/FsK#id:11352552",
+  "sofascore_event_id": "11352552",
+  "home_team": "Brighton & Hove Albion",
+  "away_team": "Manchester United",
+  "match_date_text": "19/05/2024",
+  "referee": "Craig Pawson",
+  "corners_home": 7,
+  "corners_away": 5,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "23/24"
+}

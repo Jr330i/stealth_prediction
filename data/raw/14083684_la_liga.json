@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/sevilla-valencia/DgbsIgb#id:14083684",
+  "sofascore_event_id": "14083684",
+  "home_team": "Sevilla",
+  "away_team": "Valencia",
+  "match_date_text": "21/03/2026",
+  "referee": "Victor Garcia Verdura",
+  "corners_home": 1,
+  "corners_away": 3,
+  "shots_on_target_home": 2,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "25/26"
+}

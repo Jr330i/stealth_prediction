@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/bournemouth-burnley/gskb#id:14023988",
+  "sofascore_event_id": "14023988",
+  "home_team": "Burnley",
+  "away_team": "Bournemouth",
+  "match_date_text": "14/03/2026",
+  "referee": "Peter Bankes",
+  "corners_home": 5,
+  "corners_away": 8,
+  "shots_on_target_home": 2,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "25/26"
+}

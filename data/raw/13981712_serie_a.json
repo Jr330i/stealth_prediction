@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/udinese-juventus/MdbsVdb#id:13981712",
+  "sofascore_event_id": "13981712",
+  "home_team": "Udinese",
+  "away_team": "Juventus",
+  "match_date_text": "14/03/2026",
+  "referee": "Maurizio Mariani",
+  "corners_home": 2,
+  "corners_away": 6,
+  "shots_on_target_home": 2,
+  "shots_on_target_away": 8,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "25/26"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/como-inter/Xdbseeb#id:12501501",
+  "sofascore_event_id": "12501501",
+  "home_team": "Como",
+  "away_team": "Inter",
+  "match_date_text": "23/05/2025",
+  "referee": "Davide Massa",
+  "corners_home": 1,
+  "corners_away": 4,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 7,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "24/25"
+}

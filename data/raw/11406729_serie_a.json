@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/cagliari-fiorentina/Tdbsueb#id:11406729",
+  "sofascore_event_id": "11406729",
+  "home_team": "Cagliari",
+  "away_team": "Fiorentina",
+  "match_date_text": "23/05/2024",
+  "referee": "Alessandro Prontera",
+  "corners_home": 4,
+  "corners_away": 5,
+  "shots_on_target_home": 6,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "23/24"
+}

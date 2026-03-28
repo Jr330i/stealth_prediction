@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/brentford-fulham/Tsab#id:12436586",
+  "sofascore_event_id": "12436586",
+  "home_team": "Brentford",
+  "away_team": "Fulham",
+  "match_date_text": "18/05/2025",
+  "referee": "Jarred Gillett",
+  "corners_home": 5,
+  "corners_away": 3,
+  "shots_on_target_home": 6,
+  "shots_on_target_away": 7,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "24/25"
+}

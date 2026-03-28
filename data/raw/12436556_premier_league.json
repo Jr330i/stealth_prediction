@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/chelsea-nottingham-forest/osN#id:12436556",
+  "sofascore_event_id": "12436556",
+  "home_team": "Nottingham Forest",
+  "away_team": "Chelsea",
+  "match_date_text": "25/05/2025",
+  "referee": "Anthony Taylor",
+  "corners_home": 7,
+  "corners_away": 4,
+  "shots_on_target_home": 2,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "24/25"
+}

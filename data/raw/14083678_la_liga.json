@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/real-oviedo-levante-ud/Zgbsbhb#id:14083678",
+  "sofascore_event_id": "14083678",
+  "home_team": "Levante UD",
+  "away_team": "Real Oviedo",
+  "match_date_text": "21/03/2026",
+  "referee": "Jesus Gil Manzano",
+  "corners_home": 3,
+  "corners_away": 1,
+  "shots_on_target_home": 8,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "25/26"
+}

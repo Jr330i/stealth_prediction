@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/juventus-bologna/KdbsMdb#id:11406747",
+  "sofascore_event_id": "11406747",
+  "home_team": "Bologna",
+  "away_team": "Juventus",
+  "match_date_text": "20/05/2024",
+  "referee": "Giovanni Ayroldi",
+  "corners_home": 3,
+  "corners_away": 2,
+  "shots_on_target_home": 5,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "23/24"
+}

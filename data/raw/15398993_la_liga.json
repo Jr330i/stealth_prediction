@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/levante-ud-villarreal/ugbsZgb#id:15398993",
+  "sofascore_event_id": "15398993",
+  "home_team": "Levante UD",
+  "away_team": "Villarreal",
+  "match_date_text": "18/02/2026",
+  "referee": "Juan Martinez Munuera",
+  "corners_home": 3,
+  "corners_away": 2,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 6,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "25/26"
+}

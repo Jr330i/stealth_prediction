@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/napoli-lecce/Odbsoeb#id:13981708",
+  "sofascore_event_id": "13981708",
+  "home_team": "Napoli",
+  "away_team": "Lecce",
+  "match_date_text": "14/03/2026",
+  "referee": "Rosario Abisso",
+  "corners_home": 7,
+  "corners_away": 7,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "25/26"
+}

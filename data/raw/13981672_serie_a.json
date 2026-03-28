@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/sassuolo-udinese/VdbsTfb#id:13981672",
+  "sofascore_event_id": "13981672",
+  "home_team": "Udinese",
+  "away_team": "Sassuolo",
+  "match_date_text": "15/02/2026",
+  "referee": "Maria Sole Ferrieri Caputi",
+  "corners_home": 7,
+  "corners_away": 6,
+  "shots_on_target_home": 2,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "25/26"
+}

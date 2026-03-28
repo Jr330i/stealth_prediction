@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/newcastle-united-manchester-united/DYBe#id:14023983",
+  "sofascore_event_id": "14023983",
+  "home_team": "Newcastle United",
+  "away_team": "Manchester United",
+  "match_date_text": "04/03/2026",
+  "referee": "Peter Bankes",
+  "corners_home": 2,
+  "corners_away": 4,
+  "shots_on_target_home": 5,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "25/26"
+}

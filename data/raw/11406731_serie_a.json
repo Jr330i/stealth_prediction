@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/genoa-roma/cebsneb#id:11406731",
+  "sofascore_event_id": "11406731",
+  "home_team": "Roma",
+  "away_team": "Genoa",
+  "match_date_text": "19/05/2024",
+  "referee": "Gianluca Manganiello",
+  "corners_home": 6,
+  "corners_away": 3,
+  "shots_on_target_home": 6,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "23/24"
+}

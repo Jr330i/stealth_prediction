@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/girona-fc-atletico-madrid/LgbsoKj#id:12437509",
+  "sofascore_event_id": "12437509",
+  "home_team": "Girona FC",
+  "away_team": "Atlético Madrid",
+  "match_date_text": "25/05/2025",
+  "referee": "Jesus Gil Manzano",
+  "corners_home": 1,
+  "corners_away": 8,
+  "shots_on_target_home": 1,
+  "shots_on_target_away": 11,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "24/25"
+}

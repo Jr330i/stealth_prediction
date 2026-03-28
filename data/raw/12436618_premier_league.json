@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/fulham-chelsea/NsT#id:12436618",
+  "sofascore_event_id": "12436618",
+  "home_team": "Fulham",
+  "away_team": "Chelsea",
+  "match_date_text": "20/04/2025",
+  "referee": "Anthony Taylor",
+  "corners_home": 5,
+  "corners_away": 4,
+  "shots_on_target_home": 1,
+  "shots_on_target_away": 8,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "24/25"
+}

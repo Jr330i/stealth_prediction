@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/mallorca-barcelona/rgbsBgb#id:12437529",
+  "sofascore_event_id": "12437529",
+  "home_team": "Barcelona",
+  "away_team": "Mallorca",
+  "match_date_text": "22/04/2025",
+  "referee": "Miguel Angel Ortiz Arias",
+  "corners_home": 13,
+  "corners_away": 2,
+  "shots_on_target_home": 12,
+  "shots_on_target_away": 0,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "24/25"
+}

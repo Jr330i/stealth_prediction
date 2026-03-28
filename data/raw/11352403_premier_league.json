@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/liverpool-crystal-palace/hsU#id:11352403",
+  "sofascore_event_id": "11352403",
+  "home_team": "Liverpool",
+  "away_team": "Crystal Palace",
+  "match_date_text": "14/04/2024",
+  "referee": "Chris Kavanagh",
+  "corners_home": 11,
+  "corners_away": 1,
+  "shots_on_target_home": 6,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "23/24"
+}

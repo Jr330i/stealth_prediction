@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/inter-torino/WdbsXdb#id:12501529",
+  "sofascore_event_id": "12501529",
+  "home_team": "Torino",
+  "away_team": "Inter",
+  "match_date_text": "11/05/2025",
+  "referee": "Federico La Penna",
+  "corners_home": 9,
+  "corners_away": 3,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 7,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "24/25"
+}

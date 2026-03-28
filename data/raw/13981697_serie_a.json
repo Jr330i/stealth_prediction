@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/pisa-juventus/MdbsMeb#id:13981697",
+  "sofascore_event_id": "13981697",
+  "home_team": "Juventus",
+  "away_team": "Pisa",
+  "match_date_text": "07/03/2026",
+  "referee": "Juan Luca Sacchi",
+  "corners_home": 4,
+  "corners_away": 4,
+  "shots_on_target_home": 7,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "25/26"
+}

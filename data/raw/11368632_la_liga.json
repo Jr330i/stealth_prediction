@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/las-palmas-deportivo-alaves/KhbsCGc#id:11368632",
+  "sofascore_event_id": "11368632",
+  "home_team": "Las Palmas",
+  "away_team": "Deportivo Alavés",
+  "match_date_text": "26/05/2024",
+  "referee": "Francisco Hernandez Maeso",
+  "corners_home": 2,
+  "corners_away": 6,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "23/24"
+}

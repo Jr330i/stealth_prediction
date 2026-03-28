@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/aston-villa-tottenham-hotspur/IP#id:12436577",
+  "sofascore_event_id": "12436577",
+  "home_team": "Aston Villa",
+  "away_team": "Tottenham Hotspur",
+  "match_date_text": "16/05/2025",
+  "referee": "Peter Bankes",
+  "corners_home": 9,
+  "corners_away": 1,
+  "shots_on_target_home": 7,
+  "shots_on_target_away": 1,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "24/25"
+}

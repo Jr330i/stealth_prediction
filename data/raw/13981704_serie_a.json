@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/cremonese-fiorentina/Tdbslfb#id:13981704",
+  "sofascore_event_id": "13981704",
+  "home_team": "Cremonese",
+  "away_team": "Fiorentina",
+  "match_date_text": "16/03/2026",
+  "referee": "Marco Di Bello",
+  "corners_home": 4,
+  "corners_away": 6,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 6,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "25/26"
+}

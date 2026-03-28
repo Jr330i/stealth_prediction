@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/everton-sheffield-united/psY#id:11352527",
+  "sofascore_event_id": "11352527",
+  "home_team": "Everton",
+  "away_team": "Sheffield United",
+  "match_date_text": "11/05/2024",
+  "referee": "Stuart Attwell",
+  "corners_home": 3,
+  "corners_away": 6,
+  "shots_on_target_home": 6,
+  "shots_on_target_away": 1,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "23/24"
+}

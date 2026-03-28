@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/bournemouth-manchester-city/rkb#id:13854588",
+  "sofascore_event_id": "13854588",
+  "home_team": "Manchester City",
+  "away_team": "Bournemouth",
+  "match_date_text": "20/05/2025",
+  "referee": "Thomas Bramall",
+  "corners_home": 3,
+  "corners_away": 1,
+  "shots_on_target_home": 5,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "24/25"
+}

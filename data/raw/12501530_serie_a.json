@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/lazio-juventus/MdbsZdb#id:12501530",
+  "sofascore_event_id": "12501530",
+  "home_team": "Lazio",
+  "away_team": "Juventus",
+  "match_date_text": "10/05/2025",
+  "referee": "Davide Massa",
+  "corners_home": 3,
+  "corners_away": 3,
+  "shots_on_target_home": 6,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "24/25"
+}

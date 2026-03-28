@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/frosinone-monza/Eebsbgb#id:11406732",
+  "sofascore_event_id": "11406732",
+  "home_team": "Monza",
+  "away_team": "Frosinone",
+  "match_date_text": "19/05/2024",
+  "referee": "Michael Fabbri",
+  "corners_home": 3,
+  "corners_away": 4,
+  "shots_on_target_home": 2,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "23/24"
+}

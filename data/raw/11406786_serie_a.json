@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/monza-atalanta/LdbsEeb#id:11406786",
+  "sofascore_event_id": "11406786",
+  "home_team": "Monza",
+  "away_team": "Atalanta",
+  "match_date_text": "21/04/2024",
+  "referee": "Antonio Giua",
+  "corners_home": 2,
+  "corners_away": 8,
+  "shots_on_target_home": 2,
+  "shots_on_target_away": 6,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "23/24"
+}

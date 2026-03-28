@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/cremonese-genoa/nebslfb#id:13981657",
+  "sofascore_event_id": "13981657",
+  "home_team": "Cremonese",
+  "away_team": "Genoa",
+  "match_date_text": "15/02/2026",
+  "referee": "Simone Sozza",
+  "corners_home": 6,
+  "corners_away": 11,
+  "shots_on_target_home": 8,
+  "shots_on_target_away": 6,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "25/26"
+}

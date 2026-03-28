@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/elche-athletic-club/AgbsWgb#id:14083549",
+  "sofascore_event_id": "14083549",
+  "home_team": "Athletic Club",
+  "away_team": "Elche",
+  "match_date_text": "20/02/2026",
+  "referee": "Alejandro Hernandez",
+  "corners_home": 4,
+  "corners_away": 1,
+  "shots_on_target_home": 8,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "25/26"
+}

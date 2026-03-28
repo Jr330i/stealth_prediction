@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/west-ham-united-manchester-city/rM#id:11352571",
+  "sofascore_event_id": "11352571",
+  "home_team": "Manchester City",
+  "away_team": "West Ham United",
+  "match_date_text": "19/05/2024",
+  "referee": "John Brooks",
+  "corners_home": 11,
+  "corners_away": 2,
+  "shots_on_target_home": 12,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "23/24"
+}

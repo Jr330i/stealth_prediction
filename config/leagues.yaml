@@ -1,0 +1,41 @@
+# Leagues to scrape (completed matches). URLs: scraper.tournament_results_url
+# season_id / label: refresh via  python run_pipeline.py discover-seasons
+# Manual check: …/football/tournament/<country>/<slug>/<tid>/season/<season_id>
+
+leagues:
+- id: premier_league
+  name: Premier League
+  country_slug: england
+  tournament_slug: premier-league
+  sofascore_tournament_id: '17'
+  seasons:
+  - season_id: '52186'
+    label: 23/24
+  - season_id: '61627'
+    label: 24/25
+  - season_id: '76986'
+    label: 25/26
+- id: la_liga
+  name: La Liga
+  country_slug: spain
+  tournament_slug: laliga
+  sofascore_tournament_id: '8'
+  seasons:
+  - season_id: '52376'
+    label: 23/24
+  - season_id: '61643'
+    label: 24/25
+  - season_id: '77559'
+    label: 25/26
+- id: serie_a
+  name: Serie A
+  country_slug: italy
+  tournament_slug: serie-a
+  sofascore_tournament_id: '23'
+  seasons:
+  - season_id: '52760'
+    label: 23/24
+  - season_id: '63515'
+    label: 24/25
+  - season_id: '76457'
+    label: 25/26

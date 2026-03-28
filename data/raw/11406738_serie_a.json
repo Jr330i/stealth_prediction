@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/napoli-bologna/Kdbsoeb#id:11406738",
+  "sofascore_event_id": "11406738",
+  "home_team": "Napoli",
+  "away_team": "Bologna",
+  "match_date_text": "11/05/2024",
+  "referee": "Luca Pairetto",
+  "corners_home": 9,
+  "corners_away": 3,
+  "shots_on_target_home": 6,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "23/24"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/real-oviedo-valencia/Dgbsbhb#id:14083627",
+  "sofascore_event_id": "14083627",
+  "home_team": "Real Oviedo",
+  "away_team": "Valencia",
+  "match_date_text": "14/03/2026",
+  "referee": "Miguel Sesma Espinosa",
+  "corners_home": 4,
+  "corners_away": 7,
+  "shots_on_target_home": 6,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "25/26"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/villarreal-barcelona/rgbsugb#id:12437489",
+  "sofascore_event_id": "12437489",
+  "home_team": "Barcelona",
+  "away_team": "Villarreal",
+  "match_date_text": "18/05/2025",
+  "referee": "José Luis Munuera Montero",
+  "corners_home": 11,
+  "corners_away": 3,
+  "shots_on_target_home": 9,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "24/25"
+}

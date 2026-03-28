@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/everton-newcastle-united/OY#id:12436541",
+  "sofascore_event_id": "12436541",
+  "home_team": "Newcastle United",
+  "away_team": "Everton",
+  "match_date_text": "25/05/2025",
+  "referee": "Tony Harrington",
+  "corners_home": 12,
+  "corners_away": 3,
+  "shots_on_target_home": 6,
+  "shots_on_target_away": 6,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "24/25"
+}

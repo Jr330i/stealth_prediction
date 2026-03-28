@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/bournemouth-brentford/abskb#id:14023980",
+  "sofascore_event_id": "14023980",
+  "home_team": "Bournemouth",
+  "away_team": "Brentford",
+  "match_date_text": "03/03/2026",
+  "referee": "Craig Pawson",
+  "corners_home": 4,
+  "corners_away": 3,
+  "shots_on_target_home": 2,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "25/26"
+}

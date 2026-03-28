@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/girona-fc-real-sociedad/zgbsoKj#id:12437578",
+  "sofascore_event_id": "12437578",
+  "home_team": "Real Sociedad",
+  "away_team": "Girona FC",
+  "match_date_text": "18/05/2025",
+  "referee": "Miguel Angel Ortiz Arias",
+  "corners_home": 9,
+  "corners_away": 2,
+  "shots_on_target_home": 9,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "24/25"
+}

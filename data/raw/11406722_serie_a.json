@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/monza-juventus/MdbsEeb#id:11406722",
+  "sofascore_event_id": "11406722",
+  "home_team": "Juventus",
+  "away_team": "Monza",
+  "match_date_text": "25/05/2024",
+  "referee": "Maria Sole Ferrieri Caputi",
+  "corners_home": 3,
+  "corners_away": 4,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "23/24"
+}

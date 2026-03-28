@@ -1,0 +1,20 @@
+# NBA pipeline — separate from football. Adjust season each year.
+season: "2025-26"
+league_id: "00"
+# Days ahead to scan for upcoming games (ScoreboardV3 is per calendar day)
+schedule_horizon_days: 4
+# Minimum completed games before we emit a player projection
+player_min_games: 5
+# P(over book total line) uses Normal approx: total ~ N(μ, σ²), μ = pred home+away, σ below.
+betting:
+  game_total_sigma: 14.0
+
+modeling:
+  random_state: 42
+  train_val_split: 0.15
+  xgb:
+    n_estimators: 300
+    max_depth: 4
+    learning_rate: 0.06
+    subsample: 0.85
+    colsample_bytree: 0.85

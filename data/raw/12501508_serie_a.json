@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/roma-torino/Wdbsceb#id:12501508",
+  "sofascore_event_id": "12501508",
+  "home_team": "Torino",
+  "away_team": "Roma",
+  "match_date_text": "25/05/2025",
+  "referee": "Marco Di Bello",
+  "corners_home": 2,
+  "corners_away": 1,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "24/25"
+}

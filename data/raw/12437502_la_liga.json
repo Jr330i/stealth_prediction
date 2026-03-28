@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/atletico-madrid-osasuna/vgbsLgb#id:12437502",
+  "sofascore_event_id": "12437502",
+  "home_team": "Osasuna",
+  "away_team": "Atlético Madrid",
+  "match_date_text": "15/05/2025",
+  "referee": "Mario Melero Lopez",
+  "corners_home": 3,
+  "corners_away": 5,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "24/25"
+}

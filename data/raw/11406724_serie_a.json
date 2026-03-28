@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/hellas-verona-inter/Xdbsbeb#id:11406724",
+  "sofascore_event_id": "11406724",
+  "home_team": "Hellas Verona",
+  "away_team": "Inter",
+  "match_date_text": "26/05/2024",
+  "referee": "Luca Zufferli",
+  "corners_home": 9,
+  "corners_away": 3,
+  "shots_on_target_home": 8,
+  "shots_on_target_away": 11,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "23/24"
+}

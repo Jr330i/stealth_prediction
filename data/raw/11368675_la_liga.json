@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/cadiz-mallorca/BgbsNOb#id:11368675",
+  "sofascore_event_id": "11368675",
+  "home_team": "Cádiz",
+  "away_team": "Mallorca",
+  "match_date_text": "28/04/2024",
+  "referee": "Isidro Diaz de Mera Escuderos",
+  "corners_home": 3,
+  "corners_away": 1,
+  "shots_on_target_home": 2,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "23/24"
+}

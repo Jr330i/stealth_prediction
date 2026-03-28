@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/atletico-madrid-rayo-vallecano/tgbsLgb#id:14083472",
+  "sofascore_event_id": "14083472",
+  "home_team": "Rayo Vallecano",
+  "away_team": "Atlético Madrid",
+  "match_date_text": "15/02/2026",
+  "referee": "Ricardo De Burgos Bengoetxea",
+  "corners_home": 4,
+  "corners_away": 8,
+  "shots_on_target_home": 9,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "25/26"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/ipswich-town-leicester-city/GsH#id:12436534",
+  "sofascore_event_id": "12436534",
+  "home_team": "Leicester City",
+  "away_team": "Ipswich Town",
+  "match_date_text": "18/05/2025",
+  "referee": "Andrew Kitchen",
+  "corners_home": 2,
+  "corners_away": 2,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "24/25"
+}

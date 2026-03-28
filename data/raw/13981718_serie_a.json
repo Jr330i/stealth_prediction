@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/pisa-como/eebsMeb#id:13981718",
+  "sofascore_event_id": "13981718",
+  "home_team": "Como",
+  "away_team": "Pisa",
+  "match_date_text": "22/03/2026",
+  "referee": "Luca Pairetto",
+  "corners_home": 7,
+  "corners_away": 1,
+  "shots_on_target_home": 7,
+  "shots_on_target_away": 0,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "25/26"
+}

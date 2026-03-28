@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/cagliari-milan/Rdbsueb#id:11406739",
+  "sofascore_event_id": "11406739",
+  "home_team": "Milan",
+  "away_team": "Cagliari",
+  "match_date_text": "11/05/2024",
+  "referee": "Simone Sozza",
+  "corners_home": 6,
+  "corners_away": 3,
+  "shots_on_target_home": 10,
+  "shots_on_target_away": 7,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "23/24"
+}

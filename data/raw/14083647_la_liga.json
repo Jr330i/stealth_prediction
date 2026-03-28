@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/levante-ud-rayo-vallecano/tgbsZgb#id:14083647",
+  "sofascore_event_id": "14083647",
+  "home_team": "Rayo Vallecano",
+  "away_team": "Levante UD",
+  "match_date_text": "16/03/2026",
+  "referee": "César Soto Grado",
+  "corners_home": 5,
+  "corners_away": 6,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "25/26"
+}

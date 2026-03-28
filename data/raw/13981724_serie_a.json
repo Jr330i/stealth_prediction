@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/torino-milan/RdbsWdb#id:13981724",
+  "sofascore_event_id": "13981724",
+  "home_team": "Milan",
+  "away_team": "Torino",
+  "match_date_text": "21/03/2026",
+  "referee": "Francesco Fourneau",
+  "corners_home": 4,
+  "corners_away": 6,
+  "shots_on_target_home": 6,
+  "shots_on_target_away": 7,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "25/26"
+}

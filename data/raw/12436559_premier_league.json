@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/fulham-manchester-city/rsT#id:12436559",
+  "sofascore_event_id": "12436559",
+  "home_team": "Fulham",
+  "away_team": "Manchester City",
+  "match_date_text": "25/05/2025",
+  "referee": "Andy Madley",
+  "corners_home": 1,
+  "corners_away": 6,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "24/25"
+}

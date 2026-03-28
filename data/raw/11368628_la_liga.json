@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/deportivo-alaves-getafe/jhbsKhb#id:11368628",
+  "sofascore_event_id": "11368628",
+  "home_team": "Deportivo Alavés",
+  "away_team": "Getafe",
+  "match_date_text": "18/05/2024",
+  "referee": "Jorge Figueroa Vazquez",
+  "corners_home": 2,
+  "corners_away": 1,
+  "shots_on_target_home": 2,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "23/24"
+}

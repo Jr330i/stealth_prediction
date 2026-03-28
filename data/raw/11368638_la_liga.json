@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/girona-fc-valencia/DgbsoKj#id:11368638",
+  "sofascore_event_id": "11368638",
+  "home_team": "Valencia",
+  "away_team": "Girona FC",
+  "match_date_text": "19/05/2024",
+  "referee": "Guillermo Cuadra Fernandez",
+  "corners_home": 5,
+  "corners_away": 4,
+  "shots_on_target_home": 6,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "23/24"
+}

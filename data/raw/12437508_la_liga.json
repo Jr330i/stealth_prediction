@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/mallorca-rayo-vallecano/tgbsBgb#id:12437508",
+  "sofascore_event_id": "12437508",
+  "home_team": "Rayo Vallecano",
+  "away_team": "Mallorca",
+  "match_date_text": "24/05/2025",
+  "referee": "Ricardo De Burgos Bengoetxea",
+  "corners_home": 11,
+  "corners_away": 2,
+  "shots_on_target_home": 8,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "24/25"
+}

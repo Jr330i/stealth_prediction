@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/rayo-vallecano-real-betis/qgbstgb#id:12437504",
+  "sofascore_event_id": "12437504",
+  "home_team": "Rayo Vallecano",
+  "away_team": "Real Betis",
+  "match_date_text": "15/05/2025",
+  "referee": "Pablo Gonzalez Fuertes",
+  "corners_home": 10,
+  "corners_away": 7,
+  "shots_on_target_home": 6,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "24/25"
+}

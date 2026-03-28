@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/napoli-lecce/Odbsoeb#id:11406748",
+  "sofascore_event_id": "11406748",
+  "home_team": "Napoli",
+  "away_team": "Lecce",
+  "match_date_text": "26/05/2024",
+  "referee": "Federico Dionisi",
+  "corners_home": 4,
+  "corners_away": 1,
+  "shots_on_target_home": 5,
+  "shots_on_target_away": 0,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "23/24"
+}

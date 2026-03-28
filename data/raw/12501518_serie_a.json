@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/milan-bologna/KdbsRdb#id:12501518",
+  "sofascore_event_id": "12501518",
+  "home_team": "Milan",
+  "away_team": "Bologna",
+  "match_date_text": "09/05/2025",
+  "referee": "Livio Marinelli",
+  "corners_home": 3,
+  "corners_away": 4,
+  "shots_on_target_home": 5,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "24/25"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/inter-fiorentina/TdbsXdb#id:13981715",
+  "sofascore_event_id": "13981715",
+  "home_team": "Fiorentina",
+  "away_team": "Inter",
+  "match_date_text": "22/03/2026",
+  "referee": "Andrea Colombo",
+  "corners_home": 3,
+  "corners_away": 5,
+  "shots_on_target_home": 6,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "25/26"
+}

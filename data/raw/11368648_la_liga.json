@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/valencia-real-sociedad/zgbsDgb#id:11368648",
+  "sofascore_event_id": "11368648",
+  "home_team": "Real Sociedad",
+  "away_team": "Valencia",
+  "match_date_text": "16/05/2024",
+  "referee": "César Soto Grado",
+  "corners_home": 3,
+  "corners_away": 3,
+  "shots_on_target_home": 5,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "23/24"
+}

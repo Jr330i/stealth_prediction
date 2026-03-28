@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/newcastle-united-tottenham-hotspur/IO#id:14025200",
+  "sofascore_event_id": "14025200",
+  "home_team": "Tottenham Hotspur",
+  "away_team": "Newcastle United",
+  "match_date_text": "10/02/2026",
+  "referee": "Anthony Taylor",
+  "corners_home": 2,
+  "corners_away": 12,
+  "shots_on_target_home": 2,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "25/26"
+}

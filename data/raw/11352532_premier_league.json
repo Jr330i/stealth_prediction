@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/arsenal-manchester-united/KR#id:11352532",
+  "sofascore_event_id": "11352532",
+  "home_team": "Manchester United",
+  "away_team": "Arsenal",
+  "match_date_text": "12/05/2024",
+  "referee": "Paul Tierney",
+  "corners_home": 4,
+  "corners_away": 7,
+  "shots_on_target_home": 2,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "23/24"
+}

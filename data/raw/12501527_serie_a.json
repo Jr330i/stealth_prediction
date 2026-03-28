@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/udinese-fiorentina/TdbsVdb#id:12501527",
+  "sofascore_event_id": "12501527",
+  "home_team": "Udinese",
+  "away_team": "Fiorentina",
+  "match_date_text": "25/05/2025",
+  "referee": "Matteo Marcenaro",
+  "corners_home": 2,
+  "corners_away": 8,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 11,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "24/25"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/genoa-hellas-verona/bebsneb#id:13981710",
+  "sofascore_event_id": "13981710",
+  "home_team": "Hellas Verona",
+  "away_team": "Genoa",
+  "match_date_text": "15/03/2026",
+  "referee": "Matteo Marchetti",
+  "corners_home": 4,
+  "corners_away": 2,
+  "shots_on_target_home": 1,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "25/26"
+}

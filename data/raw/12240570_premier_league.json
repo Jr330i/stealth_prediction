@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/chelsea-brighton-and-hove-albion/FsN#id:12240570",
+  "sofascore_event_id": "12240570",
+  "home_team": "Brighton & Hove Albion",
+  "away_team": "Chelsea",
+  "match_date_text": "15/05/2024",
+  "referee": "Michael Salisbury",
+  "corners_home": 4,
+  "corners_away": 6,
+  "shots_on_target_home": 2,
+  "shots_on_target_away": 6,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "23/24"
+}

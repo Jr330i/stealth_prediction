@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/tottenham-hotspur-nottingham-forest/osI#id:12436537",
+  "sofascore_event_id": "12436537",
+  "home_team": "Tottenham Hotspur",
+  "away_team": "Nottingham Forest",
+  "match_date_text": "21/04/2025",
+  "referee": "Peter Bankes",
+  "corners_home": 7,
+  "corners_away": 1,
+  "shots_on_target_home": 6,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "24/25"
+}

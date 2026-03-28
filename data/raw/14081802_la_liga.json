@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/girona-fc-levante-ud/ZgbsoKj#id:14081802",
+  "sofascore_event_id": "14081802",
+  "home_team": "Levante UD",
+  "away_team": "Girona FC",
+  "match_date_text": "07/03/2026",
+  "referee": "Guillermo Cuadra Fernandez",
+  "corners_home": 2,
+  "corners_away": 3,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "25/26"
+}

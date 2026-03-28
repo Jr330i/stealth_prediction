@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/genoa-bologna/Kdbsneb#id:11406723",
+  "sofascore_event_id": "11406723",
+  "home_team": "Genoa",
+  "away_team": "Bologna",
+  "match_date_text": "24/05/2024",
+  "referee": "Alberto Santoro",
+  "corners_home": 3,
+  "corners_away": 6,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 1,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "23/24"
+}

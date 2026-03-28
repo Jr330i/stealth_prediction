@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/tottenham-hotspur-sheffield-united/psI#id:11352574",
+  "sofascore_event_id": "11352574",
+  "home_team": "Sheffield United",
+  "away_team": "Tottenham Hotspur",
+  "match_date_text": "19/05/2024",
+  "referee": "Andy Madley",
+  "corners_home": 2,
+  "corners_away": 6,
+  "shots_on_target_home": 1,
+  "shots_on_target_away": 9,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "23/24"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/bournemouth-aston-villa/Pkb#id:12436570",
+  "sofascore_event_id": "12436570",
+  "home_team": "Bournemouth",
+  "away_team": "Aston Villa",
+  "match_date_text": "10/05/2025",
+  "referee": "Stuart Attwell",
+  "corners_home": 10,
+  "corners_away": 0,
+  "shots_on_target_home": 4,
+  "shots_on_target_away": 3,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "24/25"
+}

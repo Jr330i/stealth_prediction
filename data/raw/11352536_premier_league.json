@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/newcastle-united-brighton-and-hove-albion/FsO#id:11352536",
+  "sofascore_event_id": "11352536",
+  "home_team": "Newcastle United",
+  "away_team": "Brighton & Hove Albion",
+  "match_date_text": "11/05/2024",
+  "referee": "deems it simulation.",
+  "corners_home": 8,
+  "corners_away": 4,
+  "shots_on_target_home": 7,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "23/24"
+}

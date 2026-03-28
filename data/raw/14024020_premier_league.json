@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/tottenham-hotspur-nottingham-forest/osI#id:14024020",
+  "sofascore_event_id": "14024020",
+  "home_team": "Tottenham Hotspur",
+  "away_team": "Nottingham Forest",
+  "match_date_text": "22/03/2026",
+  "referee": "Michael Oliver",
+  "corners_home": 13,
+  "corners_away": 3,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 7,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "25/26"
+}

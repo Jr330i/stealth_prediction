@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/sassuolo-genoa/nebsTfb#id:11406756",
+  "sofascore_event_id": "11406756",
+  "home_team": "Genoa",
+  "away_team": "Sassuolo",
+  "match_date_text": "12/05/2024",
+  "referee": "Maurizio Mariani",
+  "corners_home": 3,
+  "corners_away": 7,
+  "shots_on_target_home": 2,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "23/24"
+}

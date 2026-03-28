@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/genoa-atalanta/Ldbsneb#id:12501535",
+  "sofascore_event_id": "12501535",
+  "home_team": "Genoa",
+  "away_team": "Atalanta",
+  "match_date_text": "17/05/2025",
+  "referee": "Davide Ghersini",
+  "corners_home": 7,
+  "corners_away": 0,
+  "shots_on_target_home": 5,
+  "shots_on_target_away": 6,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "24/25"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/deportivo-alaves-villarreal/ugbsKhb#id:14081806",
+  "sofascore_event_id": "14081806",
+  "home_team": "Deportivo Alavés",
+  "away_team": "Villarreal",
+  "match_date_text": "13/03/2026",
+  "referee": "Alejandro Quintero Gonzalez",
+  "corners_home": 5,
+  "corners_away": 2,
+  "shots_on_target_home": 0,
+  "shots_on_target_away": 4,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "25/26"
+}

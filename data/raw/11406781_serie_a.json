@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/napoli-empoli/febsoeb#id:11406781",
+  "sofascore_event_id": "11406781",
+  "home_team": "Empoli",
+  "away_team": "Napoli",
+  "match_date_text": "20/04/2024",
+  "referee": "Gianluca Manganiello",
+  "corners_home": 2,
+  "corners_away": 8,
+  "shots_on_target_home": 1,
+  "shots_on_target_away": 1,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "23/24"
+}

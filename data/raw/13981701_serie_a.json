@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/cremonese-lecce/Odbslfb#id:13981701",
+  "sofascore_event_id": "13981701",
+  "home_team": "Lecce",
+  "away_team": "Cremonese",
+  "match_date_text": "08/03/2026",
+  "referee": "Simone Sozza",
+  "corners_home": 4,
+  "corners_away": 4,
+  "shots_on_target_home": 3,
+  "shots_on_target_away": 5,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "serie_a",
+  "season_label": "25/26"
+}

@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/girona-fc-osasuna/vgbsoKj#id:14081815",
+  "sofascore_event_id": "14081815",
+  "home_team": "Osasuna",
+  "away_team": "Girona FC",
+  "match_date_text": "21/03/2026",
+  "referee": "Jose Luis Guzman Mansilla",
+  "corners_home": 6,
+  "corners_away": 2,
+  "shots_on_target_home": 11,
+  "shots_on_target_away": 0,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "25/26"
+}

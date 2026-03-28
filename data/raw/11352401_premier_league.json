@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/everton-chelsea/BQy#id:11352401",
+  "sofascore_event_id": "11352401",
+  "home_team": "Chelsea",
+  "away_team": "Everton",
+  "match_date_text": "15/04/2024",
+  "referee": "Paul Tierney",
+  "corners_home": 4,
+  "corners_away": 8,
+  "shots_on_target_home": 10,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "premier_league",
+  "season_label": "23/24"
+}

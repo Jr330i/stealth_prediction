@@ -1,0 +1,60 @@
+# Global scraper and runtime settings (SofaScore automated navigation)
+
+scraper:
+  # Anti-detection: pause between match pages (lower only for local debugging)
+  delay_min_seconds: 8
+  delay_max_seconds: 15
+  max_matches_per_run: 40
+  # Optional: attach to existing Chrome with remote debugging
+  remote_debugging:
+    enabled: false
+    port: 9222
+
+browser:
+  headless: true
+  # playwright-stealth is applied to every context (see session_manager in later days)
+
+paths:
+  config_dir: config
+  data_raw: data/raw
+  data_processed: data/processed
+  models_dir: models
+  reports_dir: reports
+  database: data/processed/matches.sqlite
+
+data_cleaner:
+  # Minimum RapidFuzz WRatio score to map a scraped name onto an existing vocabulary name
+  fuzzy_score_cutoff: 88
+
+# Fuzzy match book CSV rows (no event id) to SofaScore rows by league + teams + date
+odds_link:
+  score_cutoff: 82
+  day_window: 1
+
+# SofaScore API: unique-tournament/<sofascore_tournament_id>/seasons (no browser)
+season_discovery:
+  max_seasons: 3
+  user_agent: "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+
+backfill:
+  # Pause between browser sessions when scraping multiple seasons (seconds)
+  sleep_between_sessions_seconds: 0
+
+modeling:
+  min_train_rows: 30
+  fractional_kelly: 0.25
+  min_edge: 0.03
+  single_bet_cap: 0.05
+  daily_portfolio_cap: 0.18
+  # Stake multiplier for 2nd, 3rd, … bet same league + calendar day (overlap proxy)
+  correlation_same_day_penalty: 0.35
+  ou_line: 9.5
+  random_state: 42
+  train_val_split: 0.2
+  model_path: models/corner_bundle.pkl
+  xgb:
+    n_estimators: 400
+    max_depth: 4
+    learning_rate: 0.06
+    subsample: 0.85
+    colsample_bytree: 0.85

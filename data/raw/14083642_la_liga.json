@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/mallorca-espanyol/ogbsBgb#id:14083642",
+  "sofascore_event_id": "14083642",
+  "home_team": "Mallorca",
+  "away_team": "Espanyol",
+  "match_date_text": "15/03/2026",
+  "referee": "Ricardo De Burgos Bengoetxea",
+  "corners_home": 5,
+  "corners_away": 6,
+  "shots_on_target_home": 12,
+  "shots_on_target_away": 2,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "25/26"
+}

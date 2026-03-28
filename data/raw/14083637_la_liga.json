@@ -1,0 +1,16 @@
+{
+  "match_url": "https://www.sofascore.com/football/match/elche-real-madrid/EgbsWgb#id:14083637",
+  "sofascore_event_id": "14083637",
+  "home_team": "Real Madrid",
+  "away_team": "Elche",
+  "match_date_text": "14/03/2026",
+  "referee": "Jesus Gil Manzano",
+  "corners_home": 5,
+  "corners_away": 4,
+  "shots_on_target_home": 6,
+  "shots_on_target_away": 1,
+  "dangerous_attacks_home": null,
+  "dangerous_attacks_away": null,
+  "league_id": "la_liga",
+  "season_label": "25/26"
+}
