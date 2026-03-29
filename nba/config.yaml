@@ -1,8 +1,21 @@
 # NBA pipeline — separate from football. Adjust season each year.
 season: "2025-26"
 league_id: "00"
+
+# Multi-season ingest (regular season, 30 NBA teams only). Re-run: python -m nba.ingest
+ingest:
+  seasons:
+    - "2023-24"
+    - "2024-25"
+    - "2025-26"
+  regular_season_only: true
+  regular_season_game_id_prefix: "002"
+  nba_teams_only: true
+  player_fetch_delay_s: 0.55
 # Days ahead to scan for upcoming games (ScoreboardV3 is per calendar day)
 schedule_horizon_days: 4
+# Drop games this many hours after scheduled tip (handles Final lagging as status 1, long games ~5h is safe)
+schedule_hide_hours_after_tip: 5
 # Minimum completed games before we emit a player projection
 player_min_games: 5
 # P(over book total line) uses Normal approx: total ~ N(μ, σ²), μ = pred home+away, σ below.
@@ -12,9 +25,18 @@ betting:
 modeling:
   random_state: 42
   train_val_split: 0.15
+  # Blocked walk-forward on the sorted timeline (python -m nba.train --walkforward)
+  walk_forward:
+    enabled: true
+    n_folds: 4
+    val_frac: 0.028
+    min_train_frac: 0.52
   xgb:
-    n_estimators: 300
-    max_depth: 4
-    learning_rate: 0.06
+    n_estimators: 900
+    max_depth: 5
+    learning_rate: 0.05
     subsample: 0.85
     colsample_bytree: 0.85
+    min_child_weight: 4
+    reg_lambda: 1.2
+    early_stopping_rounds: 45

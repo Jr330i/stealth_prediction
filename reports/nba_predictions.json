@@ -1,556 +1,91 @@
 {
   "meta": {
-    "generated_at": "2026-03-28T17:21:30.723113+00:00",
+    "generated_at": "2026-03-29T14:47:10.927056+00:00",
     "season": "2025-26",
-    "team_model_val_mae": 10.776437225341796,
-    "player_model_val_mae": 4.901961456298828,
+    "team_model_val_mae": 9.217913360595704,
+    "player_model_val_mae": 4.724086782455444,
     "game_total_sigma": 14.0,
+    "schedule_hide_hours_after_tip": 5.0,
     "total_probability_note": "P(over) uses a normal tail on \u03bc=predicted total; \u03c3 from nba/config.yaml betting.game_total_sigma."
   },
   "games": [
     {
-      "game_id": "0022501076",
-      "game_date": "2026-03-28",
-      "game_time_utc": "2026-03-28T19:00:00Z",
-      "home_team_id": 1610612749,
-      "away_team_id": 1610612759,
-      "home_tricode": "MIL",
-      "away_tricode": "SAS",
-      "home_name": "Milwaukee Bucks",
-      "away_name": "San Antonio Spurs",
-      "predicted_home_pts": 109.8,
-      "predicted_away_pts": 122.2,
-      "predicted_total_pts": 232.0,
-      "home_players": [
-        {
-          "player_id": 203507,
-          "name": "Giannis Antetokounmpo",
-          "predicted_pts": 26.2
-        },
-        {
-          "player_id": 1631157,
-          "name": "Ryan Rollins",
-          "predicted_pts": 16.7
-        },
-        {
-          "player_id": 1626171,
-          "name": "Bobby Portis",
-          "predicted_pts": 13.5
-        },
-        {
-          "player_id": 1629645,
-          "name": "Kevin Porter Jr.",
-          "predicted_pts": 15.1
-        },
-        {
-          "player_id": 1631172,
-          "name": "Ousmane Dieng",
-          "predicted_pts": 9.6
-        },
-        {
-          "player_id": 1629018,
-          "name": "Gary Trent Jr.",
-          "predicted_pts": 10.3
-        }
-      ],
-      "away_players": [
-        {
-          "player_id": 1641705,
-          "name": "Victor Wembanyama",
-          "predicted_pts": 26.5
-        },
-        {
-          "player_id": 1642264,
-          "name": "Stephon Castle",
-          "predicted_pts": 17.4
-        },
-        {
-          "player_id": 1628368,
-          "name": "De'Aaron Fox",
-          "predicted_pts": 19.6
-        },
-        {
-          "player_id": 1642844,
-          "name": "Dylan Harper",
-          "predicted_pts": 14.7
-        },
-        {
-          "player_id": 1629640,
-          "name": "Keldon Johnson",
-          "predicted_pts": 14.5
-        },
-        {
-          "player_id": 1630170,
-          "name": "Devin Vassell",
-          "predicted_pts": 14.2
-        }
-      ]
-    },
-    {
-      "game_id": "0022501080",
-      "game_date": "2026-03-28",
-      "game_time_utc": "2026-03-28T21:30:00Z",
-      "home_team_id": 1610612750,
-      "away_team_id": 1610612765,
-      "home_tricode": "MIN",
-      "away_tricode": "DET",
-      "home_name": "Minnesota Timberwolves",
-      "away_name": "Detroit Pistons",
-      "predicted_home_pts": 112.8,
-      "predicted_away_pts": 111.8,
-      "predicted_total_pts": 224.6,
-      "home_players": [
-        {
-          "player_id": 1630162,
-          "name": "Anthony Edwards",
-          "predicted_pts": 28.9
-        },
-        {
-          "player_id": 203944,
-          "name": "Julius Randle",
-          "predicted_pts": 21.3
-        },
-        {
-          "player_id": 1630245,
-          "name": "Ayo Dosunmu",
-          "predicted_pts": 16.0
-        },
-        {
-          "player_id": 1630538,
-          "name": "Bones Hyland",
-          "predicted_pts": 12.9
-        },
-        {
-          "player_id": 1630183,
-          "name": "Jaden McDaniels",
-          "predicted_pts": 15.5
-        },
-        {
-          "player_id": 203497,
-          "name": "Rudy Gobert",
-          "predicted_pts": 12.1
-        }
-      ],
-      "away_players": [
-        {
-          "player_id": 1631105,
-          "name": "Jalen Duren",
-          "predicted_pts": 19.4
-        },
-        {
-          "player_id": 1630595,
-          "name": "Cade Cunningham",
-          "predicted_pts": 24.0
-        },
-        {
-          "player_id": 1642450,
-          "name": "Daniss Jenkins",
-          "predicted_pts": 13.1
-        },
-        {
-          "player_id": 202699,
-          "name": "Tobias Harris",
-          "predicted_pts": 15.0
-        },
-        {
-          "player_id": 1630191,
-          "name": "Isaiah Stewart",
-          "predicted_pts": 11.6
-        },
-        {
-          "player_id": 1630194,
-          "name": "Paul Reed",
-          "predicted_pts": 11.9
-        }
-      ]
-    },
-    {
-      "game_id": "0022501077",
-      "game_date": "2026-03-28",
-      "game_time_utc": "2026-03-28T22:00:00Z",
-      "home_team_id": 1610612766,
-      "away_team_id": 1610612755,
-      "home_tricode": "CHA",
-      "away_tricode": "PHI",
-      "home_name": "Charlotte Hornets",
-      "away_name": "Philadelphia 76ers",
-      "predicted_home_pts": 122.1,
-      "predicted_away_pts": 107.2,
-      "predicted_total_pts": 229.3,
-      "home_players": [
-        {
-          "player_id": 1630163,
-          "name": "LaMelo Ball",
-          "predicted_pts": 20.2
-        },
-        {
-          "player_id": 1629632,
-          "name": "Coby White",
-          "predicted_pts": 18.8
-        },
-        {
-          "player_id": 1642851,
-          "name": "Kon Knueppel",
-          "predicted_pts": 17.8
-        },
-        {
-          "player_id": 1641706,
-          "name": "Brandon Miller",
-          "predicted_pts": 20.4
-        },
-        {
-          "player_id": 1628970,
-          "name": "Miles Bridges",
-          "predicted_pts": 15.7
-        },
-        {
-          "player_id": 1629012,
-          "name": "Collin Sexton",
-          "predicted_pts": 13.8
-        }
-      ],
-      "away_players": [
-        {
-          "player_id": 203954,
-          "name": "Joel Embiid",
-          "predicted_pts": 24.3
-        },
-        {
-          "player_id": 1630178,
-          "name": "Tyrese Maxey",
-          "predicted_pts": 25.6
-        },
-        {
-          "player_id": 1629656,
-          "name": "Quentin Grimes",
-          "predicted_pts": 18.5
-        },
-        {
-          "player_id": 1642845,
-          "name": "VJ Edgecombe",
-          "predicted_pts": 20.7
-        },
-        {
-          "player_id": 202331,
-          "name": "Paul George",
-          "predicted_pts": 17.7
-        },
-        {
-          "player_id": 1642348,
-          "name": "Justin Edwards",
-          "predicted_pts": 11.8
-        }
-      ]
-    },
-    {
-      "game_id": "0022501078",
-      "game_date": "2026-03-28",
-      "game_time_utc": "2026-03-28T23:30:00Z",
-      "home_team_id": 1610612737,
-      "away_team_id": 1610612758,
-      "home_tricode": "ATL",
-      "away_tricode": "SAC",
-      "home_name": "Atlanta Hawks",
-      "away_name": "Sacramento Kings",
-      "predicted_home_pts": 120.9,
-      "predicted_away_pts": 113.6,
-      "predicted_total_pts": 234.6,
-      "home_players": [
-        {
-          "player_id": 1629638,
-          "name": "Nickeil Alexander-Walker",
-          "predicted_pts": 24.1
-        },
-        {
-          "player_id": 203468,
-          "name": "CJ McCollum",
-          "predicted_pts": 22.9
-        },
-        {
-          "player_id": 1630552,
-          "name": "Jalen Johnson",
-          "predicted_pts": 24.5
-        },
-        {
-          "player_id": 1629027,
-          "name": "Trae Young",
-          "predicted_pts": 20.0
-        },
-        {
-          "player_id": 1630700,
-          "name": "Dyson Daniels",
-          "predicted_pts": 14.8
-        },
-        {
-          "player_id": 204001,
-          "name": "Kristaps Porzi\u0146\u0123is",
-          "predicted_pts": 16.4
-        }
-      ],
-      "away_players": [
-        {
-          "player_id": 1642875,
-          "name": "Maxime Raynaud",
-          "predicted_pts": 21.0
-        },
-        {
-          "player_id": 203897,
-          "name": "Zach LaVine",
-          "predicted_pts": 20.1
-        },
-        {
-          "player_id": 203471,
-          "name": "Dennis Schr\u00f6der",
-          "predicted_pts": 14.5
-        },
-        {
-          "player_id": 1630173,
-          "name": "Precious Achiuwa",
-          "predicted_pts": 13.3
-        },
-        {
-          "player_id": 1631342,
-          "name": "Daeqwon Plowden",
-          "predicted_pts": 13.9
-        },
-        {
-          "player_id": 1628370,
-          "name": "Malik Monk",
-          "predicted_pts": 14.6
-        }
-      ]
-    },
-    {
-      "game_id": "0022501079",
-      "game_date": "2026-03-28",
-      "game_time_utc": "2026-03-29T00:00:00Z",
-      "home_team_id": 1610612763,
-      "away_team_id": 1610612741,
-      "home_tricode": "MEM",
-      "away_tricode": "CHI",
-      "home_name": "Memphis Grizzlies",
-      "away_name": "Chicago Bulls",
-      "predicted_home_pts": 116.5,
-      "predicted_away_pts": 118.4,
-      "predicted_total_pts": 235.0,
-      "home_players": [
-        {
-          "player_id": 1629630,
-          "name": "Ja Morant",
-          "predicted_pts": 24.1
-        },
-        {
-          "player_id": 1629660,
-          "name": "Ty Jerome",
-          "predicted_pts": 21.4
-        },
-        {
-          "player_id": 1628991,
-          "name": "Jaren Jackson Jr.",
-          "predicted_pts": 21.2
-        },
-        {
-          "player_id": 1641713,
-          "name": "GG Jackson",
-          "predicted_pts": 15.1
-        },
-        {
-          "player_id": 1641744,
-          "name": "Zach Edey",
-          "predicted_pts": 15.3
-        },
-        {
-          "player_id": 1630583,
-          "name": "Santi Aldama",
-          "predicted_pts": 13.8
-        }
-      ],
-      "away_players": [
-        {
-          "player_id": 1641824,
-          "name": "Matas Buzelis",
-          "predicted_pts": 18.8
-        },
-        {
-          "player_id": 1630245,
-          "name": "Ayo Dosunmu",
-          "predicted_pts": 18.5
-        },
-        {
-          "player_id": 1629012,
-          "name": "Collin Sexton",
-          "predicted_pts": 16.6
-        },
-        {
-          "player_id": 1629632,
-          "name": "Coby White",
-          "predicted_pts": 19.5
-        },
-        {
-          "player_id": 1629014,
-          "name": "Anfernee Simons",
-          "predicted_pts": 16.4
-        },
-        {
-          "player_id": 202696,
-          "name": "Nikola Vu\u010devi\u0107",
-          "predicted_pts": 18.1
-        }
-      ]
-    },
-    {
-      "game_id": "0022501081",
-      "game_date": "2026-03-28",
-      "game_time_utc": "2026-03-29T02:00:00Z",
-      "home_team_id": 1610612756,
-      "away_team_id": 1610612762,
-      "home_tricode": "PHX",
-      "away_tricode": "UTA",
-      "home_name": "Phoenix Suns",
-      "away_name": "Utah Jazz",
-      "predicted_home_pts": 124.5,
-      "predicted_away_pts": 111.2,
-      "predicted_total_pts": 235.7,
-      "home_players": [
-        {
-          "player_id": 1626164,
-          "name": "Devin Booker",
-          "predicted_pts": 27.4
-        },
-        {
-          "player_id": 1628415,
-          "name": "Dillon Brooks",
-          "predicted_pts": 22.3
-        },
-        {
-          "player_id": 1630224,
-          "name": "Jalen Green",
-          "predicted_pts": 18.8
-        },
-        {
-          "player_id": 1628960,
-          "name": "Grayson Allen",
-          "predicted_pts": 16.9
-        },
-        {
-          "player_id": 1631221,
-          "name": "Collin Gillespie",
-          "predicted_pts": 14.6
-        },
-        {
-          "player_id": 1626220,
-          "name": "Royce O'Neale",
-          "predicted_pts": 10.5
-        }
-      ],
-      "away_players": [
-        {
-          "player_id": 1641729,
-          "name": "Brice Sensabaugh",
-          "predicted_pts": 16.5
-        },
-        {
-          "player_id": 1642846,
-          "name": "Ace Bailey",
-          "predicted_pts": 16.8
-        },
-        {
-          "player_id": 1641718,
-          "name": "Keyonte George",
-          "predicted_pts": 22.7
-        },
-        {
-          "player_id": 1628991,
-          "name": "Jaren Jackson Jr.",
-          "predicted_pts": 19.7
-        },
-        {
-          "player_id": 1628374,
-          "name": "Lauri Markkanen",
-          "predicted_pts": 26.1
-        },
-        {
-          "player_id": 1642262,
-          "name": "Cody Williams",
-          "predicted_pts": 13.4
-        }
-      ]
-    },
-    {
       "game_id": "0022501082",
       "game_date": "2026-03-29",
       "game_time_utc": "2026-03-29T19:30:00Z",
+      "game_status": 1,
+      "game_status_text": "3:30 pm ET",
       "home_team_id": 1610612749,
       "away_team_id": 1610612746,
       "home_tricode": "MIL",
       "away_tricode": "LAC",
       "home_name": "Milwaukee Bucks",
       "away_name": "LA Clippers",
-      "predicted_home_pts": 113.0,
-      "predicted_away_pts": 122.7,
-      "predicted_total_pts": 235.7,
+      "predicted_home_pts": 103.4,
+      "predicted_away_pts": 119.7,
+      "predicted_total_pts": 223.1,
       "home_players": [
         {
           "player_id": 203507,
           "name": "Giannis Antetokounmpo",
-          "predicted_pts": 26.2
+          "predicted_pts": 26.5
         },
         {
           "player_id": 1631157,
           "name": "Ryan Rollins",
-          "predicted_pts": 17.0
+          "predicted_pts": 18.3
+        },
+        {
+          "player_id": 203081,
+          "name": "Damian Lillard",
+          "predicted_pts": 23.9
         },
         {
           "player_id": 1626171,
           "name": "Bobby Portis",
-          "predicted_pts": 13.8
+          "predicted_pts": 15.4
         },
         {
-          "player_id": 1629645,
-          "name": "Kevin Porter Jr.",
-          "predicted_pts": 15.5
+          "player_id": 201572,
+          "name": "Brook Lopez",
+          "predicted_pts": 13.6
         },
         {
           "player_id": 1631172,
           "name": "Ousmane Dieng",
-          "predicted_pts": 9.8
-        },
-        {
-          "player_id": 1629018,
-          "name": "Gary Trent Jr.",
-          "predicted_pts": 10.5
+          "predicted_pts": 10.3
         }
       ],
       "away_players": [
         {
           "player_id": 202695,
           "name": "Kawhi Leonard",
-          "predicted_pts": 28.5
+          "predicted_pts": 27.0
+        },
+        {
+          "player_id": 202331,
+          "name": "Paul George",
+          "predicted_pts": 23.7
         },
         {
           "player_id": 1629636,
           "name": "Darius Garland",
-          "predicted_pts": 22.3
+          "predicted_pts": 21.4
         },
         {
           "player_id": 201935,
           "name": "James Harden",
-          "predicted_pts": 24.5
+          "predicted_pts": 22.8
         },
         {
           "player_id": 1631097,
           "name": "Bennedict Mathurin",
-          "predicted_pts": 20.7
+          "predicted_pts": 19.9
         },
         {
-          "player_id": 1641757,
-          "name": "Jordan Miller",
-          "predicted_pts": 11.7
-        },
-        {
-          "player_id": 1627826,
-          "name": "Ivica Zubac",
-          "predicted_pts": 14.7
+          "player_id": 1626181,
+          "name": "Norman Powell",
+          "predicted_pts": 18.3
         }
       ]
     },
@@ -558,77 +93,79 @@
       "game_id": "0022501083",
       "game_date": "2026-03-29",
       "game_time_utc": "2026-03-29T21:00:00Z",
+      "game_status": 1,
+      "game_status_text": "5:00 pm ET",
       "home_team_id": 1610612754,
       "away_team_id": 1610612748,
       "home_tricode": "IND",
       "away_tricode": "MIA",
       "home_name": "Indiana Pacers",
       "away_name": "Miami Heat",
-      "predicted_home_pts": 121.8,
-      "predicted_away_pts": 125.6,
-      "predicted_total_pts": 247.3,
+      "predicted_home_pts": 121.7,
+      "predicted_away_pts": 122.6,
+      "predicted_total_pts": 244.3,
       "home_players": [
         {
           "player_id": 1627783,
           "name": "Pascal Siakam",
-          "predicted_pts": 24.9
+          "predicted_pts": 23.8
+        },
+        {
+          "player_id": 1626167,
+          "name": "Myles Turner",
+          "predicted_pts": 17.9
+        },
+        {
+          "player_id": 1630169,
+          "name": "Tyrese Haliburton",
+          "predicted_pts": 19.7
         },
         {
           "player_id": 1629614,
           "name": "Andrew Nembhard",
-          "predicted_pts": 19.7
+          "predicted_pts": 15.9
         },
         {
           "player_id": 1641716,
           "name": "Jarace Walker",
-          "predicted_pts": 15.9
+          "predicted_pts": 14.9
         },
         {
           "player_id": 1631097,
           "name": "Bennedict Mathurin",
-          "predicted_pts": 18.5
-        },
-        {
-          "player_id": 1630174,
-          "name": "Aaron Nesmith",
-          "predicted_pts": 14.5
-        },
-        {
-          "player_id": 1630167,
-          "name": "Obi Toppin",
-          "predicted_pts": 12.5
+          "predicted_pts": 15.8
         }
       ],
       "away_players": [
         {
           "player_id": 1628389,
           "name": "Bam Adebayo",
-          "predicted_pts": 23.2
+          "predicted_pts": 25.5
         },
         {
           "player_id": 1629639,
           "name": "Tyler Herro",
-          "predicted_pts": 23.5
+          "predicted_pts": 24.2
         },
         {
           "player_id": 1626181,
           "name": "Norman Powell",
-          "predicted_pts": 22.5
+          "predicted_pts": 20.8
+        },
+        {
+          "player_id": 1629130,
+          "name": "Duncan Robinson",
+          "predicted_pts": 13.1
         },
         {
           "player_id": 1641796,
           "name": "Pelle Larsson",
-          "predicted_pts": 13.4
+          "predicted_pts": 13.5
         },
         {
           "player_id": 1631170,
           "name": "Jaime Jaquez Jr.",
-          "predicted_pts": 14.6
-        },
-        {
-          "player_id": 203952,
-          "name": "Andrew Wiggins",
-          "predicted_pts": 14.6
+          "predicted_pts": 14.0
         }
       ]
     },
@@ -636,44 +173,46 @@
       "game_id": "0022501084",
       "game_date": "2026-03-29",
       "game_time_utc": "2026-03-29T22:00:00Z",
+      "game_status": 1,
+      "game_status_text": "6:00 pm ET",
       "home_team_id": 1610612751,
       "away_team_id": 1610612758,
       "home_tricode": "BKN",
       "away_tricode": "SAC",
       "home_name": "Brooklyn Nets",
       "away_name": "Sacramento Kings",
-      "predicted_home_pts": 123.5,
-      "predicted_away_pts": 116.7,
-      "predicted_total_pts": 240.2,
+      "predicted_home_pts": 112.2,
+      "predicted_away_pts": 114.1,
+      "predicted_total_pts": 226.3,
       "home_players": [
         {
           "player_id": 1629008,
           "name": "Michael Porter Jr.",
-          "predicted_pts": 25.0
+          "predicted_pts": 22.1
+        },
+        {
+          "player_id": 203471,
+          "name": "Dennis Schr\u00f6der",
+          "predicted_pts": 18.5
+        },
+        {
+          "player_id": 1629661,
+          "name": "Cameron Johnson",
+          "predicted_pts": 17.2
         },
         {
           "player_id": 1630533,
           "name": "Ziaire Williams",
-          "predicted_pts": 14.2
+          "predicted_pts": 14.8
         },
         {
-          "player_id": 1631169,
-          "name": "Josh Minott",
-          "predicted_pts": 11.6
+          "player_id": 1630553,
+          "name": "Keon Johnson",
+          "predicted_pts": 13.9
         },
         {
-          "player_id": 1630623,
-          "name": "Tyson Etienne",
-          "predicted_pts": 11.9
-        },
-        {
-          "player_id": 1642879,
-          "name": "Ben Saraf",
-          "predicted_pts": 11.8
-        },
-        {
-          "player_id": 1630592,
-          "name": "Jalen Wilson",
+          "player_id": 1630570,
+          "name": "Trendon Watford",
           "predicted_pts": 11.9
         }
       ],
@@ -681,32 +220,32 @@
         {
           "player_id": 1642875,
           "name": "Maxime Raynaud",
-          "predicted_pts": 20.5
+          "predicted_pts": 16.6
+        },
+        {
+          "player_id": 1628368,
+          "name": "De'Aaron Fox",
+          "predicted_pts": 23.6
         },
         {
           "player_id": 203897,
           "name": "Zach LaVine",
-          "predicted_pts": 20.4
-        },
-        {
-          "player_id": 203471,
-          "name": "Dennis Schr\u00f6der",
-          "predicted_pts": 14.4
-        },
-        {
-          "player_id": 1630173,
-          "name": "Precious Achiuwa",
-          "predicted_pts": 12.7
+          "predicted_pts": 19.8
         },
         {
           "player_id": 1631342,
           "name": "Daeqwon Plowden",
-          "predicted_pts": 13.2
+          "predicted_pts": 15.0
         },
         {
-          "player_id": 1628370,
-          "name": "Malik Monk",
-          "predicted_pts": 14.8
+          "player_id": 203471,
+          "name": "Dennis Schr\u00f6der",
+          "predicted_pts": 13.4
+        },
+        {
+          "player_id": 1631099,
+          "name": "Keegan Murray",
+          "predicted_pts": 13.8
         }
       ]
     },
@@ -714,77 +253,79 @@
       "game_id": "0022501085",
       "game_date": "2026-03-29",
       "game_time_utc": "2026-03-29T22:00:00Z",
+      "game_status": 1,
+      "game_status_text": "6:00 pm ET",
       "home_team_id": 1610612766,
       "away_team_id": 1610612738,
       "home_tricode": "CHA",
       "away_tricode": "BOS",
       "home_name": "Charlotte Hornets",
       "away_name": "Boston Celtics",
-      "predicted_home_pts": 119.5,
-      "predicted_away_pts": 108.7,
-      "predicted_total_pts": 228.2,
+      "predicted_home_pts": 112.3,
+      "predicted_away_pts": 108.4,
+      "predicted_total_pts": 220.7,
       "home_players": [
         {
           "player_id": 1630163,
           "name": "LaMelo Ball",
-          "predicted_pts": 20.0
+          "predicted_pts": 22.6
         },
         {
           "player_id": 1629632,
           "name": "Coby White",
-          "predicted_pts": 19.6
+          "predicted_pts": 18.2
         },
         {
-          "player_id": 1642851,
-          "name": "Kon Knueppel",
-          "predicted_pts": 18.3
+          "player_id": 1626179,
+          "name": "Terry Rozier",
+          "predicted_pts": 22.8
         },
         {
           "player_id": 1641706,
           "name": "Brandon Miller",
-          "predicted_pts": 20.6
+          "predicted_pts": 18.7
         },
         {
-          "player_id": 1628970,
-          "name": "Miles Bridges",
-          "predicted_pts": 16.0
+          "player_id": 1642851,
+          "name": "Kon Knueppel",
+          "predicted_pts": 18.2
         },
         {
-          "player_id": 1629012,
-          "name": "Collin Sexton",
-          "predicted_pts": 14.2
+          "player_id": 1629023,
+          "name": "P.J. Washington",
+          "predicted_pts": 15.8
         }
       ],
       "away_players": [
         {
           "player_id": 1627759,
           "name": "Jaylen Brown",
-          "predicted_pts": 29.4
+          "predicted_pts": 25.3
+        },
+        {
+          "player_id": 204001,
+          "name": "Kristaps Porzi\u0146\u0123is",
+          "predicted_pts": 19.0
         },
         {
           "player_id": 1628369,
           "name": "Jayson Tatum",
-          "predicted_pts": 18.0
+          "predicted_pts": 22.6
         },
         {
           "player_id": 1630202,
           "name": "Payton Pritchard",
-          "predicted_pts": 17.2
+          "predicted_pts": 13.5
+        },
+        {
+          "player_id": 201143,
+          "name": "Al Horford",
+          "predicted_pts": 12.1
         },
         {
           "player_id": 1628401,
           "name": "Derrick White",
-          "predicted_pts": 16.9
-        },
-        {
-          "player_id": 1629014,
-          "name": "Anfernee Simons",
-          "predicted_pts": 15.1
-        },
-        {
-          "player_id": 202696,
-          "name": "Nikola Vu\u010devi\u0107",
-          "predicted_pts": 14.7
+          "predicted_pts": 15.9
         }
       ]
     },
@@ -792,77 +333,79 @@
       "game_id": "0022501086",
       "game_date": "2026-03-29",
       "game_time_utc": "2026-03-29T22:00:00Z",
+      "game_status": 1,
+      "game_status_text": "6:00 pm ET",
       "home_team_id": 1610612761,
       "away_team_id": 1610612753,
       "home_tricode": "TOR",
       "away_tricode": "ORL",
       "home_name": "Toronto Raptors",
       "away_name": "Orlando Magic",
-      "predicted_home_pts": 122.4,
-      "predicted_away_pts": 116.4,
-      "predicted_total_pts": 238.8,
+      "predicted_home_pts": 119.7,
+      "predicted_away_pts": 117.0,
+      "predicted_total_pts": 236.7,
       "home_players": [
+        {
+          "player_id": 1627783,
+          "name": "Pascal Siakam",
+          "predicted_pts": 24.1
+        },
+        {
+          "player_id": 1629018,
+          "name": "Gary Trent Jr.",
+          "predicted_pts": 17.0
+        },
         {
           "player_id": 1627742,
           "name": "Brandon Ingram",
-          "predicted_pts": 21.8
+          "predicted_pts": 20.5
         },
         {
           "player_id": 1629628,
           "name": "RJ Barrett",
-          "predicted_pts": 19.6
+          "predicted_pts": 20.5
         },
         {
           "player_id": 1630567,
           "name": "Scottie Barnes",
-          "predicted_pts": 19.0
+          "predicted_pts": 18.2
         },
         {
           "player_id": 1630193,
           "name": "Immanuel Quickley",
-          "predicted_pts": 16.7
-        },
-        {
-          "player_id": 1627751,
-          "name": "Jakob Poeltl",
-          "predicted_pts": 13.4
-        },
-        {
-          "player_id": 1642266,
-          "name": "Ja'Kobe Walter",
-          "predicted_pts": 12.5
+          "predicted_pts": 17.2
         }
       ],
       "away_players": [
         {
           "player_id": 1631094,
           "name": "Paolo Banchero",
-          "predicted_pts": 24.4
+          "predicted_pts": 24.5
         },
         {
           "player_id": 1630217,
           "name": "Desmond Bane",
-          "predicted_pts": 20.8
+          "predicted_pts": 21.0
         },
         {
           "player_id": 1630532,
           "name": "Franz Wagner",
-          "predicted_pts": 20.0
+          "predicted_pts": 18.0
         },
         {
           "player_id": 1628976,
           "name": "Wendell Carter Jr.",
-          "predicted_pts": 14.9
+          "predicted_pts": 13.2
         },
         {
           "player_id": 1641783,
           "name": "Tristan da Silva",
-          "predicted_pts": 13.1
+          "predicted_pts": 13.6
         },
         {
-          "player_id": 1630591,
-          "name": "Jalen Suggs",
-          "predicted_pts": 14.5
+          "player_id": 203484,
+          "name": "Kentavious Caldwell-Pope",
+          "predicted_pts": 10.3
         }
       ]
     },
@@ -870,77 +413,79 @@
       "game_id": "0022501087",
       "game_date": "2026-03-29",
       "game_time_utc": "2026-03-29T22:00:00Z",
+      "game_status": 1,
+      "game_status_text": "6:00 pm ET",
       "home_team_id": 1610612757,
       "away_team_id": 1610612764,
       "home_tricode": "POR",
       "away_tricode": "WAS",
       "home_name": "Portland Trail Blazers",
       "away_name": "Washington Wizards",
-      "predicted_home_pts": 127.7,
-      "predicted_away_pts": 107.8,
-      "predicted_total_pts": 235.5,
+      "predicted_home_pts": 122.3,
+      "predicted_away_pts": 112.1,
+      "predicted_total_pts": 234.4,
       "home_players": [
         {
           "player_id": 1630166,
           "name": "Deni Avdija",
-          "predicted_pts": 23.1
+          "predicted_pts": 20.8
         },
         {
           "player_id": 1631101,
           "name": "Shaedon Sharpe",
-          "predicted_pts": 23.7
+          "predicted_pts": 22.5
+        },
+        {
+          "player_id": 1629014,
+          "name": "Anfernee Simons",
+          "predicted_pts": 21.2
+        },
+        {
+          "player_id": 1627763,
+          "name": "Malcolm Brogdon",
+          "predicted_pts": 18.0
         },
         {
           "player_id": 1642270,
           "name": "Donovan Clingan",
-          "predicted_pts": 14.9
+          "predicted_pts": 14.5
         },
         {
           "player_id": 1641739,
           "name": "Toumani Camara",
-          "predicted_pts": 15.0
-        },
-        {
-          "player_id": 203924,
-          "name": "Jerami Grant",
-          "predicted_pts": 20.2
-        },
-        {
-          "player_id": 1630703,
-          "name": "Scoot Henderson",
-          "predicted_pts": 15.1
+          "predicted_pts": 14.3
         }
       ],
       "away_players": [
         {
+          "player_id": 1629673,
+          "name": "Jordan Poole",
+          "predicted_pts": 18.0
+        },
+        {
+          "player_id": 1630166,
+          "name": "Deni Avdija",
+          "predicted_pts": 18.1
+        },
+        {
+          "player_id": 1628398,
+          "name": "Kyle Kuzma",
+          "predicted_pts": 18.0
+        },
+        {
           "player_id": 203468,
           "name": "CJ McCollum",
-          "predicted_pts": 18.3
+          "predicted_pts": 19.3
         },
         {
           "player_id": 1630702,
           "name": "Jaden Hardy",
-          "predicted_pts": 12.3
+          "predicted_pts": 13.4
         },
         {
           "player_id": 1642267,
           "name": "Bub Carrington",
-          "predicted_pts": 12.4
-        },
-        {
-          "player_id": 1641731,
-          "name": "Bilal Coulibaly",
-          "predicted_pts": 12.5
-        },
-        {
-          "player_id": 1642860,
-          "name": "Will Riley",
-          "predicted_pts": 10.2
-        },
-        {
-          "player_id": 1641774,
-          "name": "Tristan Vukcevic",
-          "predicted_pts": 11.3
+          "predicted_pts": 13.0
         }
       ]
     },
@@ -948,77 +493,79 @@
       "game_id": "0022501088",
       "game_date": "2026-03-29",
       "game_time_utc": "2026-03-29T23:00:00Z",
+      "game_status": 1,
+      "game_status_text": "7:00 pm ET",
       "home_team_id": 1610612740,
       "away_team_id": 1610612745,
       "home_tricode": "NOP",
       "away_tricode": "HOU",
       "home_name": "New Orleans Pelicans",
       "away_name": "Houston Rockets",
-      "predicted_home_pts": 121.0,
-      "predicted_away_pts": 108.3,
-      "predicted_total_pts": 229.3,
+      "predicted_home_pts": 116.4,
+      "predicted_away_pts": 111.6,
+      "predicted_total_pts": 228.0,
       "home_players": [
+        {
+          "player_id": 1627742,
+          "name": "Brandon Ingram",
+          "predicted_pts": 22.3
+        },
         {
           "player_id": 1630180,
           "name": "Saddiq Bey",
-          "predicted_pts": 18.0
+          "predicted_pts": 17.5
         },
         {
           "player_id": 1627749,
           "name": "Dejounte Murray",
-          "predicted_pts": 18.6
+          "predicted_pts": 19.9
         },
         {
           "player_id": 1629627,
           "name": "Zion Williamson",
-          "predicted_pts": 20.2
+          "predicted_pts": 21.5
         },
         {
           "player_id": 1630530,
           "name": "Trey Murphy III",
-          "predicted_pts": 22.1
+          "predicted_pts": 20.4
         },
         {
-          "player_id": 1642847,
-          "name": "Jeremiah Fears",
-          "predicted_pts": 14.2
-        },
-        {
-          "player_id": 1630529,
-          "name": "Herbert Jones",
-          "predicted_pts": 11.3
+          "player_id": 1641810,
+          "name": "Antonio Reeves",
+          "predicted_pts": 13.7
         }
       ],
       "away_players": [
         {
           "player_id": 201142,
           "name": "Kevin Durant",
-          "predicted_pts": 28.7
+          "predicted_pts": 25.4
         },
         {
           "player_id": 1630578,
           "name": "Alperen Sengun",
-          "predicted_pts": 21.1
+          "predicted_pts": 21.7
         },
         {
           "player_id": 1641708,
           "name": "Amen Thompson",
-          "predicted_pts": 15.8
+          "predicted_pts": 17.8
+        },
+        {
+          "player_id": 1630224,
+          "name": "Jalen Green",
+          "predicted_pts": 17.8
+        },
+        {
+          "player_id": 1628415,
+          "name": "Dillon Brooks",
+          "predicted_pts": 15.9
         },
         {
           "player_id": 1631095,
           "name": "Jabari Smith Jr.",
-          "predicted_pts": 16.2
-        },
-        {
-          "player_id": 1642263,
-          "name": "Reed Sheppard",
-          "predicted_pts": 15.3
-        },
-        {
-          "player_id": 1631106,
-          "name": "Tari Eason",
-          "predicted_pts": 10.3
+          "predicted_pts": 14.9
         }
       ]
     },
@@ -1026,72 +573,79 @@
       "game_id": "0022501089",
       "game_date": "2026-03-29",
       "game_time_utc": "2026-03-29T23:30:00Z",
+      "game_status": 1,
+      "game_status_text": "7:30 pm ET",
       "home_team_id": 1610612760,
       "away_team_id": 1610612752,
       "home_tricode": "OKC",
       "away_tricode": "NYK",
       "home_name": "Oklahoma City Thunder",
       "away_name": "New York Knicks",
-      "predicted_home_pts": 107.2,
-      "predicted_away_pts": 112.0,
-      "predicted_total_pts": 219.2,
+      "predicted_home_pts": 113.3,
+      "predicted_away_pts": 112.5,
+      "predicted_total_pts": 225.9,
       "home_players": [
         {
           "player_id": 1628983,
           "name": "Shai Gilgeous-Alexander",
-          "predicted_pts": 31.0
+          "predicted_pts": 29.5
         },
         {
           "player_id": 1631096,
           "name": "Chet Holmgren",
-          "predicted_pts": 16.7
+          "predicted_pts": 16.2
         },
         {
           "player_id": 1631114,
           "name": "Jalen Williams",
-          "predicted_pts": 21.5
+          "predicted_pts": 17.5
+        },
+        {
+          "player_id": 1630581,
+          "name": "Josh Giddey",
+          "predicted_pts": 14.8
         },
         {
           "player_id": 1642272,
           "name": "Jared McCain",
-          "predicted_pts": 11.0
+          "predicted_pts": 12.9
         },
         {
           "player_id": 1642349,
           "name": "Ajay Mitchell",
-          "predicted_pts": 13.4
+          "predicted_pts": 12.4
         }
       ],
       "away_players": [
         {
           "player_id": 1628973,
           "name": "Jalen Brunson",
-          "predicted_pts": 24.4
+          "predicted_pts": 26.2
+        },
+        {
+          "player_id": 203944,
+          "name": "Julius Randle",
+          "predicted_pts": 23.2
         },
         {
           "player_id": 1626157,
           "name": "Karl-Anthony Towns",
-          "predicted_pts": 20.3
+          "predicted_pts": 21.7
+        },
+        {
+          "player_id": 1630193,
+          "name": "Immanuel Quickley",
+          "predicted_pts": 14.8
+        },
+        {
+          "player_id": 1628978,
+          "name": "Donte DiVincenzo",
+          "predicted_pts": 16.2
         },
         {
           "player_id": 1628384,
           "name": "OG Anunoby",
-          "predicted_pts": 17.1
-        },
-        {
-          "player_id": 1628404,
-          "name": "Josh Hart",
-          "predicted_pts": 13.0
-        },
-        {
-          "player_id": 1630540,
-          "name": "Miles McBride",
-          "predicted_pts": 13.7
-        },
-        {
-          "player_id": 1628969,
-          "name": "Mikal Bridges",
-          "predicted_pts": 14.9
+          "predicted_pts": 17.8
         }
       ]
     },
@@ -1099,57 +653,69 @@
       "game_id": "0022501090",
       "game_date": "2026-03-29",
       "game_time_utc": "2026-03-30T02:00:00Z",
+      "game_status": 1,
+      "game_status_text": "10:00 pm ET",
       "home_team_id": 1610612743,
       "away_team_id": 1610612744,
       "home_tricode": "DEN",
       "away_tricode": "GSW",
       "home_name": "Denver Nuggets",
       "away_name": "Golden State Warriors",
-      "predicted_home_pts": 123.3,
-      "predicted_away_pts": 122.9,
-      "predicted_total_pts": 246.2,
+      "predicted_home_pts": 126.3,
+      "predicted_away_pts": 114.9,
+      "predicted_total_pts": 241.2,
       "home_players": [
         {
           "player_id": 1627750,
           "name": "Jamal Murray",
-          "predicted_pts": 28.9
+          "predicted_pts": 24.5
         },
         {
           "player_id": 203999,
           "name": "Nikola Joki\u0107",
-          "predicted_pts": 28.6
+          "predicted_pts": 26.5
         },
         {
           "player_id": 1631212,
           "name": "Peyton Watson",
-          "predicted_pts": 14.4
+          "predicted_pts": 15.2
+        },
+        {
+          "player_id": 1629008,
+          "name": "Michael Porter Jr.",
+          "predicted_pts": 17.6
         },
         {
           "player_id": 203932,
           "name": "Aaron Gordon",
-          "predicted_pts": 18.6
+          "predicted_pts": 14.8
         },
         {
           "player_id": 1631128,
           "name": "Christian Braun",
-          "predicted_pts": 13.9
-        },
-        {
-          "player_id": 1629661,
-          "name": "Cameron Johnson",
-          "predicted_pts": 13.8
+          "predicted_pts": 14.1
         }
       ],
       "away_players": [
         {
           "player_id": 201939,
           "name": "Stephen Curry",
-          "predicted_pts": 25.9
+          "predicted_pts": 26.5
+        },
+        {
+          "player_id": 202691,
+          "name": "Klay Thompson",
+          "predicted_pts": 21.1
         },
         {
           "player_id": 202710,
           "name": "Jimmy Butler III",
-          "predicted_pts": 22.0
+          "predicted_pts": 21.2
+        },
+        {
+          "player_id": 203952,
+          "name": "Andrew Wiggins",
+          "predicted_pts": 19.5
         },
         {
           "player_id": 204001,
@@ -1159,17 +725,7 @@
         {
           "player_id": 1630541,
           "name": "Moses Moody",
-          "predicted_pts": 15.3
-        },
-        {
-          "player_id": 1630611,
-          "name": "Gui Santos",
-          "predicted_pts": 13.2
-        },
-        {
-          "player_id": 1641764,
-          "name": "Brandin Podziemski",
-          "predicted_pts": 14.8
+          "predicted_pts": 14.5
         }
       ]
     },
@@ -1177,77 +733,79 @@
       "game_id": "0022501091",
       "game_date": "2026-03-30",
       "game_time_utc": "2026-03-30T23:00:00Z",
+      "game_status": 1,
+      "game_status_text": "7:00 pm ET",
       "home_team_id": 1610612748,
       "away_team_id": 1610612755,
       "home_tricode": "MIA",
       "away_tricode": "PHI",
       "home_name": "Miami Heat",
       "away_name": "Philadelphia 76ers",
-      "predicted_home_pts": 118.8,
-      "predicted_away_pts": 121.4,
-      "predicted_total_pts": 240.1,
+      "predicted_home_pts": 123.5,
+      "predicted_away_pts": 120.8,
+      "predicted_total_pts": 244.3,
       "home_players": [
         {
           "player_id": 1628389,
           "name": "Bam Adebayo",
-          "predicted_pts": 21.1
+          "predicted_pts": 24.1
         },
         {
           "player_id": 1629639,
           "name": "Tyler Herro",
-          "predicted_pts": 21.5
+          "predicted_pts": 22.9
         },
         {
           "player_id": 1626181,
           "name": "Norman Powell",
-          "predicted_pts": 21.3
+          "predicted_pts": 20.0
+        },
+        {
+          "player_id": 1629130,
+          "name": "Duncan Robinson",
+          "predicted_pts": 13.0
         },
         {
           "player_id": 1641796,
           "name": "Pelle Larsson",
-          "predicted_pts": 12.8
+          "predicted_pts": 12.7
         },
         {
           "player_id": 1631170,
           "name": "Jaime Jaquez Jr.",
-          "predicted_pts": 14.1
-        },
-        {
-          "player_id": 203952,
-          "name": "Andrew Wiggins",
-          "predicted_pts": 14.0
+          "predicted_pts": 13.6
         }
       ],
       "away_players": [
         {
           "player_id": 203954,
           "name": "Joel Embiid",
-          "predicted_pts": 27.7
+          "predicted_pts": 27.9
         },
         {
           "player_id": 1630178,
           "name": "Tyrese Maxey",
-          "predicted_pts": 28.0
-        },
-        {
-          "player_id": 1629656,
-          "name": "Quentin Grimes",
-          "predicted_pts": 25.3
+          "predicted_pts": 27.7
         },
         {
           "player_id": 1642845,
           "name": "VJ Edgecombe",
-          "predicted_pts": 18.9
+          "predicted_pts": 20.3
+        },
+        {
+          "player_id": 1629656,
+          "name": "Quentin Grimes",
+          "predicted_pts": 19.7
         },
         {
           "player_id": 202331,
           "name": "Paul George",
-          "predicted_pts": 19.1
+          "predicted_pts": 20.6
         },
         {
-          "player_id": 1642348,
-          "name": "Justin Edwards",
-          "predicted_pts": 11.9
+          "player_id": 202699,
+          "name": "Tobias Harris",
+          "predicted_pts": 18.2
         }
       ]
     },
@@ -1255,77 +813,79 @@
       "game_id": "0022501092",
       "game_date": "2026-03-30",
       "game_time_utc": "2026-03-30T23:30:00Z",
+      "game_status": 1,
+      "game_status_text": "7:30 pm ET",
       "home_team_id": 1610612737,
       "away_team_id": 1610612738,
       "home_tricode": "ATL",
       "away_tricode": "BOS",
       "home_name": "Atlanta Hawks",
       "away_name": "Boston Celtics",
-      "predicted_home_pts": 116.5,
-      "predicted_away_pts": 110.3,
-      "predicted_total_pts": 226.8,
+      "predicted_home_pts": 117.0,
+      "predicted_away_pts": 113.1,
+      "predicted_total_pts": 230.1,
       "home_players": [
+        {
+          "player_id": 1630552,
+          "name": "Jalen Johnson",
+          "predicted_pts": 21.2
+        },
         {
           "player_id": 1629638,
           "name": "Nickeil Alexander-Walker",
-          "predicted_pts": 21.9
+          "predicted_pts": 19.5
         },
         {
           "player_id": 203468,
           "name": "CJ McCollum",
-          "predicted_pts": 20.4
-        },
-        {
-          "player_id": 1630552,
-          "name": "Jalen Johnson",
-          "predicted_pts": 23.3
+          "predicted_pts": 19.2
         },
         {
           "player_id": 1629027,
           "name": "Trae Young",
-          "predicted_pts": 18.7
+          "predicted_pts": 23.0
         },
         {
-          "player_id": 1630700,
-          "name": "Dyson Daniels",
-          "predicted_pts": 13.3
+          "player_id": 1629631,
+          "name": "De'Andre Hunter",
+          "predicted_pts": 17.1
         },
         {
-          "player_id": 204001,
-          "name": "Kristaps Porzi\u0146\u0123is",
-          "predicted_pts": 15.8
+          "player_id": 1627749,
+          "name": "Dejounte Murray",
+          "predicted_pts": 21.5
         }
       ],
       "away_players": [
         {
           "player_id": 1627759,
           "name": "Jaylen Brown",
-          "predicted_pts": 27.8
+          "predicted_pts": 24.9
+        },
+        {
+          "player_id": 204001,
+          "name": "Kristaps Porzi\u0146\u0123is",
+          "predicted_pts": 20.3
         },
         {
           "player_id": 1628369,
           "name": "Jayson Tatum",
-          "predicted_pts": 19.0
+          "predicted_pts": 23.0
         },
         {
           "player_id": 1630202,
           "name": "Payton Pritchard",
-          "predicted_pts": 18.0
+          "predicted_pts": 14.2
+        },
+        {
+          "player_id": 201143,
+          "name": "Al Horford",
+          "predicted_pts": 12.6
         },
         {
           "player_id": 1628401,
           "name": "Derrick White",
-          "predicted_pts": 17.4
-        },
-        {
-          "player_id": 1629014,
-          "name": "Anfernee Simons",
-          "predicted_pts": 15.1
-        },
-        {
-          "player_id": 202696,
-          "name": "Nikola Vu\u010devi\u0107",
-          "predicted_pts": 14.3
+          "predicted_pts": 17.0
         }
       ]
     },
@@ -1333,77 +893,79 @@
       "game_id": "0022501093",
       "game_date": "2026-03-30",
       "game_time_utc": "2026-03-31T00:00:00Z",
+      "game_status": 1,
+      "game_status_text": "8:00 pm ET",
       "home_team_id": 1610612763,
       "away_team_id": 1610612756,
       "home_tricode": "MEM",
       "away_tricode": "PHX",
       "home_name": "Memphis Grizzlies",
       "away_name": "Phoenix Suns",
-      "predicted_home_pts": 118.2,
-      "predicted_away_pts": 127.0,
-      "predicted_total_pts": 245.2,
+      "predicted_home_pts": 109.9,
+      "predicted_away_pts": 118.5,
+      "predicted_total_pts": 228.4,
       "home_players": [
+        {
+          "player_id": 1630217,
+          "name": "Desmond Bane",
+          "predicted_pts": 21.1
+        },
         {
           "player_id": 1629630,
           "name": "Ja Morant",
-          "predicted_pts": 23.0
+          "predicted_pts": 20.5
         },
         {
           "player_id": 1629660,
           "name": "Ty Jerome",
-          "predicted_pts": 19.9
+          "predicted_pts": 17.7
         },
         {
           "player_id": 1628991,
           "name": "Jaren Jackson Jr.",
-          "predicted_pts": 19.4
+          "predicted_pts": 21.7
         },
         {
           "player_id": 1641713,
           "name": "GG Jackson",
-          "predicted_pts": 13.7
+          "predicted_pts": 16.3
         },
         {
           "player_id": 1641744,
           "name": "Zach Edey",
-          "predicted_pts": 13.4
-        },
-        {
-          "player_id": 1630583,
-          "name": "Santi Aldama",
-          "predicted_pts": 13.3
+          "predicted_pts": 13.7
         }
       ],
       "away_players": [
         {
+          "player_id": 201142,
+          "name": "Kevin Durant",
+          "predicted_pts": 27.3
+        },
+        {
           "player_id": 1626164,
           "name": "Devin Booker",
-          "predicted_pts": 28.0
+          "predicted_pts": 27.5
         },
         {
           "player_id": 1628415,
           "name": "Dillon Brooks",
-          "predicted_pts": 24.2
+          "predicted_pts": 22.9
         },
         {
           "player_id": 1630224,
           "name": "Jalen Green",
-          "predicted_pts": 18.5
-        },
-        {
-          "player_id": 1628960,
-          "name": "Grayson Allen",
-          "predicted_pts": 17.1
+          "predicted_pts": 21.8
         },
         {
           "player_id": 1631221,
           "name": "Collin Gillespie",
-          "predicted_pts": 14.7
+          "predicted_pts": 13.4
         },
         {
-          "player_id": 1626220,
-          "name": "Royce O'Neale",
-          "predicted_pts": 10.8
+          "player_id": 1628960,
+          "name": "Grayson Allen",
+          "predicted_pts": 16.1
         }
       ]
     },
@@ -1411,77 +973,79 @@
       "game_id": "0022501094",
       "game_date": "2026-03-30",
       "game_time_utc": "2026-03-31T00:00:00Z",
+      "game_status": 1,
+      "game_status_text": "8:00 pm ET",
       "home_team_id": 1610612759,
       "away_team_id": 1610612741,
       "home_tricode": "SAS",
       "away_tricode": "CHI",
       "home_name": "San Antonio Spurs",
       "away_name": "Chicago Bulls",
-      "predicted_home_pts": 121.9,
-      "predicted_away_pts": 115.3,
-      "predicted_total_pts": 237.2,
+      "predicted_home_pts": 127.3,
+      "predicted_away_pts": 110.6,
+      "predicted_total_pts": 237.9,
       "home_players": [
         {
           "player_id": 1641705,
           "name": "Victor Wembanyama",
-          "predicted_pts": 26.7
-        },
-        {
-          "player_id": 1642264,
-          "name": "Stephon Castle",
-          "predicted_pts": 16.8
+          "predicted_pts": 25.1
         },
         {
           "player_id": 1628368,
           "name": "De'Aaron Fox",
-          "predicted_pts": 19.6
-        },
-        {
-          "player_id": 1642844,
-          "name": "Dylan Harper",
-          "predicted_pts": 14.7
+          "predicted_pts": 21.8
         },
         {
           "player_id": 1629640,
           "name": "Keldon Johnson",
-          "predicted_pts": 14.7
+          "predicted_pts": 15.6
+        },
+        {
+          "player_id": 1642844,
+          "name": "Dylan Harper",
+          "predicted_pts": 14.4
+        },
+        {
+          "player_id": 1642264,
+          "name": "Stephon Castle",
+          "predicted_pts": 16.1
         },
         {
           "player_id": 1630170,
           "name": "Devin Vassell",
-          "predicted_pts": 14.3
+          "predicted_pts": 15.6
         }
       ],
       "away_players": [
         {
-          "player_id": 1641824,
-          "name": "Matas Buzelis",
-          "predicted_pts": 17.0
+          "player_id": 201942,
+          "name": "DeMar DeRozan",
+          "predicted_pts": 25.0
+        },
+        {
+          "player_id": 203897,
+          "name": "Zach LaVine",
+          "predicted_pts": 23.0
         },
         {
           "player_id": 1630245,
           "name": "Ayo Dosunmu",
-          "predicted_pts": 16.2
-        },
-        {
-          "player_id": 1629012,
-          "name": "Collin Sexton",
-          "predicted_pts": 15.9
+          "predicted_pts": 16.1
         },
         {
           "player_id": 1629632,
           "name": "Coby White",
-          "predicted_pts": 17.8
+          "predicted_pts": 17.5
+        },
+        {
+          "player_id": 1641824,
+          "name": "Matas Buzelis",
+          "predicted_pts": 17.6
         },
         {
           "player_id": 1629014,
           "name": "Anfernee Simons",
-          "predicted_pts": 15.5
-        },
-        {
-          "player_id": 202696,
-          "name": "Nikola Vu\u010devi\u0107",
-          "predicted_pts": 17.6
+          "predicted_pts": 17.9
         }
       ]
     },
@@ -1489,77 +1053,79 @@
       "game_id": "0022501095",
       "game_date": "2026-03-30",
       "game_time_utc": "2026-03-31T00:30:00Z",
+      "game_status": 1,
+      "game_status_text": "8:30 pm ET",
       "home_team_id": 1610612742,
       "away_team_id": 1610612750,
       "home_tricode": "DAL",
       "away_tricode": "MIN",
       "home_name": "Dallas Mavericks",
       "away_name": "Minnesota Timberwolves",
-      "predicted_home_pts": 116.9,
-      "predicted_away_pts": 121.9,
-      "predicted_total_pts": 238.7,
+      "predicted_home_pts": 117.3,
+      "predicted_away_pts": 121.7,
+      "predicted_total_pts": 238.9,
       "home_players": [
+        {
+          "player_id": 202681,
+          "name": "Kyrie Irving",
+          "predicted_pts": 26.8
+        },
+        {
+          "player_id": 1629029,
+          "name": "Luka Don\u010di\u0107",
+          "predicted_pts": 30.3
+        },
         {
           "player_id": 1642843,
           "name": "Cooper Flagg",
-          "predicted_pts": 19.7
+          "predicted_pts": 20.0
         },
         {
           "player_id": 1630230,
           "name": "Naji Marshall",
-          "predicted_pts": 16.1
+          "predicted_pts": 16.2
         },
         {
           "player_id": 203076,
           "name": "Anthony Davis",
-          "predicted_pts": 19.6
+          "predicted_pts": 22.7
         },
         {
           "player_id": 1629023,
           "name": "P.J. Washington",
-          "predicted_pts": 15.0
-        },
-        {
-          "player_id": 1629655,
-          "name": "Daniel Gafford",
-          "predicted_pts": 12.9
-        },
-        {
-          "player_id": 202691,
-          "name": "Klay Thompson",
-          "predicted_pts": 12.4
+          "predicted_pts": 14.5
         }
       ],
       "away_players": [
         {
           "player_id": 1630162,
           "name": "Anthony Edwards",
-          "predicted_pts": 30.9
+          "predicted_pts": 28.8
         },
         {
           "player_id": 203944,
           "name": "Julius Randle",
-          "predicted_pts": 23.8
+          "predicted_pts": 19.9
         },
         {
           "player_id": 1630245,
           "name": "Ayo Dosunmu",
-          "predicted_pts": 16.3
+          "predicted_pts": 12.9
         },
         {
           "player_id": 1630538,
           "name": "Bones Hyland",
-          "predicted_pts": 12.4
+          "predicted_pts": 12.6
         },
         {
-          "player_id": 1630183,
-          "name": "Jaden McDaniels",
-          "predicted_pts": 17.2
+          "player_id": 1626157,
+          "name": "Karl-Anthony Towns",
+          "predicted_pts": 19.2
         },
         {
           "player_id": 203497,
           "name": "Rudy Gobert",
-          "predicted_pts": 12.0
+          "predicted_pts": 11.3
         }
       ]
     },
@@ -1567,77 +1133,79 @@
       "game_id": "0022501096",
       "game_date": "2026-03-30",
       "game_time_utc": "2026-03-31T01:00:00Z",
+      "game_status": 1,
+      "game_status_text": "9:00 pm ET",
       "home_team_id": 1610612762,
       "away_team_id": 1610612739,
       "home_tricode": "UTA",
       "away_tricode": "CLE",
       "home_name": "Utah Jazz",
       "away_name": "Cleveland Cavaliers",
-      "predicted_home_pts": 117.7,
-      "predicted_away_pts": 126.7,
-      "predicted_total_pts": 244.4,
+      "predicted_home_pts": 116.0,
+      "predicted_away_pts": 122.8,
+      "predicted_total_pts": 238.8,
       "home_players": [
         {
           "player_id": 1641729,
           "name": "Brice Sensabaugh",
-          "predicted_pts": 18.1
+          "predicted_pts": 19.2
         },
         {
           "player_id": 1642846,
           "name": "Ace Bailey",
-          "predicted_pts": 19.1
+          "predicted_pts": 18.6
         },
         {
           "player_id": 1641718,
           "name": "Keyonte George",
-          "predicted_pts": 23.6
+          "predicted_pts": 19.3
+        },
+        {
+          "player_id": 1628381,
+          "name": "John Collins",
+          "predicted_pts": 20.4
         },
         {
           "player_id": 1628991,
           "name": "Jaren Jackson Jr.",
-          "predicted_pts": 20.5
+          "predicted_pts": 20.9
         },
         {
-          "player_id": 1628374,
-          "name": "Lauri Markkanen",
-          "predicted_pts": 25.2
-        },
-        {
-          "player_id": 1642262,
-          "name": "Cody Williams",
-          "predicted_pts": 14.4
+          "player_id": 1629012,
+          "name": "Collin Sexton",
+          "predicted_pts": 20.6
         }
       ],
       "away_players": [
         {
           "player_id": 1628378,
           "name": "Donovan Mitchell",
-          "predicted_pts": 27.6
+          "predicted_pts": 26.5
         },
         {
           "player_id": 201935,
           "name": "James Harden",
-          "predicted_pts": 24.0
+          "predicted_pts": 23.5
         },
         {
           "player_id": 1629636,
           "name": "Darius Garland",
-          "predicted_pts": 21.5
+          "predicted_pts": 20.8
         },
         {
           "player_id": 1628386,
           "name": "Jarrett Allen",
-          "predicted_pts": 17.1
+          "predicted_pts": 18.1
         },
         {
           "player_id": 1630596,
           "name": "Evan Mobley",
-          "predicted_pts": 19.8
+          "predicted_pts": 19.3
         },
         {
-          "player_id": 1630241,
-          "name": "Sam Merrill",
-          "predicted_pts": 15.7
+          "player_id": 1629660,
+          "name": "Ty Jerome",
+          "predicted_pts": 15.5
         }
       ]
     },
@@ -1645,72 +1213,79 @@
       "game_id": "0022501097",
       "game_date": "2026-03-30",
       "game_time_utc": "2026-03-31T01:30:00Z",
+      "game_status": 1,
+      "game_status_text": "9:30 pm ET",
       "home_team_id": 1610612760,
       "away_team_id": 1610612765,
       "home_tricode": "OKC",
       "away_tricode": "DET",
       "home_name": "Oklahoma City Thunder",
       "away_name": "Detroit Pistons",
-      "predicted_home_pts": 107.6,
-      "predicted_away_pts": 108.7,
-      "predicted_total_pts": 216.3,
+      "predicted_home_pts": 114.9,
+      "predicted_away_pts": 114.9,
+      "predicted_total_pts": 229.9,
       "home_players": [
         {
           "player_id": 1628983,
           "name": "Shai Gilgeous-Alexander",
-          "predicted_pts": 31.5
+          "predicted_pts": 29.1
         },
         {
           "player_id": 1631096,
           "name": "Chet Holmgren",
-          "predicted_pts": 16.8
+          "predicted_pts": 16.3
         },
         {
           "player_id": 1631114,
           "name": "Jalen Williams",
-          "predicted_pts": 21.4
+          "predicted_pts": 17.4
+        },
+        {
+          "player_id": 1630581,
+          "name": "Josh Giddey",
+          "predicted_pts": 14.9
         },
         {
           "player_id": 1642272,
           "name": "Jared McCain",
-          "predicted_pts": 11.0
+          "predicted_pts": 13.0
         },
         {
           "player_id": 1642349,
           "name": "Ajay Mitchell",
-          "predicted_pts": 13.5
+          "predicted_pts": 12.5
         }
       ],
       "away_players": [
         {
+          "player_id": 202711,
+          "name": "Bojan Bogdanovic",
+          "predicted_pts": 20.2
+        },
+        {
           "player_id": 1631105,
           "name": "Jalen Duren",
-          "predicted_pts": 19.3
+          "predicted_pts": 20.0
         },
         {
           "player_id": 1630595,
           "name": "Cade Cunningham",
-          "predicted_pts": 23.7
+          "predicted_pts": 23.3
         },
         {
           "player_id": 1642450,
           "name": "Daniss Jenkins",
-          "predicted_pts": 12.7
+          "predicted_pts": 14.0
+        },
+        {
+          "player_id": 1627736,
+          "name": "Malik Beasley",
+          "predicted_pts": 14.3
         },
         {
           "player_id": 202699,
           "name": "Tobias Harris",
-          "predicted_pts": 15.0
-        },
-        {
-          "player_id": 1630191,
-          "name": "Isaiah Stewart",
-          "predicted_pts": 11.6
-        },
-        {
-          "player_id": 1630194,
-          "name": "Paul Reed",
-          "predicted_pts": 12.1
+          "predicted_pts": 14.1
         }
       ]
     },
@@ -1718,77 +1293,79 @@
       "game_id": "0022501098",
       "game_date": "2026-03-30",
       "game_time_utc": "2026-03-31T02:00:00Z",
+      "game_status": 1,
+      "game_status_text": "10:00 pm ET",
       "home_team_id": 1610612747,
       "away_team_id": 1610612764,
       "home_tricode": "LAL",
       "away_tricode": "WAS",
       "home_name": "Los Angeles Lakers",
       "away_name": "Washington Wizards",
-      "predicted_home_pts": 121.0,
-      "predicted_away_pts": 109.9,
-      "predicted_total_pts": 230.9,
+      "predicted_home_pts": 124.1,
+      "predicted_away_pts": 113.6,
+      "predicted_total_pts": 237.7,
       "home_players": [
         {
           "player_id": 1629029,
           "name": "Luka Don\u010di\u0107",
-          "predicted_pts": 33.6
+          "predicted_pts": 30.6
+        },
+        {
+          "player_id": 203076,
+          "name": "Anthony Davis",
+          "predicted_pts": 26.3
         },
         {
           "player_id": 1630559,
           "name": "Austin Reaves",
-          "predicted_pts": 23.4
+          "predicted_pts": 22.4
         },
         {
           "player_id": 2544,
           "name": "LeBron James",
-          "predicted_pts": 22.3
+          "predicted_pts": 22.2
         },
         {
           "player_id": 203935,
           "name": "Marcus Smart",
-          "predicted_pts": 12.0
+          "predicted_pts": 11.4
         },
         {
-          "player_id": 1629028,
-          "name": "Deandre Ayton",
-          "predicted_pts": 13.2
-        },
-        {
-          "player_id": 1629637,
-          "name": "Jaxson Hayes",
-          "predicted_pts": 11.3
+          "player_id": 1626156,
+          "name": "D'Angelo Russell",
+          "predicted_pts": 15.9
         }
       ],
       "away_players": [
         {
+          "player_id": 1629673,
+          "name": "Jordan Poole",
+          "predicted_pts": 19.2
+        },
+        {
+          "player_id": 1630166,
+          "name": "Deni Avdija",
+          "predicted_pts": 18.4
+        },
+        {
+          "player_id": 1628398,
+          "name": "Kyle Kuzma",
+          "predicted_pts": 18.1
+        },
+        {
           "player_id": 203468,
           "name": "CJ McCollum",
-          "predicted_pts": 18.7
+          "predicted_pts": 19.8
         },
         {
           "player_id": 1630702,
           "name": "Jaden Hardy",
-          "predicted_pts": 13.0
+          "predicted_pts": 13.6
         },
         {
           "player_id": 1642267,
           "name": "Bub Carrington",
-          "predicted_pts": 13.1
-        },
-        {
-          "player_id": 1641731,
-          "name": "Bilal Coulibaly",
-          "predicted_pts": 13.6
-        },
-        {
-          "player_id": 1642860,
-          "name": "Will Riley",
-          "predicted_pts": 10.4
-        },
-        {
-          "player_id": 1641774,
-          "name": "Tristan Vukcevic",
-          "predicted_pts": 11.5
+          "predicted_pts": 13.2
         }
       ]
     },
@@ -1796,30 +1373,672 @@
       "game_id": "0022501099",
       "game_date": "2026-03-31",
       "game_time_utc": "2026-03-31T23:00:00Z",
+      "game_status": 1,
+      "game_status_text": "7:00 pm ET",
       "home_team_id": 1610612753,
       "away_team_id": 1610612756,
       "home_tricode": "ORL",
       "away_tricode": "PHX",
       "home_name": "Orlando Magic",
       "away_name": "Phoenix Suns",
-      "predicted_home_pts": 114.8,
-      "predicted_away_pts": 125.0,
-      "predicted_total_pts": 239.8,
+      "predicted_home_pts": 116.7,
+      "predicted_away_pts": 118.1,
+      "predicted_total_pts": 234.8,
       "home_players": [
         {
           "player_id": 1631094,
           "name": "Paolo Banchero",
-          "predicted_pts": 25.3
+          "predicted_pts": 24.4
         },
         {
           "player_id": 1630217,
           "name": "Desmond Bane",
-          "predicted_pts": 19.8
+          "predicted_pts": 20.1
         },
         {
           "player_id": 1630532,
           "name": "Franz Wagner",
+          "predicted_pts": 16.8
+        },
+        {
+          "player_id": 1628976,
+          "name": "Wendell Carter Jr.",
+          "predicted_pts": 12.8
+        },
+        {
+          "player_id": 1641783,
+          "name": "Tristan da Silva",
+          "predicted_pts": 13.2
+        },
+        {
+          "player_id": 203484,
+          "name": "Kentavious Caldwell-Pope",
+          "predicted_pts": 10.0
+        }
+      ],
+      "away_players": [
+        {
+          "player_id": 201142,
+          "name": "Kevin Durant",
+          "predicted_pts": 28.1
+        },
+        {
+          "player_id": 1626164,
+          "name": "Devin Booker",
+          "predicted_pts": 28.1
+        },
+        {
+          "player_id": 1628415,
+          "name": "Dillon Brooks",
+          "predicted_pts": 23.3
+        },
+        {
+          "player_id": 1630224,
+          "name": "Jalen Green",
+          "predicted_pts": 21.9
+        },
+        {
+          "player_id": 1631221,
+          "name": "Collin Gillespie",
+          "predicted_pts": 13.3
+        },
+        {
+          "player_id": 1628960,
+          "name": "Grayson Allen",
+          "predicted_pts": 15.9
+        }
+      ]
+    },
+    {
+      "game_id": "0022501100",
+      "game_date": "2026-03-31",
+      "game_time_utc": "2026-03-31T23:30:00Z",
+      "game_status": 1,
+      "game_status_text": "7:30 pm ET",
+      "home_team_id": 1610612751,
+      "away_team_id": 1610612766,
+      "home_tricode": "BKN",
+      "away_tricode": "CHA",
+      "home_name": "Brooklyn Nets",
+      "away_name": "Charlotte Hornets",
+      "predicted_home_pts": 102.4,
+      "predicted_away_pts": 116.4,
+      "predicted_total_pts": 218.8,
+      "home_players": [
+        {
+          "player_id": 1629008,
+          "name": "Michael Porter Jr.",
+          "predicted_pts": 19.2
+        },
+        {
+          "player_id": 203471,
+          "name": "Dennis Schr\u00f6der",
+          "predicted_pts": 16.7
+        },
+        {
+          "player_id": 1629661,
+          "name": "Cameron Johnson",
+          "predicted_pts": 15.5
+        },
+        {
+          "player_id": 1630533,
+          "name": "Ziaire Williams",
+          "predicted_pts": 13.1
+        },
+        {
+          "player_id": 1630553,
+          "name": "Keon Johnson",
+          "predicted_pts": 12.9
+        },
+        {
+          "player_id": 1630570,
+          "name": "Trendon Watford",
+          "predicted_pts": 11.2
+        }
+      ],
+      "away_players": [
+        {
+          "player_id": 1630163,
+          "name": "LaMelo Ball",
+          "predicted_pts": 22.5
+        },
+        {
+          "player_id": 1629632,
+          "name": "Coby White",
+          "predicted_pts": 19.7
+        },
+        {
+          "player_id": 1626179,
+          "name": "Terry Rozier",
+          "predicted_pts": 22.9
+        },
+        {
+          "player_id": 1641706,
+          "name": "Brandon Miller",
+          "predicted_pts": 19.4
+        },
+        {
+          "player_id": 1642851,
+          "name": "Kon Knueppel",
           "predicted_pts": 18.8
+        },
+        {
+          "player_id": 1629023,
+          "name": "P.J. Washington",
+          "predicted_pts": 16.0
+        }
+      ]
+    },
+    {
+      "game_id": "0022500652",
+      "game_date": "2026-03-31",
+      "game_time_utc": "2026-04-01T00:00:00Z",
+      "game_status": 1,
+      "game_status_text": "8:00 pm ET",
+      "home_team_id": 1610612749,
+      "away_team_id": 1610612742,
+      "home_tricode": "MIL",
+      "away_tricode": "DAL",
+      "home_name": "Milwaukee Bucks",
+      "away_name": "Dallas Mavericks",
+      "predicted_home_pts": 114.4,
+      "predicted_away_pts": 116.9,
+      "predicted_total_pts": 231.3,
+      "home_players": [
+        {
+          "player_id": 203507,
+          "name": "Giannis Antetokounmpo",
+          "predicted_pts": 25.9
+        },
+        {
+          "player_id": 1631157,
+          "name": "Ryan Rollins",
+          "predicted_pts": 17.7
+        },
+        {
+          "player_id": 203081,
+          "name": "Damian Lillard",
+          "predicted_pts": 25.0
+        },
+        {
+          "player_id": 1626171,
+          "name": "Bobby Portis",
+          "predicted_pts": 13.5
+        },
+        {
+          "player_id": 201572,
+          "name": "Brook Lopez",
+          "predicted_pts": 12.8
+        },
+        {
+          "player_id": 1631172,
+          "name": "Ousmane Dieng",
+          "predicted_pts": 9.5
+        }
+      ],
+      "away_players": [
+        {
+          "player_id": 202681,
+          "name": "Kyrie Irving",
+          "predicted_pts": 26.8
+        },
+        {
+          "player_id": 1629029,
+          "name": "Luka Don\u010di\u0107",
+          "predicted_pts": 30.7
+        },
+        {
+          "player_id": 1642843,
+          "name": "Cooper Flagg",
+          "predicted_pts": 21.6
+        },
+        {
+          "player_id": 1630230,
+          "name": "Naji Marshall",
+          "predicted_pts": 17.0
+        },
+        {
+          "player_id": 203076,
+          "name": "Anthony Davis",
+          "predicted_pts": 24.4
+        },
+        {
+          "player_id": 1629023,
+          "name": "P.J. Washington",
+          "predicted_pts": 16.2
+        }
+      ]
+    },
+    {
+      "game_id": "0022501101",
+      "game_date": "2026-03-31",
+      "game_time_utc": "2026-04-01T00:00:00Z",
+      "game_status": 1,
+      "game_status_text": "8:00 pm ET",
+      "home_team_id": 1610612765,
+      "away_team_id": 1610612761,
+      "home_tricode": "DET",
+      "away_tricode": "TOR",
+      "home_name": "Detroit Pistons",
+      "away_name": "Toronto Raptors",
+      "predicted_home_pts": 121.8,
+      "predicted_away_pts": 114.3,
+      "predicted_total_pts": 236.1,
+      "home_players": [
+        {
+          "player_id": 202711,
+          "name": "Bojan Bogdanovic",
+          "predicted_pts": 21.7
+        },
+        {
+          "player_id": 1631105,
+          "name": "Jalen Duren",
+          "predicted_pts": 20.9
+        },
+        {
+          "player_id": 1630595,
+          "name": "Cade Cunningham",
+          "predicted_pts": 24.7
+        },
+        {
+          "player_id": 1642450,
+          "name": "Daniss Jenkins",
+          "predicted_pts": 14.7
+        },
+        {
+          "player_id": 1627736,
+          "name": "Malik Beasley",
+          "predicted_pts": 14.9
+        },
+        {
+          "player_id": 202699,
+          "name": "Tobias Harris",
+          "predicted_pts": 14.9
+        }
+      ],
+      "away_players": [
+        {
+          "player_id": 1627783,
+          "name": "Pascal Siakam",
+          "predicted_pts": 22.4
+        },
+        {
+          "player_id": 1629018,
+          "name": "Gary Trent Jr.",
+          "predicted_pts": 16.4
+        },
+        {
+          "player_id": 1627742,
+          "name": "Brandon Ingram",
+          "predicted_pts": 18.9
+        },
+        {
+          "player_id": 1629628,
+          "name": "RJ Barrett",
+          "predicted_pts": 19.6
+        },
+        {
+          "player_id": 1630567,
+          "name": "Scottie Barnes",
+          "predicted_pts": 16.9
+        },
+        {
+          "player_id": 1630193,
+          "name": "Immanuel Quickley",
+          "predicted_pts": 15.5
+        }
+      ]
+    },
+    {
+      "game_id": "0022501102",
+      "game_date": "2026-03-31",
+      "game_time_utc": "2026-04-01T00:00:00Z",
+      "game_status": 1,
+      "game_status_text": "8:00 pm ET",
+      "home_team_id": 1610612745,
+      "away_team_id": 1610612752,
+      "home_tricode": "HOU",
+      "away_tricode": "NYK",
+      "home_name": "Houston Rockets",
+      "away_name": "New York Knicks",
+      "predicted_home_pts": 111.5,
+      "predicted_away_pts": 117.2,
+      "predicted_total_pts": 228.7,
+      "home_players": [
+        {
+          "player_id": 201142,
+          "name": "Kevin Durant",
+          "predicted_pts": 25.6
+        },
+        {
+          "player_id": 1630578,
+          "name": "Alperen Sengun",
+          "predicted_pts": 20.4
+        },
+        {
+          "player_id": 1641708,
+          "name": "Amen Thompson",
+          "predicted_pts": 17.5
+        },
+        {
+          "player_id": 1630224,
+          "name": "Jalen Green",
+          "predicted_pts": 17.3
+        },
+        {
+          "player_id": 1628415,
+          "name": "Dillon Brooks",
+          "predicted_pts": 15.4
+        },
+        {
+          "player_id": 1631095,
+          "name": "Jabari Smith Jr.",
+          "predicted_pts": 14.1
+        }
+      ],
+      "away_players": [
+        {
+          "player_id": 1628973,
+          "name": "Jalen Brunson",
+          "predicted_pts": 26.8
+        },
+        {
+          "player_id": 203944,
+          "name": "Julius Randle",
+          "predicted_pts": 24.0
+        },
+        {
+          "player_id": 1626157,
+          "name": "Karl-Anthony Towns",
+          "predicted_pts": 22.1
+        },
+        {
+          "player_id": 1630193,
+          "name": "Immanuel Quickley",
+          "predicted_pts": 15.1
+        },
+        {
+          "player_id": 1628978,
+          "name": "Donte DiVincenzo",
+          "predicted_pts": 17.0
+        },
+        {
+          "player_id": 1628384,
+          "name": "OG Anunoby",
+          "predicted_pts": 18.3
+        }
+      ]
+    },
+    {
+      "game_id": "0022501103",
+      "game_date": "2026-03-31",
+      "game_time_utc": "2026-04-01T02:30:00Z",
+      "game_status": 1,
+      "game_status_text": "10:30 pm ET",
+      "home_team_id": 1610612747,
+      "away_team_id": 1610612739,
+      "home_tricode": "LAL",
+      "away_tricode": "CLE",
+      "home_name": "Los Angeles Lakers",
+      "away_name": "Cleveland Cavaliers",
+      "predicted_home_pts": 116.1,
+      "predicted_away_pts": 115.9,
+      "predicted_total_pts": 232.0,
+      "home_players": [
+        {
+          "player_id": 1629029,
+          "name": "Luka Don\u010di\u0107",
+          "predicted_pts": 31.6
+        },
+        {
+          "player_id": 203076,
+          "name": "Anthony Davis",
+          "predicted_pts": 26.0
+        },
+        {
+          "player_id": 1630559,
+          "name": "Austin Reaves",
+          "predicted_pts": 21.2
+        },
+        {
+          "player_id": 2544,
+          "name": "LeBron James",
+          "predicted_pts": 21.3
+        },
+        {
+          "player_id": 203935,
+          "name": "Marcus Smart",
+          "predicted_pts": 11.3
+        },
+        {
+          "player_id": 1626156,
+          "name": "D'Angelo Russell",
+          "predicted_pts": 14.9
+        }
+      ],
+      "away_players": [
+        {
+          "player_id": 1628378,
+          "name": "Donovan Mitchell",
+          "predicted_pts": 26.2
+        },
+        {
+          "player_id": 201935,
+          "name": "James Harden",
+          "predicted_pts": 22.5
+        },
+        {
+          "player_id": 1629636,
+          "name": "Darius Garland",
+          "predicted_pts": 20.2
+        },
+        {
+          "player_id": 1628386,
+          "name": "Jarrett Allen",
+          "predicted_pts": 17.6
+        },
+        {
+          "player_id": 1630596,
+          "name": "Evan Mobley",
+          "predicted_pts": 18.5
+        },
+        {
+          "player_id": 1629660,
+          "name": "Ty Jerome",
+          "predicted_pts": 15.1
+        }
+      ]
+    },
+    {
+      "game_id": "0022501104",
+      "game_date": "2026-03-31",
+      "game_time_utc": "2026-04-01T03:00:00Z",
+      "game_status": 1,
+      "game_status_text": "11:00 pm ET",
+      "home_team_id": 1610612746,
+      "away_team_id": 1610612757,
+      "home_tricode": "LAC",
+      "away_tricode": "POR",
+      "home_name": "LA Clippers",
+      "away_name": "Portland Trail Blazers",
+      "predicted_home_pts": 117.0,
+      "predicted_away_pts": 113.2,
+      "predicted_total_pts": 230.2,
+      "home_players": [
+        {
+          "player_id": 202695,
+          "name": "Kawhi Leonard",
+          "predicted_pts": 26.5
+        },
+        {
+          "player_id": 202331,
+          "name": "Paul George",
+          "predicted_pts": 23.0
+        },
+        {
+          "player_id": 1629636,
+          "name": "Darius Garland",
+          "predicted_pts": 20.8
+        },
+        {
+          "player_id": 201935,
+          "name": "James Harden",
+          "predicted_pts": 22.4
+        },
+        {
+          "player_id": 1631097,
+          "name": "Bennedict Mathurin",
+          "predicted_pts": 19.1
+        },
+        {
+          "player_id": 1626181,
+          "name": "Norman Powell",
+          "predicted_pts": 17.2
+        }
+      ],
+      "away_players": [
+        {
+          "player_id": 1630166,
+          "name": "Deni Avdija",
+          "predicted_pts": 19.9
+        },
+        {
+          "player_id": 1631101,
+          "name": "Shaedon Sharpe",
+          "predicted_pts": 21.3
+        },
+        {
+          "player_id": 1629014,
+          "name": "Anfernee Simons",
+          "predicted_pts": 20.4
+        },
+        {
+          "player_id": 1627763,
+          "name": "Malcolm Brogdon",
+          "predicted_pts": 17.4
+        },
+        {
+          "player_id": 1642270,
+          "name": "Donovan Clingan",
+          "predicted_pts": 13.6
+        },
+        {
+          "player_id": 1641739,
+          "name": "Toumani Camara",
+          "predicted_pts": 13.8
+        }
+      ]
+    },
+    {
+      "game_id": "0022501105",
+      "game_date": "2026-04-01",
+      "game_time_utc": "2026-04-01T23:00:00Z",
+      "game_status": 1,
+      "game_status_text": "7:00 pm ET",
+      "home_team_id": 1610612764,
+      "away_team_id": 1610612755,
+      "home_tricode": "WAS",
+      "away_tricode": "PHI",
+      "home_name": "Washington Wizards",
+      "away_name": "Philadelphia 76ers",
+      "predicted_home_pts": 120.4,
+      "predicted_away_pts": 120.1,
+      "predicted_total_pts": 240.5,
+      "home_players": [
+        {
+          "player_id": 1629673,
+          "name": "Jordan Poole",
+          "predicted_pts": 19.4
+        },
+        {
+          "player_id": 1630166,
+          "name": "Deni Avdija",
+          "predicted_pts": 18.8
+        },
+        {
+          "player_id": 1628398,
+          "name": "Kyle Kuzma",
+          "predicted_pts": 18.5
+        },
+        {
+          "player_id": 203468,
+          "name": "CJ McCollum",
+          "predicted_pts": 20.4
+        },
+        {
+          "player_id": 1630702,
+          "name": "Jaden Hardy",
+          "predicted_pts": 13.9
+        },
+        {
+          "player_id": 1642267,
+          "name": "Bub Carrington",
+          "predicted_pts": 13.5
+        }
+      ],
+      "away_players": [
+        {
+          "player_id": 203954,
+          "name": "Joel Embiid",
+          "predicted_pts": 27.8
+        },
+        {
+          "player_id": 1630178,
+          "name": "Tyrese Maxey",
+          "predicted_pts": 27.7
+        },
+        {
+          "player_id": 1642845,
+          "name": "VJ Edgecombe",
+          "predicted_pts": 20.4
+        },
+        {
+          "player_id": 1629656,
+          "name": "Quentin Grimes",
+          "predicted_pts": 19.7
+        },
+        {
+          "player_id": 202331,
+          "name": "Paul George",
+          "predicted_pts": 20.6
+        },
+        {
+          "player_id": 202699,
+          "name": "Tobias Harris",
+          "predicted_pts": 18.2
+        }
+      ]
+    },
+    {
+      "game_id": "0022501107",
+      "game_date": "2026-04-01",
+      "game_time_utc": "2026-04-01T23:00:00Z",
+      "game_status": 1,
+      "game_status_text": "7:00 pm ET",
+      "home_team_id": 1610612753,
+      "away_team_id": 1610612737,
+      "home_tricode": "ORL",
+      "away_tricode": "ATL",
+      "home_name": "Orlando Magic",
+      "away_name": "Atlanta Hawks",
+      "predicted_home_pts": 118.7,
+      "predicted_away_pts": 120.5,
+      "predicted_total_pts": 239.1,
+      "home_players": [
+        {
+          "player_id": 1631094,
+          "name": "Paolo Banchero",
+          "predicted_pts": 24.2
+        },
+        {
+          "player_id": 1630217,
+          "name": "Desmond Bane",
+          "predicted_pts": 20.0
+        },
+        {
+          "player_id": 1630532,
+          "name": "Franz Wagner",
+          "predicted_pts": 16.7
         },
         {
           "player_id": 1628976,
@@ -1829,492 +2048,962 @@
         {
           "player_id": 1641783,
           "name": "Tristan da Silva",
-          "predicted_pts": 11.6
-        },
-        {
-          "player_id": 1630591,
-          "name": "Jalen Suggs",
-          "predicted_pts": 13.1
-        }
-      ],
-      "away_players": [
-        {
-          "player_id": 1626164,
-          "name": "Devin Booker",
-          "predicted_pts": 26.4
-        },
-        {
-          "player_id": 1628415,
-          "name": "Dillon Brooks",
-          "predicted_pts": 21.8
-        },
-        {
-          "player_id": 1630224,
-          "name": "Jalen Green",
-          "predicted_pts": 18.6
-        },
-        {
-          "player_id": 1628960,
-          "name": "Grayson Allen",
-          "predicted_pts": 16.7
-        },
-        {
-          "player_id": 1631221,
-          "name": "Collin Gillespie",
-          "predicted_pts": 14.4
-        },
-        {
-          "player_id": 1626220,
-          "name": "Royce O'Neale",
-          "predicted_pts": 10.5
-        }
-      ]
-    },
-    {
-      "game_id": "0022501100",
-      "game_date": "2026-03-31",
-      "game_time_utc": "2026-03-31T23:30:00Z",
-      "home_team_id": 1610612751,
-      "away_team_id": 1610612766,
-      "home_tricode": "BKN",
-      "away_tricode": "CHA",
-      "home_name": "Brooklyn Nets",
-      "away_name": "Charlotte Hornets",
-      "predicted_home_pts": 110.9,
-      "predicted_away_pts": 122.0,
-      "predicted_total_pts": 232.9,
-      "home_players": [
-        {
-          "player_id": 1629008,
-          "name": "Michael Porter Jr.",
-          "predicted_pts": 23.0
-        },
-        {
-          "player_id": 1630533,
-          "name": "Ziaire Williams",
-          "predicted_pts": 14.7
-        },
-        {
-          "player_id": 1631169,
-          "name": "Josh Minott",
-          "predicted_pts": 11.7
-        },
-        {
-          "player_id": 1630623,
-          "name": "Tyson Etienne",
-          "predicted_pts": 12.9
-        },
-        {
-          "player_id": 1642879,
-          "name": "Ben Saraf",
-          "predicted_pts": 11.8
-        },
-        {
-          "player_id": 1630592,
-          "name": "Jalen Wilson",
-          "predicted_pts": 12.3
-        }
-      ],
-      "away_players": [
-        {
-          "player_id": 1630163,
-          "name": "LaMelo Ball",
-          "predicted_pts": 21.0
-        },
-        {
-          "player_id": 1629632,
-          "name": "Coby White",
-          "predicted_pts": 19.7
-        },
-        {
-          "player_id": 1642851,
-          "name": "Kon Knueppel",
-          "predicted_pts": 18.4
-        },
-        {
-          "player_id": 1641706,
-          "name": "Brandon Miller",
-          "predicted_pts": 20.3
-        },
-        {
-          "player_id": 1628970,
-          "name": "Miles Bridges",
-          "predicted_pts": 17.0
-        },
-        {
-          "player_id": 1629012,
-          "name": "Collin Sexton",
-          "predicted_pts": 14.9
-        }
-      ]
-    },
-    {
-      "game_id": "0022500652",
-      "game_date": "2026-03-31",
-      "game_time_utc": "2026-04-01T00:00:00Z",
-      "home_team_id": 1610612749,
-      "away_team_id": 1610612742,
-      "home_tricode": "MIL",
-      "away_tricode": "DAL",
-      "home_name": "Milwaukee Bucks",
-      "away_name": "Dallas Mavericks",
-      "predicted_home_pts": 120.4,
-      "predicted_away_pts": 125.2,
-      "predicted_total_pts": 245.6,
-      "home_players": [
-        {
-          "player_id": 203507,
-          "name": "Giannis Antetokounmpo",
-          "predicted_pts": 27.5
-        },
-        {
-          "player_id": 1631157,
-          "name": "Ryan Rollins",
-          "predicted_pts": 17.1
-        },
-        {
-          "player_id": 1626171,
-          "name": "Bobby Portis",
           "predicted_pts": 13.4
         },
         {
-          "player_id": 1629645,
-          "name": "Kevin Porter Jr.",
-          "predicted_pts": 14.6
-        },
-        {
-          "player_id": 1631172,
-          "name": "Ousmane Dieng",
-          "predicted_pts": 9.6
-        },
-        {
-          "player_id": 1629018,
-          "name": "Gary Trent Jr.",
-          "predicted_pts": 10.4
+          "player_id": 203484,
+          "name": "Kentavious Caldwell-Pope",
+          "predicted_pts": 10.2
         }
       ],
       "away_players": [
         {
-          "player_id": 1642843,
-          "name": "Cooper Flagg",
-          "predicted_pts": 19.6
+          "player_id": 1630552,
+          "name": "Jalen Johnson",
+          "predicted_pts": 22.9
         },
         {
-          "player_id": 1630230,
-          "name": "Naji Marshall",
-          "predicted_pts": 17.4
+          "player_id": 1629638,
+          "name": "Nickeil Alexander-Walker",
+          "predicted_pts": 20.8
         },
         {
-          "player_id": 203076,
-          "name": "Anthony Davis",
+          "player_id": 203468,
+          "name": "CJ McCollum",
           "predicted_pts": 20.6
         },
         {
-          "player_id": 1629023,
-          "name": "P.J. Washington",
-          "predicted_pts": 16.0
+          "player_id": 1629027,
+          "name": "Trae Young",
+          "predicted_pts": 23.4
         },
         {
-          "player_id": 1629655,
-          "name": "Daniel Gafford",
-          "predicted_pts": 13.1
+          "player_id": 1629631,
+          "name": "De'Andre Hunter",
+          "predicted_pts": 17.9
         },
         {
-          "player_id": 202691,
-          "name": "Klay Thompson",
-          "predicted_pts": 13.0
+          "player_id": 1627749,
+          "name": "Dejounte Murray",
+          "predicted_pts": 23.6
         }
       ]
     },
     {
-      "game_id": "0022501101",
-      "game_date": "2026-03-31",
-      "game_time_utc": "2026-04-01T00:00:00Z",
-      "home_team_id": 1610612765,
-      "away_team_id": 1610612761,
-      "home_tricode": "DET",
-      "away_tricode": "TOR",
-      "home_name": "Detroit Pistons",
-      "away_name": "Toronto Raptors",
-      "predicted_home_pts": 117.5,
-      "predicted_away_pts": 114.8,
-      "predicted_total_pts": 232.3,
+      "game_id": "0022501106",
+      "game_date": "2026-04-01",
+      "game_time_utc": "2026-04-01T23:30:00Z",
+      "game_status": 1,
+      "game_status_text": "7:30 pm ET",
+      "home_team_id": 1610612748,
+      "away_team_id": 1610612738,
+      "home_tricode": "MIA",
+      "away_tricode": "BOS",
+      "home_name": "Miami Heat",
+      "away_name": "Boston Celtics",
+      "predicted_home_pts": 118.0,
+      "predicted_away_pts": 117.4,
+      "predicted_total_pts": 235.4,
       "home_players": [
         {
-          "player_id": 1631105,
-          "name": "Jalen Duren",
-          "predicted_pts": 20.9
+          "player_id": 1628389,
+          "name": "Bam Adebayo",
+          "predicted_pts": 22.5
         },
         {
-          "player_id": 1630595,
-          "name": "Cade Cunningham",
-          "predicted_pts": 25.3
+          "player_id": 1629639,
+          "name": "Tyler Herro",
+          "predicted_pts": 21.5
         },
         {
-          "player_id": 1642450,
-          "name": "Daniss Jenkins",
-          "predicted_pts": 14.2
+          "player_id": 1626181,
+          "name": "Norman Powell",
+          "predicted_pts": 18.5
         },
         {
-          "player_id": 202699,
-          "name": "Tobias Harris",
-          "predicted_pts": 15.7
-        },
-        {
-          "player_id": 1630191,
-          "name": "Isaiah Stewart",
+          "player_id": 1629130,
+          "name": "Duncan Robinson",
           "predicted_pts": 12.4
         },
         {
-          "player_id": 1630194,
-          "name": "Paul Reed",
-          "predicted_pts": 12.0
+          "player_id": 1641796,
+          "name": "Pelle Larsson",
+          "predicted_pts": 12.1
+        },
+        {
+          "player_id": 1631170,
+          "name": "Jaime Jaquez Jr.",
+          "predicted_pts": 12.6
         }
       ],
       "away_players": [
         {
-          "player_id": 1627742,
-          "name": "Brandon Ingram",
-          "predicted_pts": 20.9
+          "player_id": 1627759,
+          "name": "Jaylen Brown",
+          "predicted_pts": 25.7
         },
         {
-          "player_id": 1629628,
-          "name": "RJ Barrett",
-          "predicted_pts": 18.7
+          "player_id": 204001,
+          "name": "Kristaps Porzi\u0146\u0123is",
+          "predicted_pts": 21.4
         },
         {
-          "player_id": 1630567,
-          "name": "Scottie Barnes",
-          "predicted_pts": 18.2
+          "player_id": 1628369,
+          "name": "Jayson Tatum",
+          "predicted_pts": 23.2
         },
         {
-          "player_id": 1630193,
-          "name": "Immanuel Quickley",
-          "predicted_pts": 16.0
+          "player_id": 1630202,
+          "name": "Payton Pritchard",
+          "predicted_pts": 14.8
         },
         {
-          "player_id": 1627751,
-          "name": "Jakob Poeltl",
-          "predicted_pts": 11.9
+          "player_id": 201143,
+          "name": "Al Horford",
+          "predicted_pts": 13.0
         },
         {
-          "player_id": 1642266,
-          "name": "Ja'Kobe Walter",
-          "predicted_pts": 12.1
+          "player_id": 1628401,
+          "name": "Derrick White",
+          "predicted_pts": 17.3
         }
       ]
     },
     {
-      "game_id": "0022501102",
-      "game_date": "2026-03-31",
-      "game_time_utc": "2026-04-01T00:00:00Z",
-      "home_team_id": 1610612745,
+      "game_id": "0022501003",
+      "game_date": "2026-04-01",
+      "game_time_utc": "2026-04-02T00:00:00Z",
+      "game_status": 1,
+      "game_status_text": "8:00 pm ET",
+      "home_team_id": 1610612763,
       "away_team_id": 1610612752,
-      "home_tricode": "HOU",
+      "home_tricode": "MEM",
       "away_tricode": "NYK",
-      "home_name": "Houston Rockets",
+      "home_name": "Memphis Grizzlies",
       "away_name": "New York Knicks",
-      "predicted_home_pts": 108.2,
-      "predicted_away_pts": 117.1,
-      "predicted_total_pts": 225.3,
+      "predicted_home_pts": 111.1,
+      "predicted_away_pts": 120.8,
+      "predicted_total_pts": 231.9,
       "home_players": [
         {
-          "player_id": 201142,
-          "name": "Kevin Durant",
-          "predicted_pts": 29.9
+          "player_id": 1630217,
+          "name": "Desmond Bane",
+          "predicted_pts": 20.2
         },
         {
-          "player_id": 1630578,
-          "name": "Alperen Sengun",
-          "predicted_pts": 21.9
+          "player_id": 1629630,
+          "name": "Ja Morant",
+          "predicted_pts": 19.8
         },
         {
-          "player_id": 1641708,
-          "name": "Amen Thompson",
-          "predicted_pts": 14.7
+          "player_id": 1629660,
+          "name": "Ty Jerome",
+          "predicted_pts": 17.4
         },
         {
-          "player_id": 1631095,
-          "name": "Jabari Smith Jr.",
-          "predicted_pts": 13.3
+          "player_id": 1628991,
+          "name": "Jaren Jackson Jr.",
+          "predicted_pts": 20.8
         },
         {
-          "player_id": 1642263,
-          "name": "Reed Sheppard",
-          "predicted_pts": 14.4
+          "player_id": 1641713,
+          "name": "GG Jackson",
+          "predicted_pts": 16.3
         },
         {
-          "player_id": 1631106,
-          "name": "Tari Eason",
-          "predicted_pts": 10.3
+          "player_id": 1641744,
+          "name": "Zach Edey",
+          "predicted_pts": 13.8
         }
       ],
       "away_players": [
         {
           "player_id": 1628973,
           "name": "Jalen Brunson",
-          "predicted_pts": 25.3
+          "predicted_pts": 27.0
+        },
+        {
+          "player_id": 203944,
+          "name": "Julius Randle",
+          "predicted_pts": 24.6
         },
         {
           "player_id": 1626157,
           "name": "Karl-Anthony Towns",
-          "predicted_pts": 20.9
+          "predicted_pts": 22.8
+        },
+        {
+          "player_id": 1630193,
+          "name": "Immanuel Quickley",
+          "predicted_pts": 16.3
+        },
+        {
+          "player_id": 1628978,
+          "name": "Donte DiVincenzo",
+          "predicted_pts": 18.6
         },
         {
           "player_id": 1628384,
           "name": "OG Anunoby",
-          "predicted_pts": 18.2
-        },
-        {
-          "player_id": 1628404,
-          "name": "Josh Hart",
-          "predicted_pts": 14.5
-        },
-        {
-          "player_id": 1630540,
-          "name": "Miles McBride",
-          "predicted_pts": 14.3
-        },
-        {
-          "player_id": 1628969,
-          "name": "Mikal Bridges",
-          "predicted_pts": 15.8
+          "predicted_pts": 18.8
         }
       ]
     },
     {
-      "game_id": "0022501103",
-      "game_date": "2026-03-31",
-      "game_time_utc": "2026-04-01T02:30:00Z",
-      "home_team_id": 1610612747,
-      "away_team_id": 1610612739,
-      "home_tricode": "LAL",
-      "away_tricode": "CLE",
-      "home_name": "Los Angeles Lakers",
-      "away_name": "Cleveland Cavaliers",
-      "predicted_home_pts": 116.0,
-      "predicted_away_pts": 114.4,
-      "predicted_total_pts": 230.4,
+      "game_id": "0022501108",
+      "game_date": "2026-04-01",
+      "game_time_utc": "2026-04-02T00:00:00Z",
+      "game_status": 1,
+      "game_status_text": "8:00 pm ET",
+      "home_team_id": 1610612761,
+      "away_team_id": 1610612758,
+      "home_tricode": "TOR",
+      "away_tricode": "SAC",
+      "home_name": "Toronto Raptors",
+      "away_name": "Sacramento Kings",
+      "predicted_home_pts": 120.6,
+      "predicted_away_pts": 114.3,
+      "predicted_total_pts": 234.9,
       "home_players": [
+        {
+          "player_id": 1627783,
+          "name": "Pascal Siakam",
+          "predicted_pts": 26.2
+        },
+        {
+          "player_id": 1629018,
+          "name": "Gary Trent Jr.",
+          "predicted_pts": 18.1
+        },
+        {
+          "player_id": 1627742,
+          "name": "Brandon Ingram",
+          "predicted_pts": 21.4
+        },
+        {
+          "player_id": 1629628,
+          "name": "RJ Barrett",
+          "predicted_pts": 20.4
+        },
+        {
+          "player_id": 1630567,
+          "name": "Scottie Barnes",
+          "predicted_pts": 18.8
+        },
+        {
+          "player_id": 1630193,
+          "name": "Immanuel Quickley",
+          "predicted_pts": 18.2
+        }
+      ],
+      "away_players": [
+        {
+          "player_id": 1642875,
+          "name": "Maxime Raynaud",
+          "predicted_pts": 16.9
+        },
+        {
+          "player_id": 1628368,
+          "name": "De'Aaron Fox",
+          "predicted_pts": 25.1
+        },
+        {
+          "player_id": 203897,
+          "name": "Zach LaVine",
+          "predicted_pts": 20.2
+        },
+        {
+          "player_id": 1631342,
+          "name": "Daeqwon Plowden",
+          "predicted_pts": 15.3
+        },
+        {
+          "player_id": 203471,
+          "name": "Dennis Schr\u00f6der",
+          "predicted_pts": 13.8
+        },
+        {
+          "player_id": 1631099,
+          "name": "Keegan Murray",
+          "predicted_pts": 14.4
+        }
+      ]
+    },
+    {
+      "game_id": "0022501109",
+      "game_date": "2026-04-01",
+      "game_time_utc": "2026-04-02T00:00:00Z",
+      "game_status": 1,
+      "game_status_text": "8:00 pm ET",
+      "home_team_id": 1610612741,
+      "away_team_id": 1610612754,
+      "home_tricode": "CHI",
+      "away_tricode": "IND",
+      "home_name": "Chicago Bulls",
+      "away_name": "Indiana Pacers",
+      "predicted_home_pts": 119.8,
+      "predicted_away_pts": 123.9,
+      "predicted_total_pts": 243.8,
+      "home_players": [
+        {
+          "player_id": 201942,
+          "name": "DeMar DeRozan",
+          "predicted_pts": 28.3
+        },
+        {
+          "player_id": 203897,
+          "name": "Zach LaVine",
+          "predicted_pts": 26.8
+        },
+        {
+          "player_id": 1630245,
+          "name": "Ayo Dosunmu",
+          "predicted_pts": 17.4
+        },
+        {
+          "player_id": 1629632,
+          "name": "Coby White",
+          "predicted_pts": 19.8
+        },
+        {
+          "player_id": 1641824,
+          "name": "Matas Buzelis",
+          "predicted_pts": 20.5
+        },
+        {
+          "player_id": 1629014,
+          "name": "Anfernee Simons",
+          "predicted_pts": 20.2
+        }
+      ],
+      "away_players": [
+        {
+          "player_id": 1627783,
+          "name": "Pascal Siakam",
+          "predicted_pts": 24.6
+        },
+        {
+          "player_id": 1626167,
+          "name": "Myles Turner",
+          "predicted_pts": 18.2
+        },
+        {
+          "player_id": 1630169,
+          "name": "Tyrese Haliburton",
+          "predicted_pts": 19.9
+        },
+        {
+          "player_id": 1629614,
+          "name": "Andrew Nembhard",
+          "predicted_pts": 16.1
+        },
+        {
+          "player_id": 1641716,
+          "name": "Jarace Walker",
+          "predicted_pts": 15.2
+        },
+        {
+          "player_id": 1631097,
+          "name": "Bennedict Mathurin",
+          "predicted_pts": 16.1
+        }
+      ]
+    },
+    {
+      "game_id": "0022501110",
+      "game_date": "2026-04-01",
+      "game_time_utc": "2026-04-02T00:00:00Z",
+      "game_status": 1,
+      "game_status_text": "8:00 pm ET",
+      "home_team_id": 1610612745,
+      "away_team_id": 1610612749,
+      "home_tricode": "HOU",
+      "away_tricode": "MIL",
+      "home_name": "Houston Rockets",
+      "away_name": "Milwaukee Bucks",
+      "predicted_home_pts": 117.7,
+      "predicted_away_pts": 109.3,
+      "predicted_total_pts": 227.0,
+      "home_players": [
+        {
+          "player_id": 201142,
+          "name": "Kevin Durant",
+          "predicted_pts": 25.1
+        },
+        {
+          "player_id": 1630578,
+          "name": "Alperen Sengun",
+          "predicted_pts": 22.1
+        },
+        {
+          "player_id": 1641708,
+          "name": "Amen Thompson",
+          "predicted_pts": 19.4
+        },
+        {
+          "player_id": 1630224,
+          "name": "Jalen Green",
+          "predicted_pts": 19.4
+        },
+        {
+          "player_id": 1628415,
+          "name": "Dillon Brooks",
+          "predicted_pts": 17.0
+        },
+        {
+          "player_id": 1631095,
+          "name": "Jabari Smith Jr.",
+          "predicted_pts": 15.9
+        }
+      ],
+      "away_players": [
+        {
+          "player_id": 203507,
+          "name": "Giannis Antetokounmpo",
+          "predicted_pts": 27.0
+        },
+        {
+          "player_id": 1631157,
+          "name": "Ryan Rollins",
+          "predicted_pts": 18.1
+        },
+        {
+          "player_id": 203081,
+          "name": "Damian Lillard",
+          "predicted_pts": 24.1
+        },
+        {
+          "player_id": 1626171,
+          "name": "Bobby Portis",
+          "predicted_pts": 15.6
+        },
+        {
+          "player_id": 201572,
+          "name": "Brook Lopez",
+          "predicted_pts": 14.0
+        },
+        {
+          "player_id": 1631172,
+          "name": "Ousmane Dieng",
+          "predicted_pts": 10.5
+        }
+      ]
+    },
+    {
+      "game_id": "0022501112",
+      "game_date": "2026-04-01",
+      "game_time_utc": "2026-04-02T01:00:00Z",
+      "game_status": 1,
+      "game_status_text": "9:00 pm ET",
+      "home_team_id": 1610612762,
+      "away_team_id": 1610612743,
+      "home_tricode": "UTA",
+      "away_tricode": "DEN",
+      "home_name": "Utah Jazz",
+      "away_name": "Denver Nuggets",
+      "predicted_home_pts": 120.8,
+      "predicted_away_pts": 125.6,
+      "predicted_total_pts": 246.4,
+      "home_players": [
+        {
+          "player_id": 1641729,
+          "name": "Brice Sensabaugh",
+          "predicted_pts": 20.9
+        },
+        {
+          "player_id": 1642846,
+          "name": "Ace Bailey",
+          "predicted_pts": 19.7
+        },
+        {
+          "player_id": 1641718,
+          "name": "Keyonte George",
+          "predicted_pts": 19.9
+        },
+        {
+          "player_id": 1628381,
+          "name": "John Collins",
+          "predicted_pts": 20.9
+        },
+        {
+          "player_id": 1628991,
+          "name": "Jaren Jackson Jr.",
+          "predicted_pts": 21.6
+        },
+        {
+          "player_id": 1629012,
+          "name": "Collin Sexton",
+          "predicted_pts": 20.8
+        }
+      ],
+      "away_players": [
+        {
+          "player_id": 1627750,
+          "name": "Jamal Murray",
+          "predicted_pts": 24.9
+        },
+        {
+          "player_id": 203999,
+          "name": "Nikola Joki\u0107",
+          "predicted_pts": 26.9
+        },
+        {
+          "player_id": 1631212,
+          "name": "Peyton Watson",
+          "predicted_pts": 15.5
+        },
+        {
+          "player_id": 1629008,
+          "name": "Michael Porter Jr.",
+          "predicted_pts": 18.1
+        },
+        {
+          "player_id": 203932,
+          "name": "Aaron Gordon",
+          "predicted_pts": 15.4
+        },
+        {
+          "player_id": 1631128,
+          "name": "Christian Braun",
+          "predicted_pts": 14.5
+        }
+      ]
+    },
+    {
+      "game_id": "0022501113",
+      "game_date": "2026-04-01",
+      "game_time_utc": "2026-04-02T02:00:00Z",
+      "game_status": 1,
+      "game_status_text": "10:00 pm ET",
+      "home_team_id": 1610612744,
+      "away_team_id": 1610612759,
+      "home_tricode": "GSW",
+      "away_tricode": "SAS",
+      "home_name": "Golden State Warriors",
+      "away_name": "San Antonio Spurs",
+      "predicted_home_pts": 109.4,
+      "predicted_away_pts": 123.6,
+      "predicted_total_pts": 233.0,
+      "home_players": [
+        {
+          "player_id": 201939,
+          "name": "Stephen Curry",
+          "predicted_pts": 25.3
+        },
+        {
+          "player_id": 202691,
+          "name": "Klay Thompson",
+          "predicted_pts": 19.5
+        },
+        {
+          "player_id": 202710,
+          "name": "Jimmy Butler III",
+          "predicted_pts": 19.9
+        },
+        {
+          "player_id": 203952,
+          "name": "Andrew Wiggins",
+          "predicted_pts": 18.0
+        },
+        {
+          "player_id": 204001,
+          "name": "Kristaps Porzi\u0146\u0123is",
+          "predicted_pts": 15.6
+        },
+        {
+          "player_id": 1630541,
+          "name": "Moses Moody",
+          "predicted_pts": 13.7
+        }
+      ],
+      "away_players": [
+        {
+          "player_id": 1641705,
+          "name": "Victor Wembanyama",
+          "predicted_pts": 23.4
+        },
+        {
+          "player_id": 1628368,
+          "name": "De'Aaron Fox",
+          "predicted_pts": 20.8
+        },
+        {
+          "player_id": 1629640,
+          "name": "Keldon Johnson",
+          "predicted_pts": 14.7
+        },
+        {
+          "player_id": 1642844,
+          "name": "Dylan Harper",
+          "predicted_pts": 13.6
+        },
+        {
+          "player_id": 1642264,
+          "name": "Stephon Castle",
+          "predicted_pts": 15.5
+        },
+        {
+          "player_id": 1630170,
+          "name": "Devin Vassell",
+          "predicted_pts": 14.6
+        }
+      ]
+    },
+    {
+      "game_id": "0022501114",
+      "game_date": "2026-04-02",
+      "game_time_utc": "2026-04-02T23:00:00Z",
+      "game_status": 1,
+      "game_status_text": "7:00 pm ET",
+      "home_team_id": 1610612766,
+      "away_team_id": 1610612756,
+      "home_tricode": "CHA",
+      "away_tricode": "PHX",
+      "home_name": "Charlotte Hornets",
+      "away_name": "Phoenix Suns",
+      "predicted_home_pts": 113.7,
+      "predicted_away_pts": 109.1,
+      "predicted_total_pts": 222.7,
+      "home_players": [
+        {
+          "player_id": 1630163,
+          "name": "LaMelo Ball",
+          "predicted_pts": 22.9
+        },
+        {
+          "player_id": 1629632,
+          "name": "Coby White",
+          "predicted_pts": 18.8
+        },
+        {
+          "player_id": 1626179,
+          "name": "Terry Rozier",
+          "predicted_pts": 23.2
+        },
+        {
+          "player_id": 1641706,
+          "name": "Brandon Miller",
+          "predicted_pts": 19.0
+        },
+        {
+          "player_id": 1642851,
+          "name": "Kon Knueppel",
+          "predicted_pts": 18.5
+        },
+        {
+          "player_id": 1629023,
+          "name": "P.J. Washington",
+          "predicted_pts": 15.9
+        }
+      ],
+      "away_players": [
+        {
+          "player_id": 201142,
+          "name": "Kevin Durant",
+          "predicted_pts": 27.1
+        },
+        {
+          "player_id": 1626164,
+          "name": "Devin Booker",
+          "predicted_pts": 26.5
+        },
+        {
+          "player_id": 1628415,
+          "name": "Dillon Brooks",
+          "predicted_pts": 20.1
+        },
+        {
+          "player_id": 1630224,
+          "name": "Jalen Green",
+          "predicted_pts": 19.7
+        },
+        {
+          "player_id": 1631221,
+          "name": "Collin Gillespie",
+          "predicted_pts": 12.2
+        },
+        {
+          "player_id": 1628960,
+          "name": "Grayson Allen",
+          "predicted_pts": 14.3
+        }
+      ]
+    },
+    {
+      "game_id": "0022501115",
+      "game_date": "2026-04-02",
+      "game_time_utc": "2026-04-02T23:00:00Z",
+      "game_status": 1,
+      "game_status_text": "7:00 pm ET",
+      "home_team_id": 1610612765,
+      "away_team_id": 1610612750,
+      "home_tricode": "DET",
+      "away_tricode": "MIN",
+      "home_name": "Detroit Pistons",
+      "away_name": "Minnesota Timberwolves",
+      "predicted_home_pts": 120.7,
+      "predicted_away_pts": 113.6,
+      "predicted_total_pts": 234.3,
+      "home_players": [
+        {
+          "player_id": 202711,
+          "name": "Bojan Bogdanovic",
+          "predicted_pts": 20.3
+        },
+        {
+          "player_id": 1631105,
+          "name": "Jalen Duren",
+          "predicted_pts": 20.0
+        },
+        {
+          "player_id": 1630595,
+          "name": "Cade Cunningham",
+          "predicted_pts": 23.4
+        },
+        {
+          "player_id": 1642450,
+          "name": "Daniss Jenkins",
+          "predicted_pts": 14.3
+        },
+        {
+          "player_id": 1627736,
+          "name": "Malik Beasley",
+          "predicted_pts": 14.4
+        },
+        {
+          "player_id": 202699,
+          "name": "Tobias Harris",
+          "predicted_pts": 14.1
+        }
+      ],
+      "away_players": [
+        {
+          "player_id": 1630162,
+          "name": "Anthony Edwards",
+          "predicted_pts": 29.2
+        },
+        {
+          "player_id": 203944,
+          "name": "Julius Randle",
+          "predicted_pts": 19.4
+        },
+        {
+          "player_id": 1630245,
+          "name": "Ayo Dosunmu",
+          "predicted_pts": 14.5
+        },
+        {
+          "player_id": 1630538,
+          "name": "Bones Hyland",
+          "predicted_pts": 13.1
+        },
+        {
+          "player_id": 1626157,
+          "name": "Karl-Anthony Towns",
+          "predicted_pts": 18.5
+        },
+        {
+          "player_id": 203497,
+          "name": "Rudy Gobert",
+          "predicted_pts": 12.9
+        }
+      ]
+    },
+    {
+      "game_id": "0022501116",
+      "game_date": "2026-04-02",
+      "game_time_utc": "2026-04-03T01:30:00Z",
+      "game_status": 1,
+      "game_status_text": "9:30 pm ET",
+      "home_team_id": 1610612760,
+      "away_team_id": 1610612747,
+      "home_tricode": "OKC",
+      "away_tricode": "LAL",
+      "home_name": "Oklahoma City Thunder",
+      "away_name": "Los Angeles Lakers",
+      "predicted_home_pts": 116.2,
+      "predicted_away_pts": 113.8,
+      "predicted_total_pts": 230.0,
+      "home_players": [
+        {
+          "player_id": 1628983,
+          "name": "Shai Gilgeous-Alexander",
+          "predicted_pts": 29.6
+        },
+        {
+          "player_id": 1631096,
+          "name": "Chet Holmgren",
+          "predicted_pts": 16.5
+        },
+        {
+          "player_id": 1631114,
+          "name": "Jalen Williams",
+          "predicted_pts": 18.4
+        },
+        {
+          "player_id": 1630581,
+          "name": "Josh Giddey",
+          "predicted_pts": 15.2
+        },
+        {
+          "player_id": 1642272,
+          "name": "Jared McCain",
+          "predicted_pts": 13.2
+        },
+        {
+          "player_id": 1642349,
+          "name": "Ajay Mitchell",
+          "predicted_pts": 12.8
+        }
+      ],
+      "away_players": [
         {
           "player_id": 1629029,
           "name": "Luka Don\u010di\u0107",
-          "predicted_pts": 30.5
+          "predicted_pts": 32.1
+        },
+        {
+          "player_id": 203076,
+          "name": "Anthony Davis",
+          "predicted_pts": 26.0
         },
         {
           "player_id": 1630559,
           "name": "Austin Reaves",
-          "predicted_pts": 21.0
+          "predicted_pts": 20.3
         },
         {
           "player_id": 2544,
           "name": "LeBron James",
-          "predicted_pts": 21.7
+          "predicted_pts": 20.9
         },
         {
           "player_id": 203935,
           "name": "Marcus Smart",
-          "predicted_pts": 11.0
+          "predicted_pts": 10.9
         },
         {
-          "player_id": 1629028,
-          "name": "Deandre Ayton",
-          "predicted_pts": 13.2
+          "player_id": 1626156,
+          "name": "D'Angelo Russell",
+          "predicted_pts": 14.7
+        }
+      ]
+    },
+    {
+      "game_id": "0022501117",
+      "game_date": "2026-04-02",
+      "game_time_utc": "2026-04-03T02:00:00Z",
+      "game_status": 1,
+      "game_status_text": "10:00 pm ET",
+      "home_team_id": 1610612744,
+      "away_team_id": 1610612739,
+      "home_tricode": "GSW",
+      "away_tricode": "CLE",
+      "home_name": "Golden State Warriors",
+      "away_name": "Cleveland Cavaliers",
+      "predicted_home_pts": 110.8,
+      "predicted_away_pts": 119.6,
+      "predicted_total_pts": 230.4,
+      "home_players": [
+        {
+          "player_id": 201939,
+          "name": "Stephen Curry",
+          "predicted_pts": 26.2
         },
         {
-          "player_id": 1629637,
-          "name": "Jaxson Hayes",
-          "predicted_pts": 11.4
+          "player_id": 202691,
+          "name": "Klay Thompson",
+          "predicted_pts": 20.8
+        },
+        {
+          "player_id": 202710,
+          "name": "Jimmy Butler III",
+          "predicted_pts": 21.0
+        },
+        {
+          "player_id": 203952,
+          "name": "Andrew Wiggins",
+          "predicted_pts": 19.0
+        },
+        {
+          "player_id": 204001,
+          "name": "Kristaps Porzi\u0146\u0123is",
+          "predicted_pts": 17.0
+        },
+        {
+          "player_id": 1630541,
+          "name": "Moses Moody",
+          "predicted_pts": 14.2
         }
       ],
       "away_players": [
         {
           "player_id": 1628378,
           "name": "Donovan Mitchell",
-          "predicted_pts": 25.4
+          "predicted_pts": 26.2
         },
         {
           "player_id": 201935,
           "name": "James Harden",
-          "predicted_pts": 24.2
+          "predicted_pts": 22.9
         },
         {
           "player_id": 1629636,
           "name": "Darius Garland",
-          "predicted_pts": 19.5
+          "predicted_pts": 20.3
         },
         {
           "player_id": 1628386,
           "name": "Jarrett Allen",
-          "predicted_pts": 16.7
+          "predicted_pts": 17.8
         },
         {
           "player_id": 1630596,
           "name": "Evan Mobley",
-          "predicted_pts": 18.4
+          "predicted_pts": 18.8
         },
         {
-          "player_id": 1630241,
-          "name": "Sam Merrill",
-          "predicted_pts": 15.6
+          "player_id": 1629660,
+          "name": "Ty Jerome",
+          "predicted_pts": 15.3
         }
       ]
     },
     {
-      "game_id": "0022501104",
-      "game_date": "2026-03-31",
-      "game_time_utc": "2026-04-01T03:00:00Z",
-      "home_team_id": 1610612746,
-      "away_team_id": 1610612757,
-      "home_tricode": "LAC",
-      "away_tricode": "POR",
-      "home_name": "LA Clippers",
-      "away_name": "Portland Trail Blazers",
-      "predicted_home_pts": 113.3,
-      "predicted_away_pts": 116.1,
-      "predicted_total_pts": 229.4,
+      "game_id": "0022501118",
+      "game_date": "2026-04-02",
+      "game_time_utc": "2026-04-03T02:00:00Z",
+      "game_status": 1,
+      "game_status_text": "10:00 pm ET",
+      "home_team_id": 1610612757,
+      "away_team_id": 1610612740,
+      "home_tricode": "POR",
+      "away_tricode": "NOP",
+      "home_name": "Portland Trail Blazers",
+      "away_name": "New Orleans Pelicans",
+      "predicted_home_pts": 116.1,
+      "predicted_away_pts": 112.8,
+      "predicted_total_pts": 228.9,
       "home_players": [
-        {
-          "player_id": 202695,
-          "name": "Kawhi Leonard",
-          "predicted_pts": 26.6
-        },
-        {
-          "player_id": 1629636,
-          "name": "Darius Garland",
-          "predicted_pts": 20.4
-        },
-        {
-          "player_id": 201935,
-          "name": "James Harden",
-          "predicted_pts": 23.2
-        },
-        {
-          "player_id": 1631097,
-          "name": "Bennedict Mathurin",
-          "predicted_pts": 18.6
-        },
-        {
-          "player_id": 1641757,
-          "name": "Jordan Miller",
-          "predicted_pts": 11.1
-        },
-        {
-          "player_id": 1627826,
-          "name": "Ivica Zubac",
-          "predicted_pts": 13.8
-        }
-      ],
-      "away_players": [
         {
           "player_id": 1630166,
           "name": "Deni Avdija",
-          "predicted_pts": 22.0
+          "predicted_pts": 19.6
         },
         {
           "player_id": 1631101,
           "name": "Shaedon Sharpe",
-          "predicted_pts": 20.9
+          "predicted_pts": 21.3
+        },
+        {
+          "player_id": 1629014,
+          "name": "Anfernee Simons",
+          "predicted_pts": 20.3
+        },
+        {
+          "player_id": 1627763,
+          "name": "Malcolm Brogdon",
+          "predicted_pts": 17.6
         },
         {
           "player_id": 1642270,
@@ -2325,718 +3014,118 @@
           "player_id": 1641739,
           "name": "Toumani Camara",
           "predicted_pts": 13.8
-        },
-        {
-          "player_id": 203924,
-          "name": "Jerami Grant",
-          "predicted_pts": 18.8
-        },
-        {
-          "player_id": 1630703,
-          "name": "Scoot Henderson",
-          "predicted_pts": 14.7
-        }
-      ]
-    },
-    {
-      "game_id": "0022501105",
-      "game_date": "2026-04-01",
-      "game_time_utc": "2026-04-01T23:00:00Z",
-      "home_team_id": 1610612764,
-      "away_team_id": 1610612755,
-      "home_tricode": "WAS",
-      "away_tricode": "PHI",
-      "home_name": "Washington Wizards",
-      "away_name": "Philadelphia 76ers",
-      "predicted_home_pts": 113.6,
-      "predicted_away_pts": 120.4,
-      "predicted_total_pts": 234.0,
-      "home_players": [
-        {
-          "player_id": 203468,
-          "name": "CJ McCollum",
-          "predicted_pts": 19.0
-        },
-        {
-          "player_id": 1630702,
-          "name": "Jaden Hardy",
-          "predicted_pts": 12.9
-        },
-        {
-          "player_id": 1642267,
-          "name": "Bub Carrington",
-          "predicted_pts": 13.1
-        },
-        {
-          "player_id": 1641731,
-          "name": "Bilal Coulibaly",
-          "predicted_pts": 13.5
-        },
-        {
-          "player_id": 1642860,
-          "name": "Will Riley",
-          "predicted_pts": 10.3
-        },
-        {
-          "player_id": 1641774,
-          "name": "Tristan Vukcevic",
-          "predicted_pts": 11.4
         }
       ],
       "away_players": [
-        {
-          "player_id": 203954,
-          "name": "Joel Embiid",
-          "predicted_pts": 28.7
-        },
-        {
-          "player_id": 1630178,
-          "name": "Tyrese Maxey",
-          "predicted_pts": 29.0
-        },
-        {
-          "player_id": 1629656,
-          "name": "Quentin Grimes",
-          "predicted_pts": 26.0
-        },
-        {
-          "player_id": 1642845,
-          "name": "VJ Edgecombe",
-          "predicted_pts": 19.6
-        },
-        {
-          "player_id": 202331,
-          "name": "Paul George",
-          "predicted_pts": 18.8
-        },
-        {
-          "player_id": 1642348,
-          "name": "Justin Edwards",
-          "predicted_pts": 11.4
-        }
-      ]
-    },
-    {
-      "game_id": "0022501107",
-      "game_date": "2026-04-01",
-      "game_time_utc": "2026-04-01T23:00:00Z",
-      "home_team_id": 1610612753,
-      "away_team_id": 1610612737,
-      "home_tricode": "ORL",
-      "away_tricode": "ATL",
-      "home_name": "Orlando Magic",
-      "away_name": "Atlanta Hawks",
-      "predicted_home_pts": 115.8,
-      "predicted_away_pts": 119.3,
-      "predicted_total_pts": 235.1,
-      "home_players": [
-        {
-          "player_id": 1631094,
-          "name": "Paolo Banchero",
-          "predicted_pts": 22.1
-        },
-        {
-          "player_id": 1630217,
-          "name": "Desmond Bane",
-          "predicted_pts": 19.8
-        },
-        {
-          "player_id": 1630532,
-          "name": "Franz Wagner",
-          "predicted_pts": 19.7
-        },
-        {
-          "player_id": 1628976,
-          "name": "Wendell Carter Jr.",
-          "predicted_pts": 14.6
-        },
-        {
-          "player_id": 1641783,
-          "name": "Tristan da Silva",
-          "predicted_pts": 13.0
-        },
-        {
-          "player_id": 1630591,
-          "name": "Jalen Suggs",
-          "predicted_pts": 13.9
-        }
-      ],
-      "away_players": [
-        {
-          "player_id": 1629638,
-          "name": "Nickeil Alexander-Walker",
-          "predicted_pts": 21.7
-        },
-        {
-          "player_id": 203468,
-          "name": "CJ McCollum",
-          "predicted_pts": 20.9
-        },
-        {
-          "player_id": 1630552,
-          "name": "Jalen Johnson",
-          "predicted_pts": 23.8
-        },
-        {
-          "player_id": 1629027,
-          "name": "Trae Young",
-          "predicted_pts": 16.9
-        },
-        {
-          "player_id": 1630700,
-          "name": "Dyson Daniels",
-          "predicted_pts": 14.8
-        },
-        {
-          "player_id": 204001,
-          "name": "Kristaps Porzi\u0146\u0123is",
-          "predicted_pts": 15.4
-        }
-      ]
-    },
-    {
-      "game_id": "0022501106",
-      "game_date": "2026-04-01",
-      "game_time_utc": "2026-04-01T23:30:00Z",
-      "home_team_id": 1610612748,
-      "away_team_id": 1610612738,
-      "home_tricode": "MIA",
-      "away_tricode": "BOS",
-      "home_name": "Miami Heat",
-      "away_name": "Boston Celtics",
-      "predicted_home_pts": 114.5,
-      "predicted_away_pts": 121.9,
-      "predicted_total_pts": 236.4,
-      "home_players": [
-        {
-          "player_id": 1628389,
-          "name": "Bam Adebayo",
-          "predicted_pts": 20.7
-        },
-        {
-          "player_id": 1629639,
-          "name": "Tyler Herro",
-          "predicted_pts": 21.2
-        },
-        {
-          "player_id": 1626181,
-          "name": "Norman Powell",
-          "predicted_pts": 21.0
-        },
-        {
-          "player_id": 1641796,
-          "name": "Pelle Larsson",
-          "predicted_pts": 12.4
-        },
-        {
-          "player_id": 1631170,
-          "name": "Jaime Jaquez Jr.",
-          "predicted_pts": 14.5
-        },
-        {
-          "player_id": 203952,
-          "name": "Andrew Wiggins",
-          "predicted_pts": 14.5
-        }
-      ],
-      "away_players": [
-        {
-          "player_id": 1627759,
-          "name": "Jaylen Brown",
-          "predicted_pts": 29.6
-        },
-        {
-          "player_id": 1628369,
-          "name": "Jayson Tatum",
-          "predicted_pts": 19.9
-        },
-        {
-          "player_id": 1630202,
-          "name": "Payton Pritchard",
-          "predicted_pts": 19.0
-        },
-        {
-          "player_id": 1628401,
-          "name": "Derrick White",
-          "predicted_pts": 17.9
-        },
-        {
-          "player_id": 1629014,
-          "name": "Anfernee Simons",
-          "predicted_pts": 15.4
-        },
-        {
-          "player_id": 202696,
-          "name": "Nikola Vu\u010devi\u0107",
-          "predicted_pts": 15.3
-        }
-      ]
-    },
-    {
-      "game_id": "0022501003",
-      "game_date": "2026-04-01",
-      "game_time_utc": "2026-04-02T00:00:00Z",
-      "home_team_id": 1610612763,
-      "away_team_id": 1610612752,
-      "home_tricode": "MEM",
-      "away_tricode": "NYK",
-      "home_name": "Memphis Grizzlies",
-      "away_name": "New York Knicks",
-      "predicted_home_pts": 113.7,
-      "predicted_away_pts": 123.1,
-      "predicted_total_pts": 236.8,
-      "home_players": [
-        {
-          "player_id": 1629630,
-          "name": "Ja Morant",
-          "predicted_pts": 21.8
-        },
-        {
-          "player_id": 1629660,
-          "name": "Ty Jerome",
-          "predicted_pts": 19.2
-        },
-        {
-          "player_id": 1628991,
-          "name": "Jaren Jackson Jr.",
-          "predicted_pts": 19.0
-        },
-        {
-          "player_id": 1641713,
-          "name": "GG Jackson",
-          "predicted_pts": 13.7
-        },
-        {
-          "player_id": 1641744,
-          "name": "Zach Edey",
-          "predicted_pts": 13.6
-        },
-        {
-          "player_id": 1630583,
-          "name": "Santi Aldama",
-          "predicted_pts": 13.3
-        }
-      ],
-      "away_players": [
-        {
-          "player_id": 1628973,
-          "name": "Jalen Brunson",
-          "predicted_pts": 27.6
-        },
-        {
-          "player_id": 1626157,
-          "name": "Karl-Anthony Towns",
-          "predicted_pts": 22.8
-        },
-        {
-          "player_id": 1628384,
-          "name": "OG Anunoby",
-          "predicted_pts": 17.1
-        },
-        {
-          "player_id": 1628404,
-          "name": "Josh Hart",
-          "predicted_pts": 14.7
-        },
-        {
-          "player_id": 1630540,
-          "name": "Miles McBride",
-          "predicted_pts": 13.8
-        },
-        {
-          "player_id": 1628969,
-          "name": "Mikal Bridges",
-          "predicted_pts": 14.8
-        }
-      ]
-    },
-    {
-      "game_id": "0022501108",
-      "game_date": "2026-04-01",
-      "game_time_utc": "2026-04-02T00:00:00Z",
-      "home_team_id": 1610612761,
-      "away_team_id": 1610612758,
-      "home_tricode": "TOR",
-      "away_tricode": "SAC",
-      "home_name": "Toronto Raptors",
-      "away_name": "Sacramento Kings",
-      "predicted_home_pts": 129.4,
-      "predicted_away_pts": 119.1,
-      "predicted_total_pts": 248.5,
-      "home_players": [
         {
           "player_id": 1627742,
           "name": "Brandon Ingram",
           "predicted_pts": 22.1
         },
         {
-          "player_id": 1629628,
-          "name": "RJ Barrett",
+          "player_id": 1630180,
+          "name": "Saddiq Bey",
+          "predicted_pts": 17.4
+        },
+        {
+          "player_id": 1627749,
+          "name": "Dejounte Murray",
+          "predicted_pts": 19.5
+        },
+        {
+          "player_id": 1629627,
+          "name": "Zion Williamson",
+          "predicted_pts": 21.3
+        },
+        {
+          "player_id": 1630530,
+          "name": "Trey Murphy III",
           "predicted_pts": 20.2
         },
         {
-          "player_id": 1630567,
-          "name": "Scottie Barnes",
-          "predicted_pts": 19.2
-        },
-        {
-          "player_id": 1630193,
-          "name": "Immanuel Quickley",
-          "predicted_pts": 17.5
-        },
-        {
-          "player_id": 1627751,
-          "name": "Jakob Poeltl",
-          "predicted_pts": 13.3
-        },
-        {
-          "player_id": 1642266,
-          "name": "Ja'Kobe Walter",
-          "predicted_pts": 12.5
-        }
-      ],
-      "away_players": [
-        {
-          "player_id": 1642875,
-          "name": "Maxime Raynaud",
-          "predicted_pts": 21.2
-        },
-        {
-          "player_id": 203897,
-          "name": "Zach LaVine",
-          "predicted_pts": 20.8
-        },
-        {
-          "player_id": 203471,
-          "name": "Dennis Schr\u00f6der",
-          "predicted_pts": 14.7
-        },
-        {
-          "player_id": 1630173,
-          "name": "Precious Achiuwa",
-          "predicted_pts": 13.9
-        },
-        {
-          "player_id": 1631342,
-          "name": "Daeqwon Plowden",
-          "predicted_pts": 14.2
-        },
-        {
-          "player_id": 1628370,
-          "name": "Malik Monk",
-          "predicted_pts": 15.1
+          "player_id": 1641810,
+          "name": "Antonio Reeves",
+          "predicted_pts": 13.7
         }
       ]
     },
     {
-      "game_id": "0022501109",
-      "game_date": "2026-04-01",
-      "game_time_utc": "2026-04-02T00:00:00Z",
-      "home_team_id": 1610612741,
-      "away_team_id": 1610612754,
-      "home_tricode": "CHI",
-      "away_tricode": "IND",
-      "home_name": "Chicago Bulls",
-      "away_name": "Indiana Pacers",
-      "predicted_home_pts": 121.7,
-      "predicted_away_pts": 122.2,
-      "predicted_total_pts": 243.9,
+      "game_id": "0022501119",
+      "game_date": "2026-04-02",
+      "game_time_utc": "2026-04-03T02:30:00Z",
+      "game_status": 1,
+      "game_status_text": "10:30 pm ET",
+      "home_team_id": 1610612746,
+      "away_team_id": 1610612759,
+      "home_tricode": "LAC",
+      "away_tricode": "SAS",
+      "home_name": "LA Clippers",
+      "away_name": "San Antonio Spurs",
+      "predicted_home_pts": 116.1,
+      "predicted_away_pts": 112.1,
+      "predicted_total_pts": 228.3,
       "home_players": [
         {
-          "player_id": 1641824,
-          "name": "Matas Buzelis",
-          "predicted_pts": 20.1
+          "player_id": 202695,
+          "name": "Kawhi Leonard",
+          "predicted_pts": 26.3
         },
         {
-          "player_id": 1630245,
-          "name": "Ayo Dosunmu",
-          "predicted_pts": 18.0
+          "player_id": 202331,
+          "name": "Paul George",
+          "predicted_pts": 22.3
         },
         {
-          "player_id": 1629012,
-          "name": "Collin Sexton",
-          "predicted_pts": 17.7
+          "player_id": 1629636,
+          "name": "Darius Garland",
+          "predicted_pts": 20.2
         },
         {
-          "player_id": 1629632,
-          "name": "Coby White",
-          "predicted_pts": 19.9
-        },
-        {
-          "player_id": 1629014,
-          "name": "Anfernee Simons",
-          "predicted_pts": 16.6
-        },
-        {
-          "player_id": 202696,
-          "name": "Nikola Vu\u010devi\u0107",
-          "predicted_pts": 18.0
-        }
-      ],
-      "away_players": [
-        {
-          "player_id": 1627783,
-          "name": "Pascal Siakam",
-          "predicted_pts": 25.1
-        },
-        {
-          "player_id": 1629614,
-          "name": "Andrew Nembhard",
-          "predicted_pts": 18.9
-        },
-        {
-          "player_id": 1641716,
-          "name": "Jarace Walker",
-          "predicted_pts": 15.4
+          "player_id": 201935,
+          "name": "James Harden",
+          "predicted_pts": 21.1
         },
         {
           "player_id": 1631097,
           "name": "Bennedict Mathurin",
-          "predicted_pts": 17.5
+          "predicted_pts": 18.2
         },
         {
-          "player_id": 1630174,
-          "name": "Aaron Nesmith",
-          "predicted_pts": 13.7
-        },
-        {
-          "player_id": 1630167,
-          "name": "Obi Toppin",
-          "predicted_pts": 12.0
-        }
-      ]
-    },
-    {
-      "game_id": "0022501110",
-      "game_date": "2026-04-01",
-      "game_time_utc": "2026-04-02T00:00:00Z",
-      "home_team_id": 1610612745,
-      "away_team_id": 1610612749,
-      "home_tricode": "HOU",
-      "away_tricode": "MIL",
-      "home_name": "Houston Rockets",
-      "away_name": "Milwaukee Bucks",
-      "predicted_home_pts": 120.4,
-      "predicted_away_pts": 116.3,
-      "predicted_total_pts": 236.7,
-      "home_players": [
-        {
-          "player_id": 201142,
-          "name": "Kevin Durant",
-          "predicted_pts": 30.0
-        },
-        {
-          "player_id": 1630578,
-          "name": "Alperen Sengun",
-          "predicted_pts": 21.9
-        },
-        {
-          "player_id": 1641708,
-          "name": "Amen Thompson",
-          "predicted_pts": 17.7
-        },
-        {
-          "player_id": 1631095,
-          "name": "Jabari Smith Jr.",
-          "predicted_pts": 16.4
-        },
-        {
-          "player_id": 1642263,
-          "name": "Reed Sheppard",
-          "predicted_pts": 15.6
-        },
-        {
-          "player_id": 1631106,
-          "name": "Tari Eason",
-          "predicted_pts": 11.0
-        }
-      ],
-      "away_players": [
-        {
-          "player_id": 203507,
-          "name": "Giannis Antetokounmpo",
-          "predicted_pts": 27.2
-        },
-        {
-          "player_id": 1631157,
-          "name": "Ryan Rollins",
-          "predicted_pts": 18.0
-        },
-        {
-          "player_id": 1626171,
-          "name": "Bobby Portis",
-          "predicted_pts": 14.7
-        },
-        {
-          "player_id": 1629645,
-          "name": "Kevin Porter Jr.",
-          "predicted_pts": 16.0
-        },
-        {
-          "player_id": 1631172,
-          "name": "Ousmane Dieng",
-          "predicted_pts": 10.2
-        },
-        {
-          "player_id": 1629018,
-          "name": "Gary Trent Jr.",
-          "predicted_pts": 11.1
-        }
-      ]
-    },
-    {
-      "game_id": "0022501112",
-      "game_date": "2026-04-01",
-      "game_time_utc": "2026-04-02T01:00:00Z",
-      "home_team_id": 1610612762,
-      "away_team_id": 1610612743,
-      "home_tricode": "UTA",
-      "away_tricode": "DEN",
-      "home_name": "Utah Jazz",
-      "away_name": "Denver Nuggets",
-      "predicted_home_pts": 121.0,
-      "predicted_away_pts": 127.4,
-      "predicted_total_pts": 248.4,
-      "home_players": [
-        {
-          "player_id": 1641729,
-          "name": "Brice Sensabaugh",
-          "predicted_pts": 18.1
-        },
-        {
-          "player_id": 1642846,
-          "name": "Ace Bailey",
-          "predicted_pts": 20.3
-        },
-        {
-          "player_id": 1641718,
-          "name": "Keyonte George",
-          "predicted_pts": 25.2
-        },
-        {
-          "player_id": 1628991,
-          "name": "Jaren Jackson Jr.",
-          "predicted_pts": 20.9
-        },
-        {
-          "player_id": 1628374,
-          "name": "Lauri Markkanen",
-          "predicted_pts": 27.1
-        },
-        {
-          "player_id": 1642262,
-          "name": "Cody Williams",
-          "predicted_pts": 13.9
-        }
-      ],
-      "away_players": [
-        {
-          "player_id": 1627750,
-          "name": "Jamal Murray",
-          "predicted_pts": 26.2
-        },
-        {
-          "player_id": 203999,
-          "name": "Nikola Joki\u0107",
-          "predicted_pts": 27.4
-        },
-        {
-          "player_id": 1631212,
-          "name": "Peyton Watson",
-          "predicted_pts": 13.8
-        },
-        {
-          "player_id": 203932,
-          "name": "Aaron Gordon",
-          "predicted_pts": 18.3
-        },
-        {
-          "player_id": 1631128,
-          "name": "Christian Braun",
-          "predicted_pts": 14.1
-        },
-        {
-          "player_id": 1629661,
-          "name": "Cameron Johnson",
-          "predicted_pts": 13.8
-        }
-      ]
-    },
-    {
-      "game_id": "0022501113",
-      "game_date": "2026-04-01",
-      "game_time_utc": "2026-04-02T02:00:00Z",
-      "home_team_id": 1610612744,
-      "away_team_id": 1610612759,
-      "home_tricode": "GSW",
-      "away_tricode": "SAS",
-      "home_name": "Golden State Warriors",
-      "away_name": "San Antonio Spurs",
-      "predicted_home_pts": 115.7,
-      "predicted_away_pts": 121.8,
-      "predicted_total_pts": 237.4,
-      "home_players": [
-        {
-          "player_id": 201939,
-          "name": "Stephen Curry",
-          "predicted_pts": 25.0
-        },
-        {
-          "player_id": 202710,
-          "name": "Jimmy Butler III",
-          "predicted_pts": 20.3
-        },
-        {
-          "player_id": 204001,
-          "name": "Kristaps Porzi\u0146\u0123is",
-          "predicted_pts": 16.9
-        },
-        {
-          "player_id": 1630541,
-          "name": "Moses Moody",
-          "predicted_pts": 13.4
-        },
-        {
-          "player_id": 1630611,
-          "name": "Gui Santos",
-          "predicted_pts": 11.8
-        },
-        {
-          "player_id": 1641764,
-          "name": "Brandin Podziemski",
-          "predicted_pts": 12.9
+          "player_id": 1626181,
+          "name": "Norman Powell",
+          "predicted_pts": 16.7
         }
       ],
       "away_players": [
         {
           "player_id": 1641705,
           "name": "Victor Wembanyama",
-          "predicted_pts": 26.6
-        },
-        {
-          "player_id": 1642264,
-          "name": "Stephon Castle",
-          "predicted_pts": 17.6
+          "predicted_pts": 22.8
         },
         {
           "player_id": 1628368,
           "name": "De'Aaron Fox",
-          "predicted_pts": 19.8
-        },
-        {
-          "player_id": 1642844,
-          "name": "Dylan Harper",
-          "predicted_pts": 14.9
+          "predicted_pts": 20.3
         },
         {
           "player_id": 1629640,
           "name": "Keldon Johnson",
-          "predicted_pts": 14.8
+          "predicted_pts": 14.3
+        },
+        {
+          "player_id": 1642844,
+          "name": "Dylan Harper",
+          "predicted_pts": 13.4
+        },
+        {
+          "player_id": 1642264,
+          "name": "Stephon Castle",
+          "predicted_pts": 15.0
         },
         {
           "player_id": 1630170,
           "name": "Devin Vassell",
-          "predicted_pts": 14.6
+          "predicted_pts": 14.2
         }
       ]
     }

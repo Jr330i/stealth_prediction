@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NBA — problem statement &amp; roadmap</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/styles.css" />
+  <link rel="stylesheet" href="/nba/static/spec.css" />
+  <style>
+    .brand-mark.nba {
+      background: linear-gradient(135deg, #f97316, #ea580c);
+      box-shadow: 0 8px 32px rgba(249, 115, 22, 0.28);
+    }
+  </style>
+</head>
+<body>
+  <div class="bg-gradient"></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-mark nba" aria-hidden="true"></span>
+        <div>
+          <h1>NBA modeling spec</h1>
+          <p class="tagline">Team + player + market integration · <a href="/nba">Dashboard</a> · <a href="/">Football corners</a></p>
+        </div>
+      </div>
+      <div class="meta">
+        <span class="meta-loading">Source: <code style="font-size:0.8rem">docs/NBA_PROBLEM_STATEMENT.md</code></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell spec-shell">
+    <nav class="spec-nav" aria-label="Section">
+      <a href="/nba">← Back to NBA predictions</a>
+    </nav>
+    <p id="spec-error" class="spec-error" hidden></p>
+    <article id="spec-content" class="spec-prose spec-loading" aria-live="polite">
+      Loading specification…
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>Internal planning document. Not betting advice.</p>
+  </footer>
+
+  <script src="/nba/static/spec.js"></script>
+</body>
+</html>

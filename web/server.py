@@ -16,7 +16,7 @@ from typing import Any
 
 import yaml
 from fastapi import FastAPI
-from fastapi.responses import FileResponse
+from fastapi.responses import FileResponse, PlainTextResponse
 from fastapi.staticfiles import StaticFiles
 
 from scraper.paths import project_root
@@ -82,3 +82,19 @@ def api_nba_predictions() -> dict:
 @app.get("/nba")
 def nba_page() -> FileResponse:
     return FileResponse(nba_web / "index.html")
+
+
+@app.get("/nba/problem-statement")
+def nba_problem_statement_page() -> FileResponse:
+    return FileResponse(nba_web / "problem-statement.html")
+
+
+@app.get("/api/nba/problem-statement.md")
+def api_nba_problem_statement_md() -> PlainTextResponse:
+    p = root / "docs" / "NBA_PROBLEM_STATEMENT.md"
+    if not p.is_file():
+        return PlainTextResponse("Not found.", status_code=404)
+    return PlainTextResponse(
+        p.read_text(encoding="utf-8"),
+        media_type="text/markdown; charset=utf-8",
+    )

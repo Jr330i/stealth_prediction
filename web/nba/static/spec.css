@@ -1,0 +1,138 @@
+/* Problem statement reader — same tokens as /static/styles.css (loaded first) */
+
+.spec-shell {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 0 1.5rem 3rem;
+}
+
+.spec-nav {
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+}
+
+.spec-nav a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.spec-nav a:hover {
+  text-decoration: underline;
+}
+
+.spec-prose {
+  color: var(--text);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.spec-prose h1 {
+  margin: 0 0 1rem;
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+.spec-prose h2 {
+  margin: 2rem 0 0.75rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: -0.01em;
+}
+
+.spec-prose h3 {
+  margin: 1.35rem 0 0.5rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.spec-prose h4 {
+  margin: 1rem 0 0.4rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.spec-prose p {
+  margin: 0 0 0.85rem;
+}
+
+.spec-prose ul,
+.spec-prose ol {
+  margin: 0 0 1rem;
+  padding-left: 1.35rem;
+}
+
+.spec-prose li {
+  margin-bottom: 0.35rem;
+}
+
+.spec-prose li strong {
+  color: var(--text);
+}
+
+.spec-prose hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 1.75rem 0;
+}
+
+.spec-prose pre {
+  margin: 0 0 1rem;
+  padding: 1rem 1.1rem;
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 0.35);
+  border: 1px solid var(--border);
+  font-family: var(--mono);
+  font-size: 0.82rem;
+  overflow-x: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.spec-prose code {
+  font-family: var(--mono);
+  font-size: 0.88em;
+  background: rgba(0, 0, 0, 0.35);
+  padding: 0.12rem 0.35rem;
+  border-radius: 6px;
+}
+
+.spec-prose pre code {
+  padding: 0;
+  background: none;
+}
+
+.spec-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 1.25rem;
+  font-size: 0.88rem;
+}
+
+.spec-prose th,
+.spec-prose td {
+  border: 1px solid var(--border);
+  padding: 0.5rem 0.65rem;
+  text-align: left;
+}
+
+.spec-prose th {
+  background: rgba(0, 0, 0, 0.25);
+  color: var(--muted);
+  text-transform: uppercase;
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+}
+
+.spec-loading,
+.spec-error {
+  color: var(--muted);
+  padding: 2rem 0;
+}
+
+.spec-error {
+  color: var(--warn);
+}

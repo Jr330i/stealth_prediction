@@ -3,6 +3,21 @@
  */
 const API = "/api/nba/predictions";
 
+/** Hide games past tip + hideHours (matches nba/predict.py); drops stale JSON rows after games end. */
+function gameStillRelevant(g, hideHours) {
+  const h = Number(hideHours);
+  const hideH = Number.isFinite(h) && h > 0 ? h : 5;
+  const st = g.game_status;
+  const txt = (g.game_status_text || "").toLowerCase();
+  if (st === 3 || txt === "final") return false;
+  const iso = g.game_time_utc;
+  if (!iso) return true;
+  const tipMs = new Date(iso).getTime();
+  if (Number.isNaN(tipMs)) return true;
+  if (Date.now() > tipMs + hideH * 3600 * 1000) return false;
+  return true;
+}
+
 /** @type {{ totalSigma: number, bettingConfig: Record<string, number> }} */
 let viewState = {
   totalSigma: 14,
@@ -375,11 +390,17 @@ function render(data) {
     metaEl.innerHTML = `<span class="meta-loading">${data.hint || "No data."}</span>`;
   }
 
-  const games = data.games || [];
+  const rawGames = data.games || [];
+  const hideH = m.schedule_hide_hours_after_tip;
+  const games = rawGames.filter((g) => gameStillRelevant(g, hideH));
   if (!games.length) {
     gamesEl.innerHTML = "";
     empty.hidden = false;
-    countEl.textContent = "";
+    empty.innerHTML =
+      rawGames.length > 0
+        ? "Finished games are hidden (past tip + cutoff). Re-run <code>python -m nba.predict</code> or refresh after the API updates."
+        : "No games in the schedule window. Run <code>python -m nba.predict</code>.";
+    countEl.textContent = rawGames.length > 0 ? `${rawGames.length} in file, 0 upcoming` : "";
     gamesEl.dataset.bettingWired = "";
     return;
   }
