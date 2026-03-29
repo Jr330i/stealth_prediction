@@ -1,0 +1,27 @@
+# Dashboard + JSON APIs. Mount data/models/reports from the host (or replace with named volumes).
+services:
+  web:
+    build: .
+    image: stealth-prediction:latest
+    ports:
+      - "8765:8765"
+    volumes:
+      - ./reports:/app/reports
+      - ./data:/app/data
+      - ./models:/app/models
+      - ./nba/data:/app/nba/data
+      - ./nba/models:/app/nba/models
+      - ./config:/app/config:ro
+    restart: unless-stopped
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8765/')",
+        ]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
